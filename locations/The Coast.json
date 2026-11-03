@@ -32,7 +32,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Start Cave Chest 2",
@@ -58,7 +59,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Left Beach Chest",
@@ -84,7 +86,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "House Chest",
@@ -110,7 +113,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "House Cave Chest",
@@ -136,7 +140,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "House Beach Cave Chest",
@@ -162,7 +167,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Right Beach Left Cave Chest",
@@ -188,7 +194,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Right Beach Right Cave Chest",
@@ -214,7 +221,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Grass Hole Chest",
@@ -240,7 +248,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Grass Cave Chest",
@@ -266,7 +275,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Right Battle Chest 1",
@@ -292,7 +302,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Right Battle Chest 2",
@@ -318,7 +329,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Right Battle Chest 3",
@@ -344,7 +356,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Right Battle Chest 4",
@@ -370,7 +383,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Right Ocean Chest",
@@ -396,7 +410,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Stage Clear",

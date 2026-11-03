@@ -48,6 +48,12 @@ ITEM_CODES = {
     "slingshotL2": "progressiveslingshot_stage2",
 }
 
+PLAYERMODE_CODES = [
+    "any",
+    "single",
+    "multi"
+]
+
 # Rules emitted for AP Has(item_name, count=N). Most AP item names map to their
 # lowercase alphanumeric PopTracker code. Add an alias here when the pack uses
 # a different code from that normalization.
@@ -193,6 +199,15 @@ class RuleCompiler:
                         dnf_atom(atom("progressivepegasusboots", 2)),
                     ),
                     dnf_atom("progressivebombs"),
+                ),
+            ))
+        if req.special_eastern_temple_multiplayer:
+            rules = and_dnf(rules, or_dnf(
+                dnf_atom("progressivebow"),
+                dnf_atom(atom("progressivepegasusboots", 2)),
+                and_dnf(
+                    dnf_atom("progressiverocsfeather"),
+                    dnf_atom("$multi_player"),
                 ),
             ))
 
@@ -392,6 +407,8 @@ def main() -> int:
     logic = load_logic(args.logic_dir)
     global ITEM_CODES_BY_FLAG
     ITEM_CODES_BY_FLAG = {getattr(logic.ItemType, name): code for name, code in ITEM_CODES.items()}
+    global PLAYERMODE_CODES_BY_FLAG
+    PLAYERMODE_CODES_BY_FLAG = {name: getattr(logic.PlayerMode, name) for name in PLAYERMODE_CODES}
     config = Config(
         level_access=0 if args.level_access == "vanilla" else 1,
         lamp_for_dark=args.lamp_for_dark,
@@ -438,8 +455,15 @@ def main() -> int:
             node = find_child(container, chest.name)
             if node is None:
                 errors.append(f"{path.name}: couldn't find chest child {chest.name!r}")
+                node = create_child(container, chest.name)
+                set_rules(node, compiler.serialize(compiler.requirements(chest.requirements)))
             else:
                 set_rules(node, compiler.serialize(compiler.requirements(chest.requirements)))
+            node["visibility_rules"] = []
+            if chest.requirements.player_mode == PLAYERMODE_CODES_BY_FLAG["single"]:
+                node["visibility_rules"].append("$single_player")
+            elif chest.requirements.player_mode == PLAYERMODE_CODES_BY_FLAG["multi"]:
+                node["visibility_rules"].append("$multi_player")
 
         # Pedestal rules are the local requirements only (same as zfsa_pedestal_rule).
         for pedestal in region.pedestals:
@@ -451,6 +475,10 @@ def main() -> int:
             else:
                 set_rules(node, compiler.serialize(compiler.requirements(pedestal.requirements)))
             node["visibility_rules"] = ["$item_pedestals"]
+            if pedestal.requirements.player_mode == PLAYERMODE_CODES_BY_FLAG["single"]:
+                node["visibility_rules"][0] += ",$single_player"
+            elif pedestal.requirements.player_mode == PLAYERMODE_CODES_BY_FLAG["multi"]:
+                node["visibility_rules"][0] += ",$multi_player"
 
         # Jewel rules are the local requirements only (same as zfsa_jewel_rule).
         if region.jewel is not None:

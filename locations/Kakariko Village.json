@@ -32,7 +32,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "South East House Chest 2",
@@ -58,7 +59,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "South East House Chest 3",
@@ -84,7 +86,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "South West Left House Chest",
@@ -110,7 +113,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "South West Right Yard Chest 1",
@@ -136,7 +140,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "South West Right Yard Chest 2",
@@ -162,7 +167,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "South West Left Hole Chest",
@@ -188,7 +194,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "North West Chest",
@@ -214,7 +221,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "North East Chest 1",
@@ -240,7 +248,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "North East Chest 2",
@@ -266,7 +275,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "North East Chest 3",
@@ -292,7 +302,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "North East Chest 4",
@@ -318,7 +329,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "North East House Chest 1",
@@ -344,7 +356,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "North East House Chest 2",
@@ -370,7 +383,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Maze Chest",
@@ -396,7 +410,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Lake Chest",
@@ -422,7 +437,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Green Royal Jewel",

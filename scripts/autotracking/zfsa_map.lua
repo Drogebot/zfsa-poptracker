@@ -1,10 +1,50 @@
+ScriptHost:LoadScript("scripts/autotracking/item_mapping.lua")
+ScriptHost:LoadScript("scripts/autotracking/location_mapping.lua")
+
 local ZfsaMap = require("scripts.zfsa_map")
 
 local current_key = nil
 local itemPedestalsEnabled = false
+local multiPlayerEnabled = false
 
 function item_pedestals()
     return itemPedestalsEnabled
+end
+
+function single_player()
+    return not multiPlayerEnabled
+end
+
+function multi_player()
+    return multiPlayerEnabled
+end
+
+function resetItems()
+    for _, item_array in pairs(ITEM_MAPPING) do
+		for _, item_pair in pairs(item_array) do
+			if item_pair[1] then
+				local object = Tracker:FindObjectForCode(item_pair[1])
+				if object then
+					object.Active = false
+				end
+			end
+		end
+	end
+end
+
+function resetLocations()
+    for _, value in pairs(LOCATION_MAPPING) do
+        for _, code in pairs(value) do
+            local object = Tracker:FindObjectForCode(code)
+            if object then
+                if code:sub(1,1) == "@" then
+                    object.AvailableChestCount = object.ChestCount
+                else
+                    object.Active = false
+                end
+            end
+        end
+    end
 end
 
 local stage_to_map = {
@@ -71,7 +111,11 @@ Archipelago:AddClearHandler("zfsa_map_clear",
             return
         end
 		
+		resetItems()
+		resetLocations()
+		
 		itemPedestalsEnabled = slot_data ~= nil and (slot_data.item_pedestals == true or slot_data.item_pedestals == 1)
+		multiPlayerEnabled = slot_data ~= nil and (slot_data.multi_player == true or slot_data.multi_player == 1)
 		
         current_key = string.format("zfsa_map_%d_%d", Archipelago.TeamNumber, Archipelago.PlayerNumber)
 

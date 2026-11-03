@@ -32,7 +32,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "2D Cannons Chest",
@@ -58,7 +59,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "First Battle Chest",
@@ -84,7 +86,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Mole Maze Right Chest",
@@ -110,7 +113,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Mole Maze Left Chest",
@@ -136,7 +140,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Windy Room Chest",
@@ -162,7 +167,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Treasure Room Right Chest",
@@ -188,7 +194,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Treasure Room Chest 1",
@@ -214,7 +221,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Treasure Room Chest 2",
@@ -240,7 +248,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Treasure Room Chest 3",
@@ -266,7 +275,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Treasure Room Chest 4",
@@ -292,7 +302,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Treasure Room Chest 5",
@@ -318,7 +329,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Treasure Room Chest 6",
@@ -344,7 +356,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Treasure Room Chest 7",
@@ -370,7 +383,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Treasure Room Chest 8",
@@ -396,7 +410,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Treasure Room Chest 9",
@@ -422,7 +437,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Treasure Room Chest 10",
@@ -448,7 +464,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Treasure Room Chest 11",
@@ -474,7 +491,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Treasure Room Chest 12",
@@ -500,7 +518,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Treasure Room Chest 13",
@@ -526,7 +545,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Treasure Room Chest 14",
@@ -552,7 +572,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Treasure Room Chest 15",
@@ -578,7 +599,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Treasure Room Chest 16",
@@ -604,7 +626,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Merge Left Chest",
@@ -630,7 +653,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Spike Maze South East Chest 1",
@@ -656,7 +680,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Spike Maze South East Chest 2",
@@ -682,7 +707,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Spike Maze East Chest 1",
@@ -708,7 +734,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Spike Maze East Chest 2",
@@ -734,7 +761,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Spike Maze East Chest 3",
@@ -760,7 +788,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Spike Maze West Chest",
@@ -786,7 +815,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Spike Maze North East Chest 1",
@@ -812,7 +842,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Spike Maze North East Chest 2",
@@ -838,7 +869,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Spike Maze North East Chest 3",
@@ -864,7 +896,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Spike Maze North West Chest",
@@ -890,7 +923,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Candle Room Chest 1",
@@ -916,7 +950,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Candle Room Chest 2",
@@ -942,7 +977,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Dark Mirror",

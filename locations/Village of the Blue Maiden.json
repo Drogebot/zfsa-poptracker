@@ -16,6 +16,7 @@
         "access_rules": [
           "villageofthebluemaidenvillageentrancemoongate"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -42,6 +43,7 @@
         "access_rules": [
           "villageofthebluemaidenvillageentrancemoongate"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -68,6 +70,7 @@
         "access_rules": [
           "progressivebombs,progressiveshovel,villageofthebluemaidenvillageeastmoongate,villageofthebluemaidenvillageentrancemoongate"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -94,6 +97,7 @@
         "access_rules": [
           "villageofthebluemaidenvillageentrancemoongate,villageofthebluemaidenvillagenorthmoongate"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -120,6 +124,7 @@
         "access_rules": [
           "villageofthebluemaidenvillageentrancemoongate,villageofthebluemaidenvillagenorthmoongate"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -146,6 +151,7 @@
         "access_rules": [
           "villageofthebluemaidenvillageentrancemoongate"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -172,6 +178,7 @@
         "access_rules": [
           "villageofthebluemaidenvillageentrancemoongate,villageofthebluemaidenvillagewestmoongate"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -224,6 +231,9 @@
         "access_rules": [
           "progressivebombs,villageofthebluemaidenvillageentrancemoongate","progressivefirerod,villageofthebluemaidenvillageentrancemoongate","progressivelamp,villageofthebluemaidenvillageentrancemoongate"
         ],
+        "visibility_rules": [
+          "$item_pedestals"
+        ],
         "sections": [
           {
             "name": "",
@@ -240,9 +250,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -252,6 +259,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "progressivebombs,villageofthebluemaidenvillageentrancemoongate","progressivefirerod,villageofthebluemaidenvillageentrancemoongate","progressivelamp,villageofthebluemaidenvillageentrancemoongate"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -269,9 +279,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -281,6 +288,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "villageofthebluemaidenvillageentrancemoongate"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -298,9 +308,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -310,6 +317,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "villageofthebluemaidenvillageentrancemoongate"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -327,9 +337,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -339,6 +346,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "villageofthebluemaidenvillageentrancemoongate"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -356,9 +366,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -368,6 +375,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "villageofthebluemaidenvillageentrancemoongate"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -385,9 +395,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -397,6 +404,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "progressiveshovel,villageofthebluemaidenvillageeastmoongate,villageofthebluemaidenvillageentrancemoongate"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -414,9 +424,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -426,6 +433,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "progressiveshovel,villageofthebluemaidenvillageeastmoongate,villageofthebluemaidenvillageentrancemoongate"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -443,9 +453,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -455,6 +462,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "progressiveshovel,villageofthebluemaidenvillageeastmoongate,villageofthebluemaidenvillageentrancemoongate"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -472,9 +482,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -484,6 +491,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "progressiveshovel,villageofthebluemaidenvillageeastmoongate,villageofthebluemaidenvillageentrancemoongate"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -501,9 +511,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -513,6 +520,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "progressiveshovel,villageofthebluemaidenvillageeastmoongate,villageofthebluemaidenvillageentrancemoongate"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -530,9 +540,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -542,6 +549,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "progressiveshovel,villageofthebluemaidenvillageeastmoongate,villageofthebluemaidenvillageentrancemoongate"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -559,9 +569,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -571,6 +578,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "progressiveshovel,villageofthebluemaidenvillageeastmoongate,villageofthebluemaidenvillageentrancemoongate"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -588,9 +598,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -600,6 +607,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "progressiveshovel,villageofthebluemaidenvillageeastmoongate,villageofthebluemaidenvillageentrancemoongate"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -617,18 +627,18 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
-        "name": "Village West Right Dark House Pedestal",
+        "name": "Village West Right Dark House Pedestal 1",
         "chest_unopened_img": "/images/items/close.png",
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
           "villageofthebluemaidenvillageentrancemoongate,villageofthebluemaidenvillagewestmoongate"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -646,9 +656,64 @@
             "size": 60,
             "shape": "rect"
           }
+        ]
+      },
+      {
+        "name": "Village West Right Dark House Pedestal 2",
+        "chest_unopened_img": "/images/items/close.png",
+        "chest_opened_img": "/images/items/open.png",
+        "overlay_background": "#000000",
+        "access_rules": [
+          "villageofthebluemaidenvillageentrancemoongate,villageofthebluemaidenvillagewestmoongate"
         ],
         "visibility_rules": [
           "$item_pedestals"
+        ],
+        "sections": [
+          {
+            "name": "",
+            "access_rules": [],
+            "visibility_rules": [],
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Village of the Blue Maiden",
+            "x": 1939,
+            "y": 1389,
+            "size": 10,
+            "shape": "rect"
+          }
+        ]
+      },
+      {
+        "name": "Village West Right Dark House Pedestal 3",
+        "chest_unopened_img": "/images/items/close.png",
+        "chest_opened_img": "/images/items/open.png",
+        "overlay_background": "#000000",
+        "access_rules": [
+          "villageofthebluemaidenvillageentrancemoongate,villageofthebluemaidenvillagewestmoongate"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
+        ],
+        "sections": [
+          {
+            "name": "",
+            "access_rules": [],
+            "visibility_rules": [],
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Village of the Blue Maiden",
+            "x": 1956,
+            "y": 1393,
+            "size": 10,
+            "shape": "rect"
+          }
         ]
       },
       {
@@ -658,6 +723,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "[glitches],villageofthebluemaidenvillageentrancemoongate","progressivepegasusboots_stage2,villageofthebluemaidenvillageentrancemoongate","progressiverocsfeather,villageofthebluemaidenvillageentrancemoongate"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -675,9 +743,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       }
     ]

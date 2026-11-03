@@ -18,12 +18,24 @@
                 ],
                 "sections": [
                     {
+                        "name": "Entrance Pedestal 1",
+                        "ref": "Cave of No Return/Entrance Pedestal 1/"
+                    },
+                    {
+                        "name": "Entrance Pedestal 2",
+                        "ref": "Cave of No Return/Entrance Pedestal 2/"
+                    },
+                    {
                         "name": "Fire Wall Room Top Left Chest",
                         "ref": "Cave of No Return/Fire Wall Room Top Left Chest/"
                     },
                     {
                         "name": "Fire Wall Room Center Chest",
                         "ref": "Cave of No Return/Fire Wall Room Center Chest/"
+                    },
+                    {
+                        "name": "Large Block Push Room Pedestal",
+                        "ref": "Cave of No Return/Large Block Push Room Pedestal/"
                     },
                     {
                         "name": "Large Block Push Room Top Chest",
@@ -46,6 +58,10 @@
                         "ref": "Cave of No Return/Color Block Push Room Top Right Chest/"
                     },
                     {
+                        "name": "Color Block Push Room Pedestal",
+                        "ref": "Cave of No Return/Color Block Push Room Pedestal/"
+                    },
+                    {
                         "name": "Trap Room Top Chest",
                         "ref": "Cave of No Return/Trap Room Top Chest/"
                     },
@@ -60,6 +76,22 @@
                     {
                         "name": "Ghost Room Chest",
                         "ref": "Cave of No Return/Ghost Room Chest/"
+                    },
+                    {
+                        "name": "Ghost Room Chest 1",
+                        "ref": "Cave of No Return/Ghost Room Chest 1/"
+                    },
+                    {
+                        "name": "Ghost Room Chest 2",
+                        "ref": "Cave of No Return/Ghost Room Chest 2/"
+                    },
+                    {
+                        "name": "Ghost Room Pedestal",
+                        "ref": "Cave of No Return/Ghost Room Pedestal/"
+                    },
+                    {
+                        "name": "Ghost Room Pedestal 2",
+                        "ref": "Cave of No Return/Ghost Room Pedestal 2/"
                     },
                     {
                         "name": "Choice Room Chest 1",
@@ -117,12 +149,56 @@
                         "ref": "Death Mountain Foothills/Start Chest/"
                     },
                     {
+                        "name": "Left Storage Pedestal 1",
+                        "ref": "Death Mountain Foothills/Left Storage Pedestal 1/"
+                    },
+                    {
+                        "name": "Left Storage Pedestal 2",
+                        "ref": "Death Mountain Foothills/Left Storage Pedestal 2/"
+                    },
+                    {
+                        "name": "Left Storage Pedestal 3",
+                        "ref": "Death Mountain Foothills/Left Storage Pedestal 3/"
+                    },
+                    {
+                        "name": "Left Storage Pedestal 4",
+                        "ref": "Death Mountain Foothills/Left Storage Pedestal 4/"
+                    },
+                    {
+                        "name": "Right Storage Pedestal 1",
+                        "ref": "Death Mountain Foothills/Right Storage Pedestal 1/"
+                    },
+                    {
+                        "name": "Right Storage Pedestal 2",
+                        "ref": "Death Mountain Foothills/Right Storage Pedestal 2/"
+                    },
+                    {
+                        "name": "Right Storage Pedestal 3",
+                        "ref": "Death Mountain Foothills/Right Storage Pedestal 3/"
+                    },
+                    {
+                        "name": "Right Storage Pedestal 4",
+                        "ref": "Death Mountain Foothills/Right Storage Pedestal 4/"
+                    },
+                    {
+                        "name": "Past Bridge Pedestal",
+                        "ref": "Death Mountain Foothills/Past Bridge Pedestal/"
+                    },
+                    {
                         "name": "Past Bridge Chest 1",
                         "ref": "Death Mountain Foothills/Past Bridge Chest 1/"
                     },
                     {
                         "name": "Past Bridge Chest 2",
                         "ref": "Death Mountain Foothills/Past Bridge Chest 2/"
+                    },
+                    {
+                        "name": "Past Bridge Chest 1m",
+                        "ref": "Death Mountain Foothills/Past Bridge Chest 1m/"
+                    },
+                    {
+                        "name": "Past Bridge Chest 2m",
+                        "ref": "Death Mountain Foothills/Past Bridge Chest 2m/"
                     },
                     {
                         "name": "Mountain Side Chest 1",
@@ -137,20 +213,40 @@
                         "ref": "Death Mountain Foothills/Maze Chest/"
                     },
                     {
+                        "name": "Moveable House Pedestal 1",
+                        "ref": "Death Mountain Foothills/Moveable House Pedestal 1/"
+                    },
+                    {
+                        "name": "Moveable House Pedestal 2",
+                        "ref": "Death Mountain Foothills/Moveable House Pedestal 2/"
+                    },
+                    {
+                        "name": "Moveable House Pedestal 3",
+                        "ref": "Death Mountain Foothills/Moveable House Pedestal 3/"
+                    },
+                    {
+                        "name": "Moveable House Pedestal 4",
+                        "ref": "Death Mountain Foothills/Moveable House Pedestal 4/"
+                    },
+                    {
                         "name": "Mountain Side Bomb Chest",
                         "ref": "Death Mountain Foothills/Mountain Side Bomb Chest/"
+                    },
+                    {
+                        "name": "Mountain Side Bomb Pedestal",
+                        "ref": "Death Mountain Foothills/Mountain Side Bomb Pedestal/"
                     },
                     {
                         "name": "Mountain Path Lower Chest",
                         "ref": "Death Mountain Foothills/Mountain Path Lower Chest/"
                     },
                     {
-                        "name": "Hebras Hill Chest 1",
-                        "ref": "Death Mountain Foothills/Hebras Hill Chest 1/"
+                        "name": "Hebra's Hill Chest 1",
+                        "ref": "Death Mountain Foothills/Hebra's Hill Chest 1/"
                     },
                     {
-                        "name": "Hebras Hill Chest 2",
-                        "ref": "Death Mountain Foothills/Hebras Hill Chest 2/"
+                        "name": "Hebra's Hill Chest 2",
+                        "ref": "Death Mountain Foothills/Hebra's Hill Chest 2/"
                     },
                     {
                         "name": "Stage Clear",
@@ -184,6 +280,38 @@
                 ],
                 "sections": [
                     {
+                        "name": "East Wing Pedestal 1",
+                        "ref": "Desert Temple/East Wing Pedestal 1/"
+                    },
+                    {
+                        "name": "East Wing Pedestal 2",
+                        "ref": "Desert Temple/East Wing Pedestal 2/"
+                    },
+                    {
+                        "name": "East Wing Pedestal 3",
+                        "ref": "Desert Temple/East Wing Pedestal 3/"
+                    },
+                    {
+                        "name": "East Wing Pedestal 4",
+                        "ref": "Desert Temple/East Wing Pedestal 4/"
+                    },
+                    {
+                        "name": "Pull Switch Room Pedestal 1",
+                        "ref": "Desert Temple/Pull Switch Room Pedestal 1/"
+                    },
+                    {
+                        "name": "Pull Switch Room Pedestal 2",
+                        "ref": "Desert Temple/Pull Switch Room Pedestal 2/"
+                    },
+                    {
+                        "name": "Pull Switch Room Pedestal 3",
+                        "ref": "Desert Temple/Pull Switch Room Pedestal 3/"
+                    },
+                    {
+                        "name": "Pull Switch Room Pedestal 4",
+                        "ref": "Desert Temple/Pull Switch Room Pedestal 4/"
+                    },
+                    {
                         "name": "Laser Room Right Chest",
                         "ref": "Desert Temple/Laser Room Right Chest/"
                     },
@@ -204,12 +332,32 @@
                         "ref": "Desert Temple/Eyegore Room Left Chest/"
                     },
                     {
+                        "name": "Eyegore Room Pedestal 1",
+                        "ref": "Desert Temple/Eyegore Room Pedestal 1/"
+                    },
+                    {
+                        "name": "Eyegore Room Pedestal 2",
+                        "ref": "Desert Temple/Eyegore Room Pedestal 2/"
+                    },
+                    {
+                        "name": "Eyegore Room Pedestal 3",
+                        "ref": "Desert Temple/Eyegore Room Pedestal 3/"
+                    },
+                    {
+                        "name": "Eyegore Room Pedestal 4",
+                        "ref": "Desert Temple/Eyegore Room Pedestal 4/"
+                    },
+                    {
                         "name": "North Switch Room Chest 1",
                         "ref": "Desert Temple/North Switch Room Chest 1/"
                     },
                     {
                         "name": "North Switch Room Chest 2",
                         "ref": "Desert Temple/North Switch Room Chest 2/"
+                    },
+                    {
+                        "name": "Armos Circle Pedestal",
+                        "ref": "Desert Temple/Armos Circle Pedestal/"
                     },
                     {
                         "name": "Stage Clear",
@@ -257,6 +405,22 @@
                     {
                         "name": "Gerudo Town Left House Chest",
                         "ref": "Desert of Doubt/Gerudo Town Left House Chest/"
+                    },
+                    {
+                        "name": "Gerudo Town North Pedestal 1",
+                        "ref": "Desert of Doubt/Gerudo Town North Pedestal 1/"
+                    },
+                    {
+                        "name": "Gerudo Town North Pedestal 2",
+                        "ref": "Desert of Doubt/Gerudo Town North Pedestal 2/"
+                    },
+                    {
+                        "name": "Gerudo Town North Pedestal 3",
+                        "ref": "Desert of Doubt/Gerudo Town North Pedestal 3/"
+                    },
+                    {
+                        "name": "Gerudo Town North Pedestal 4",
+                        "ref": "Desert of Doubt/Gerudo Town North Pedestal 4/"
                     },
                     {
                         "name": "Gerudo Town North Chest",
@@ -359,6 +523,10 @@
                         "ref": "Desert of Doubt/Desert Crater Bomb Cave Chest 2/"
                     },
                     {
+                        "name": "Red Royal Jewel",
+                        "ref": "Desert of Doubt/Red Royal Jewel/"
+                    },
+                    {
                         "name": "Stage Clear",
                         "ref": "Desert of Doubt/Stage Clear/"
                     }
@@ -398,6 +566,30 @@
                         "ref": "Eastern Temple/Entrance Chest 2/"
                     },
                     {
+                        "name": "Center Room Pedestal",
+                        "ref": "Eastern Temple/Center Room Pedestal/"
+                    },
+                    {
+                        "name": "North East Room Pedestal 1",
+                        "ref": "Eastern Temple/North East Room Pedestal 1/"
+                    },
+                    {
+                        "name": "North East Room Pedestal 2",
+                        "ref": "Eastern Temple/North East Room Pedestal 2/"
+                    },
+                    {
+                        "name": "North East Room Pedestal 3",
+                        "ref": "Eastern Temple/North East Room Pedestal 3/"
+                    },
+                    {
+                        "name": "North East Room Pedestal 4",
+                        "ref": "Eastern Temple/North East Room Pedestal 4/"
+                    },
+                    {
+                        "name": "East Room Pedestal",
+                        "ref": "Eastern Temple/East Room Pedestal/"
+                    },
+                    {
                         "name": "East Room Right Chest",
                         "ref": "Eastern Temple/East Room Right Chest/"
                     },
@@ -434,6 +626,10 @@
                         "ref": "Eastern Temple/South Room Chest 2/"
                     },
                     {
+                        "name": "South Room Right Pedestal",
+                        "ref": "Eastern Temple/South Room Right Pedestal/"
+                    },
+                    {
                         "name": "West Room Chest 1",
                         "ref": "Eastern Temple/West Room Chest 1/"
                     },
@@ -454,6 +650,10 @@
                         "ref": "Eastern Temple/South West Room Chest/"
                     },
                     {
+                        "name": "South Room Left Pedestal",
+                        "ref": "Eastern Temple/South Room Left Pedestal/"
+                    },
+                    {
                         "name": "North Room Chest 1",
                         "ref": "Eastern Temple/North Room Chest 1/"
                     },
@@ -462,12 +662,32 @@
                         "ref": "Eastern Temple/North Room Chest 2/"
                     },
                     {
+                        "name": "North Room Chest",
+                        "ref": "Eastern Temple/North Room Chest/"
+                    },
+                    {
                         "name": "Battle Room Right Chest",
                         "ref": "Eastern Temple/Battle Room Right Chest/"
                     },
                     {
                         "name": "Battle Room Left Chest",
                         "ref": "Eastern Temple/Battle Room Left Chest/"
+                    },
+                    {
+                        "name": "Boss Room Pedestal 1",
+                        "ref": "Eastern Temple/Boss Room Pedestal 1/"
+                    },
+                    {
+                        "name": "Boss Room Pedestal 2",
+                        "ref": "Eastern Temple/Boss Room Pedestal 2/"
+                    },
+                    {
+                        "name": "Boss Room Pedestal 3",
+                        "ref": "Eastern Temple/Boss Room Pedestal 3/"
+                    },
+                    {
+                        "name": "Boss Room Pedestal 4",
+                        "ref": "Eastern Temple/Boss Room Pedestal 4/"
                     },
                     {
                         "name": "Stage Clear",
@@ -501,12 +721,44 @@
                 ],
                 "sections": [
                     {
+                        "name": "South Frozen Lake Pedestal 1",
+                        "ref": "Frozen Hyrule/South Frozen Lake Pedestal 1/"
+                    },
+                    {
+                        "name": "South Frozen Lake Pedestal 2",
+                        "ref": "Frozen Hyrule/South Frozen Lake Pedestal 2/"
+                    },
+                    {
+                        "name": "South Frozen Lake Pedestal 3",
+                        "ref": "Frozen Hyrule/South Frozen Lake Pedestal 3/"
+                    },
+                    {
+                        "name": "South Frozen Lake Pedestal 4",
+                        "ref": "Frozen Hyrule/South Frozen Lake Pedestal 4/"
+                    },
+                    {
                         "name": "House South Chest",
                         "ref": "Frozen Hyrule/House South Chest/"
                     },
                     {
                         "name": "East Wing Zigzag Chest",
                         "ref": "Frozen Hyrule/East Wing Zigzag Chest/"
+                    },
+                    {
+                        "name": "East Wing North Pedestal 1",
+                        "ref": "Frozen Hyrule/East Wing North Pedestal 1/"
+                    },
+                    {
+                        "name": "East Wing North Pedestal 2",
+                        "ref": "Frozen Hyrule/East Wing North Pedestal 2/"
+                    },
+                    {
+                        "name": "East Wing North Pedestal 3",
+                        "ref": "Frozen Hyrule/East Wing North Pedestal 3/"
+                    },
+                    {
+                        "name": "East Wing North Pedestal 4",
+                        "ref": "Frozen Hyrule/East Wing North Pedestal 4/"
                     },
                     {
                         "name": "House West Chest",
@@ -517,8 +769,36 @@
                         "ref": "Frozen Hyrule/House Chest/"
                     },
                     {
+                        "name": "House Pedestal 1",
+                        "ref": "Frozen Hyrule/House Pedestal 1/"
+                    },
+                    {
+                        "name": "House Pedestal 2",
+                        "ref": "Frozen Hyrule/House Pedestal 2/"
+                    },
+                    {
+                        "name": "House Pedestal 3",
+                        "ref": "Frozen Hyrule/House Pedestal 3/"
+                    },
+                    {
+                        "name": "House Pedestal 4",
+                        "ref": "Frozen Hyrule/House Pedestal 4/"
+                    },
+                    {
+                        "name": "House Pedestal 5",
+                        "ref": "Frozen Hyrule/House Pedestal 5/"
+                    },
+                    {
                         "name": "House North Chest",
                         "ref": "Frozen Hyrule/House North Chest/"
+                    },
+                    {
+                        "name": "West Cave Pedestal 1",
+                        "ref": "Frozen Hyrule/West Cave Pedestal 1/"
+                    },
+                    {
+                        "name": "West Cave Pedestal 2",
+                        "ref": "Frozen Hyrule/West Cave Pedestal 2/"
                     },
                     {
                         "name": "West Frozen Lake Chest 1",
@@ -531,6 +811,10 @@
                     {
                         "name": "West Wing Chest",
                         "ref": "Frozen Hyrule/West Wing Chest/"
+                    },
+                    {
+                        "name": "Purple Royal Jewel",
+                        "ref": "Frozen Hyrule/Purple Royal Jewel/"
                     },
                     {
                         "name": "Stage Clear",
@@ -588,6 +872,22 @@
                         "ref": "Hyrule Castle/Castle Wall Left Chest 2/"
                     },
                     {
+                        "name": "Castle Wall Left Pedestal 1",
+                        "ref": "Hyrule Castle/Castle Wall Left Pedestal 1/"
+                    },
+                    {
+                        "name": "Castle Wall Left Pedestal 2",
+                        "ref": "Hyrule Castle/Castle Wall Left Pedestal 2/"
+                    },
+                    {
+                        "name": "Castle Wall Right Pedestal 1",
+                        "ref": "Hyrule Castle/Castle Wall Right Pedestal 1/"
+                    },
+                    {
+                        "name": "Castle Wall Right Pedestal 2",
+                        "ref": "Hyrule Castle/Castle Wall Right Pedestal 2/"
+                    },
+                    {
                         "name": "Castle Wall Right Yard Chest 1",
                         "ref": "Hyrule Castle/Castle Wall Right Yard Chest 1/"
                     },
@@ -598,6 +898,22 @@
                     {
                         "name": "Castle Wall Right Inner Chest",
                         "ref": "Hyrule Castle/Castle Wall Right Inner Chest/"
+                    },
+                    {
+                        "name": "Inner Wall Right Pedestal 1",
+                        "ref": "Hyrule Castle/Inner Wall Right Pedestal 1/"
+                    },
+                    {
+                        "name": "Inner Wall Right Pedestal 2",
+                        "ref": "Hyrule Castle/Inner Wall Right Pedestal 2/"
+                    },
+                    {
+                        "name": "Inner Wall Right Pedestal 3",
+                        "ref": "Hyrule Castle/Inner Wall Right Pedestal 3/"
+                    },
+                    {
+                        "name": "Inner Wall Right Pedestal 4",
+                        "ref": "Hyrule Castle/Inner Wall Right Pedestal 4/"
                     },
                     {
                         "name": "Throne Wall Left Chest",
@@ -651,6 +967,26 @@
                         "ref": "Infiltration of Hyrule Castle/Outside Jail Chest/"
                     },
                     {
+                        "name": "Outside Jail Pedestal 1",
+                        "ref": "Infiltration of Hyrule Castle/Outside Jail Pedestal 1/"
+                    },
+                    {
+                        "name": "Outside Jail Pedestal 2",
+                        "ref": "Infiltration of Hyrule Castle/Outside Jail Pedestal 2/"
+                    },
+                    {
+                        "name": "Outside Jail Pedestal 3",
+                        "ref": "Infiltration of Hyrule Castle/Outside Jail Pedestal 3/"
+                    },
+                    {
+                        "name": "Outside Jail Pedestal 4",
+                        "ref": "Infiltration of Hyrule Castle/Outside Jail Pedestal 4/"
+                    },
+                    {
+                        "name": "Outside Jail Pedestal 5",
+                        "ref": "Infiltration of Hyrule Castle/Outside Jail Pedestal 5/"
+                    },
+                    {
                         "name": "Wall East Chest 1",
                         "ref": "Infiltration of Hyrule Castle/Wall East Chest 1/"
                     },
@@ -675,6 +1011,26 @@
                         "ref": "Infiltration of Hyrule Castle/Basement Stairs Room Moon Gate Chest/"
                     },
                     {
+                        "name": "Basement Stairs Room Pedestal 1",
+                        "ref": "Infiltration of Hyrule Castle/Basement Stairs Room Pedestal 1/"
+                    },
+                    {
+                        "name": "Basement Stairs Room Pedestal 2",
+                        "ref": "Infiltration of Hyrule Castle/Basement Stairs Room Pedestal 2/"
+                    },
+                    {
+                        "name": "Basement Stairs Room Pedestal 3",
+                        "ref": "Infiltration of Hyrule Castle/Basement Stairs Room Pedestal 3/"
+                    },
+                    {
+                        "name": "Basement Stairs Room Pedestal 4",
+                        "ref": "Infiltration of Hyrule Castle/Basement Stairs Room Pedestal 4/"
+                    },
+                    {
+                        "name": "Basement Stairs Room Pedestal 5",
+                        "ref": "Infiltration of Hyrule Castle/Basement Stairs Room Pedestal 5/"
+                    },
+                    {
                         "name": "Eye Void Room Chest 1",
                         "ref": "Infiltration of Hyrule Castle/Eye Void Room Chest 1/"
                     },
@@ -685,6 +1041,22 @@
                     {
                         "name": "Eye Void Room Chest 3",
                         "ref": "Infiltration of Hyrule Castle/Eye Void Room Chest 3/"
+                    },
+                    {
+                        "name": "Fire Void Room Pedestal 1",
+                        "ref": "Infiltration of Hyrule Castle/Fire Void Room Pedestal 1/"
+                    },
+                    {
+                        "name": "Fire Void Room Pedestal 2",
+                        "ref": "Infiltration of Hyrule Castle/Fire Void Room Pedestal 2/"
+                    },
+                    {
+                        "name": "Fire Void Room Pedestal 3",
+                        "ref": "Infiltration of Hyrule Castle/Fire Void Room Pedestal 3/"
+                    },
+                    {
+                        "name": "Fire Void Room Pedestal 4",
+                        "ref": "Infiltration of Hyrule Castle/Fire Void Room Pedestal 4/"
                     },
                     {
                         "name": "Yard Jail Chest",
@@ -730,6 +1102,10 @@
                 ],
                 "sections": [
                     {
+                        "name": "Entrance Pedestal",
+                        "ref": "Kakariko Village/Entrance Pedestal/"
+                    },
+                    {
                         "name": "South East House Chest 1",
                         "ref": "Kakariko Village/South East House Chest 1/"
                     },
@@ -756,6 +1132,14 @@
                     {
                         "name": "South West Left Hole Chest",
                         "ref": "Kakariko Village/South West Left Hole Chest/"
+                    },
+                    {
+                        "name": "North West Pedestal 1",
+                        "ref": "Kakariko Village/North West Pedestal 1/"
+                    },
+                    {
+                        "name": "North West Pedestal 2",
+                        "ref": "Kakariko Village/North West Pedestal 2/"
                     },
                     {
                         "name": "North West Chest",
@@ -786,12 +1170,24 @@
                         "ref": "Kakariko Village/North East House Chest 2/"
                     },
                     {
+                        "name": "East Dig Pedestal",
+                        "ref": "Kakariko Village/East Dig Pedestal/"
+                    },
+                    {
+                        "name": "Maze Pedestal",
+                        "ref": "Kakariko Village/Maze Pedestal/"
+                    },
+                    {
                         "name": "Maze Chest",
                         "ref": "Kakariko Village/Maze Chest/"
                     },
                     {
                         "name": "Lake Chest",
                         "ref": "Kakariko Village/Lake Chest/"
+                    },
+                    {
+                        "name": "Green Royal Jewel",
+                        "ref": "Kakariko Village/Green Royal Jewel/"
                     },
                     {
                         "name": "Stage Clear",
@@ -825,12 +1221,20 @@
                 ],
                 "sections": [
                     {
+                        "name": "Broken Bridge Pedestal",
+                        "ref": "Lake Hylia/Broken Bridge Pedestal/"
+                    },
+                    {
                         "name": "River Passage Chest",
                         "ref": "Lake Hylia/River Passage Chest/"
                     },
                     {
                         "name": "Waterfall Climb Chest",
                         "ref": "Lake Hylia/Waterfall Climb Chest/"
+                    },
+                    {
+                        "name": "Waterfall Climb Pedestal",
+                        "ref": "Lake Hylia/Waterfall Climb Pedestal/"
                     },
                     {
                         "name": "Lake Cave Chest 1",
@@ -847,6 +1251,10 @@
                     {
                         "name": "Waterfall Bottom Chest 2",
                         "ref": "Lake Hylia/Waterfall Bottom Chest 2/"
+                    },
+                    {
+                        "name": "Waterfall Bottom Pedestal",
+                        "ref": "Lake Hylia/Waterfall Bottom Pedestal/"
                     },
                     {
                         "name": "Waterfall Bottom River Pasage Chest",
@@ -900,8 +1308,20 @@
                         "ref": "Lost Woods/North Woods Exit Chest/"
                     },
                     {
+                        "name": "North Woods Exit Pedestal",
+                        "ref": "Lost Woods/North Woods Exit Pedestal/"
+                    },
+                    {
                         "name": "East Woods Moon Gate Chest",
                         "ref": "Lost Woods/East Woods Moon Gate Chest/"
+                    },
+                    {
+                        "name": "East Woods Moon Gate Pedestal 1",
+                        "ref": "Lost Woods/East Woods Moon Gate Pedestal 1/"
+                    },
+                    {
+                        "name": "East Woods Moon Gate Pedestal 2",
+                        "ref": "Lost Woods/East Woods Moon Gate Pedestal 2/"
                     },
                     {
                         "name": "East Woods Switches Chest 1",
@@ -910,6 +1330,22 @@
                     {
                         "name": "East Woods Switches Chest 2",
                         "ref": "Lost Woods/East Woods Switches Chest 2/"
+                    },
+                    {
+                        "name": "South Woods Storage Pedestal 1",
+                        "ref": "Lost Woods/South Woods Storage Pedestal 1/"
+                    },
+                    {
+                        "name": "South Woods Storage Pedestal 2",
+                        "ref": "Lost Woods/South Woods Storage Pedestal 2/"
+                    },
+                    {
+                        "name": "South Woods Storage Pedestal 3",
+                        "ref": "Lost Woods/South Woods Storage Pedestal 3/"
+                    },
+                    {
+                        "name": "South Woods Storage Pedestal 4",
+                        "ref": "Lost Woods/South Woods Storage Pedestal 4/"
                     },
                     {
                         "name": "North Woods Storage Right Hole Chest",
@@ -928,12 +1364,52 @@
                         "ref": "Lost Woods/North Woods Storage Left Hole Chest 3/"
                     },
                     {
+                        "name": "North Woods Storage Pedestal 1",
+                        "ref": "Lost Woods/North Woods Storage Pedestal 1/"
+                    },
+                    {
+                        "name": "North Woods Storage Pedestal 2",
+                        "ref": "Lost Woods/North Woods Storage Pedestal 2/"
+                    },
+                    {
+                        "name": "North Woods Storage Pedestal 3",
+                        "ref": "Lost Woods/North Woods Storage Pedestal 3/"
+                    },
+                    {
+                        "name": "North Woods Storage Pedestal 4",
+                        "ref": "Lost Woods/North Woods Storage Pedestal 4/"
+                    },
+                    {
                         "name": "West Woods Switches Chest",
                         "ref": "Lost Woods/West Woods Switches Chest/"
                     },
                     {
+                        "name": "West Woods Switches Pedestal 1",
+                        "ref": "Lost Woods/West Woods Switches Pedestal 1/"
+                    },
+                    {
+                        "name": "West Woods Switches Pedestal 2",
+                        "ref": "Lost Woods/West Woods Switches Pedestal 2/"
+                    },
+                    {
+                        "name": "West Woods Switches Pedestal 3",
+                        "ref": "Lost Woods/West Woods Switches Pedestal 3/"
+                    },
+                    {
+                        "name": "West Woods Switches Pedestal 4",
+                        "ref": "Lost Woods/West Woods Switches Pedestal 4/"
+                    },
+                    {
                         "name": "Central Woods Kill Chest",
                         "ref": "Lost Woods/Central Woods Kill Chest/"
+                    },
+                    {
+                        "name": "Central Woods Kill Chest 2",
+                        "ref": "Lost Woods/Central Woods Kill Chest 2/"
+                    },
+                    {
+                        "name": "Central Woods Kill Chest 3",
+                        "ref": "Lost Woods/Central Woods Kill Chest 3/"
                     },
                     {
                         "name": "Central Woods Right Chest",
@@ -958,6 +1434,14 @@
                     {
                         "name": "South Woods Pot Storage Chest 3",
                         "ref": "Lost Woods/South Woods Pot Storage Chest 3/"
+                    },
+                    {
+                        "name": "South Woods Pot Storage Chest 4",
+                        "ref": "Lost Woods/South Woods Pot Storage Chest 4/"
+                    },
+                    {
+                        "name": "South Woods Pot Storage Chest 5",
+                        "ref": "Lost Woods/South Woods Pot Storage Chest 5/"
                     },
                     {
                         "name": "Stage Clear",
@@ -1131,6 +1615,62 @@
                         "ref": "Palace of Winds/2F North West Center Chest 2/"
                     },
                     {
+                        "name": "2F Central Pedestal 1",
+                        "ref": "Palace of Winds/2F Central Pedestal 1/"
+                    },
+                    {
+                        "name": "2F Central Pedestal 2",
+                        "ref": "Palace of Winds/2F Central Pedestal 2/"
+                    },
+                    {
+                        "name": "2F Central Pedestal 3",
+                        "ref": "Palace of Winds/2F Central Pedestal 3/"
+                    },
+                    {
+                        "name": "2F Central Pedestal 4",
+                        "ref": "Palace of Winds/2F Central Pedestal 4/"
+                    },
+                    {
+                        "name": "2F Central Pedestal 5",
+                        "ref": "Palace of Winds/2F Central Pedestal 5/"
+                    },
+                    {
+                        "name": "2F Central Pedestal 6",
+                        "ref": "Palace of Winds/2F Central Pedestal 6/"
+                    },
+                    {
+                        "name": "2F Central Pedestal 7",
+                        "ref": "Palace of Winds/2F Central Pedestal 7/"
+                    },
+                    {
+                        "name": "2F Central Pedestal 8",
+                        "ref": "Palace of Winds/2F Central Pedestal 8/"
+                    },
+                    {
+                        "name": "2F Central Pedestal 9",
+                        "ref": "Palace of Winds/2F Central Pedestal 9/"
+                    },
+                    {
+                        "name": "2F Central Pedestal 10",
+                        "ref": "Palace of Winds/2F Central Pedestal 10/"
+                    },
+                    {
+                        "name": "2F Central Pedestal 11",
+                        "ref": "Palace of Winds/2F Central Pedestal 11/"
+                    },
+                    {
+                        "name": "2F Central Pedestal 12",
+                        "ref": "Palace of Winds/2F Central Pedestal 12/"
+                    },
+                    {
+                        "name": "2F Central Pedestal 13",
+                        "ref": "Palace of Winds/2F Central Pedestal 13/"
+                    },
+                    {
+                        "name": "2F Central Pedestal 14",
+                        "ref": "Palace of Winds/2F Central Pedestal 14/"
+                    },
+                    {
                         "name": "2F Central Top Left Chest",
                         "ref": "Palace of Winds/2F Central Top Left Chest/"
                     },
@@ -1187,8 +1727,32 @@
                         "ref": "Palace of Winds/Descent B5F Right Chest 2/"
                     },
                     {
+                        "name": "Descent B5F Pedestal 1",
+                        "ref": "Palace of Winds/Descent B5F Pedestal 1/"
+                    },
+                    {
+                        "name": "Descent B5F Pedestal 2",
+                        "ref": "Palace of Winds/Descent B5F Pedestal 2/"
+                    },
+                    {
+                        "name": "Descent B5F Pedestal 3",
+                        "ref": "Palace of Winds/Descent B5F Pedestal 3/"
+                    },
+                    {
+                        "name": "Descent B5F Pedestal 4",
+                        "ref": "Palace of Winds/Descent B5F Pedestal 4/"
+                    },
+                    {
                         "name": "Descent B6F Chest",
                         "ref": "Palace of Winds/Descent B6F Chest/"
+                    },
+                    {
+                        "name": "Descent B6F Pedestal",
+                        "ref": "Palace of Winds/Descent B6F Pedestal/"
+                    },
+                    {
+                        "name": "Ganon's Defeat!",
+                        "ref": "Palace of Winds/Ganon's Defeat!/"
                     }
                 ],
                 "map_locations": [
@@ -1238,12 +1802,60 @@
                         "ref": "Pyramid/Small Rooms Bottom Chest/"
                     },
                     {
+                        "name": "Center Corridor Pedestal 1",
+                        "ref": "Pyramid/Center Corridor Pedestal 1/"
+                    },
+                    {
+                        "name": "Center Corridor Pedestal 2",
+                        "ref": "Pyramid/Center Corridor Pedestal 2/"
+                    },
+                    {
+                        "name": "Center Corridor Pedestal 3",
+                        "ref": "Pyramid/Center Corridor Pedestal 3/"
+                    },
+                    {
+                        "name": "Center Corridor Pedestal 4",
+                        "ref": "Pyramid/Center Corridor Pedestal 4/"
+                    },
+                    {
+                        "name": "South West Pedestal 1",
+                        "ref": "Pyramid/South West Pedestal 1/"
+                    },
+                    {
+                        "name": "South West Pedestal 2",
+                        "ref": "Pyramid/South West Pedestal 2/"
+                    },
+                    {
+                        "name": "South West Pedestal 3",
+                        "ref": "Pyramid/South West Pedestal 3/"
+                    },
+                    {
+                        "name": "South West Pedestal 4",
+                        "ref": "Pyramid/South West Pedestal 4/"
+                    },
+                    {
                         "name": "North East Chest 1",
                         "ref": "Pyramid/North East Chest 1/"
                     },
                     {
                         "name": "North East Chest 2",
                         "ref": "Pyramid/North East Chest 2/"
+                    },
+                    {
+                        "name": "South East Pedestal 1",
+                        "ref": "Pyramid/South East Pedestal 1/"
+                    },
+                    {
+                        "name": "South East Pedestal 2",
+                        "ref": "Pyramid/South East Pedestal 2/"
+                    },
+                    {
+                        "name": "South East Pedestal 3",
+                        "ref": "Pyramid/South East Pedestal 3/"
+                    },
+                    {
+                        "name": "South East Pedestal 4",
+                        "ref": "Pyramid/South East Pedestal 4/"
                     },
                     {
                         "name": "Center Moon Gate Center Chest",
@@ -1294,6 +1906,10 @@
                         "ref": "Pyramid/Center Room Bomb Wall Chest/"
                     },
                     {
+                        "name": "North Corridor Pedestal",
+                        "ref": "Pyramid/North Corridor Pedestal/"
+                    },
+                    {
                         "name": "Stage Clear",
                         "ref": "Pyramid/Stage Clear/"
                     }
@@ -1333,6 +1949,22 @@
                         "ref": "Realm of the Heavens/South West Side Chest 2/"
                     },
                     {
+                        "name": "South West Side Pedestal 1",
+                        "ref": "Realm of the Heavens/South West Side Pedestal 1/"
+                    },
+                    {
+                        "name": "South West Side Pedestal 2",
+                        "ref": "Realm of the Heavens/South West Side Pedestal 2/"
+                    },
+                    {
+                        "name": "South West Side Pedestal 3",
+                        "ref": "Realm of the Heavens/South West Side Pedestal 3/"
+                    },
+                    {
+                        "name": "South West Side Pedestal 4",
+                        "ref": "Realm of the Heavens/South West Side Pedestal 4/"
+                    },
+                    {
                         "name": "North West Side Chest",
                         "ref": "Realm of the Heavens/North West Side Chest/"
                     },
@@ -1349,8 +1981,56 @@
                         "ref": "Realm of the Heavens/West Moving Clouds Chest/"
                     },
                     {
+                        "name": "North East Side Pedestal 1",
+                        "ref": "Realm of the Heavens/North East Side Pedestal 1/"
+                    },
+                    {
+                        "name": "North East Side Pedestal 2",
+                        "ref": "Realm of the Heavens/North East Side Pedestal 2/"
+                    },
+                    {
+                        "name": "North East Side Pedestal 3",
+                        "ref": "Realm of the Heavens/North East Side Pedestal 3/"
+                    },
+                    {
+                        "name": "North East Side Pedestal 4",
+                        "ref": "Realm of the Heavens/North East Side Pedestal 4/"
+                    },
+                    {
                         "name": "Rainbow Bridges Chest",
                         "ref": "Realm of the Heavens/Rainbow Bridges Chest/"
+                    },
+                    {
+                        "name": "Rainbow Bridges Pedestal",
+                        "ref": "Realm of the Heavens/Rainbow Bridges Pedestal/"
+                    },
+                    {
+                        "name": "Rainbow Bridges Pedestal 2",
+                        "ref": "Realm of the Heavens/Rainbow Bridges Pedestal 2/"
+                    },
+                    {
+                        "name": "Rainbow Bridges Pedestal 3",
+                        "ref": "Realm of the Heavens/Rainbow Bridges Pedestal 3/"
+                    },
+                    {
+                        "name": "Rainbow Bridges Pedestal 4",
+                        "ref": "Realm of the Heavens/Rainbow Bridges Pedestal 4/"
+                    },
+                    {
+                        "name": "Moving Platform Pedestal 1",
+                        "ref": "Realm of the Heavens/Moving Platform Pedestal 1/"
+                    },
+                    {
+                        "name": "Moving Platform Pedestal 2",
+                        "ref": "Realm of the Heavens/Moving Platform Pedestal 2/"
+                    },
+                    {
+                        "name": "Moving Platform Pedestal 3",
+                        "ref": "Realm of the Heavens/Moving Platform Pedestal 3/"
+                    },
+                    {
+                        "name": "Moving Platform Pedestal 4",
+                        "ref": "Realm of the Heavens/Moving Platform Pedestal 4/"
                     },
                     {
                         "name": "Boss Arena Chest 1",
@@ -1412,12 +2092,20 @@
                         "ref": "Temple of Darkness/Entrance Chest 3/"
                     },
                     {
+                        "name": "Entrance Pedestal",
+                        "ref": "Temple of Darkness/Entrance Pedestal/"
+                    },
+                    {
                         "name": "Top Stairs Right Chest",
                         "ref": "Temple of Darkness/Top Stairs Right Chest/"
                     },
                     {
                         "name": "Top Stairs Center Chest",
                         "ref": "Temple of Darkness/Top Stairs Center Chest/"
+                    },
+                    {
+                        "name": "Top Stairs Pedestal",
+                        "ref": "Temple of Darkness/Top Stairs Pedestal/"
                     },
                     {
                         "name": "Top Stairs Top Chest 1",
@@ -1432,8 +2120,24 @@
                         "ref": "Temple of Darkness/Top Stairs Hole Chest/"
                     },
                     {
+                        "name": "Spike Room Down Pedestal 1",
+                        "ref": "Temple of Darkness/Spike Room Down Pedestal 1/"
+                    },
+                    {
+                        "name": "Spike Room Down Pedestal 2",
+                        "ref": "Temple of Darkness/Spike Room Down Pedestal 2/"
+                    },
+                    {
+                        "name": "Spike Room Down Pedestal 3",
+                        "ref": "Temple of Darkness/Spike Room Down Pedestal 3/"
+                    },
+                    {
                         "name": "Spike Room Right Chest",
                         "ref": "Temple of Darkness/Spike Room Right Chest/"
+                    },
+                    {
+                        "name": "Spike Room Right Pedestal",
+                        "ref": "Temple of Darkness/Spike Room Right Pedestal/"
                     },
                     {
                         "name": "Spike Room Left Center Chest 1",
@@ -1464,12 +2168,48 @@
                         "ref": "Temple of Darkness/Void I Room Chest/"
                     },
                     {
+                        "name": "Void I Room Pedestal",
+                        "ref": "Temple of Darkness/Void I Room Pedestal/"
+                    },
+                    {
                         "name": "Void I Room Moon Gate Chest",
                         "ref": "Temple of Darkness/Void I Room Moon Gate Chest/"
                     },
                     {
                         "name": "Void Intersection Chest",
                         "ref": "Temple of Darkness/Void Intersection Chest/"
+                    },
+                    {
+                        "name": "Void Intersection Left Pedestal 1",
+                        "ref": "Temple of Darkness/Void Intersection Left Pedestal 1/"
+                    },
+                    {
+                        "name": "Void Intersection Left Pedestal 2",
+                        "ref": "Temple of Darkness/Void Intersection Left Pedestal 2/"
+                    },
+                    {
+                        "name": "Void Intersection Left Pedestal 3",
+                        "ref": "Temple of Darkness/Void Intersection Left Pedestal 3/"
+                    },
+                    {
+                        "name": "Void Intersection Left Pedestal 4",
+                        "ref": "Temple of Darkness/Void Intersection Left Pedestal 4/"
+                    },
+                    {
+                        "name": "Void Intersection Right Pedestal 1",
+                        "ref": "Temple of Darkness/Void Intersection Right Pedestal 1/"
+                    },
+                    {
+                        "name": "Void Intersection Right Pedestal 2",
+                        "ref": "Temple of Darkness/Void Intersection Right Pedestal 2/"
+                    },
+                    {
+                        "name": "Void Intersection Right Pedestal 3",
+                        "ref": "Temple of Darkness/Void Intersection Right Pedestal 3/"
+                    },
+                    {
+                        "name": "Void Intersection Right Pedestal 4",
+                        "ref": "Temple of Darkness/Void Intersection Right Pedestal 4/"
                     },
                     {
                         "name": "B1 Spike Room Chest",
@@ -1555,6 +2295,22 @@
                 ],
                 "sections": [
                     {
+                        "name": "Start Pedestal 1",
+                        "ref": "The Coast/Start Pedestal 1/"
+                    },
+                    {
+                        "name": "Start Pedestal 2",
+                        "ref": "The Coast/Start Pedestal 2/"
+                    },
+                    {
+                        "name": "Start Pedestal 3",
+                        "ref": "The Coast/Start Pedestal 3/"
+                    },
+                    {
+                        "name": "Start Pedestal 4",
+                        "ref": "The Coast/Start Pedestal 4/"
+                    },
+                    {
                         "name": "Start Cave Chest 1",
                         "ref": "The Coast/Start Cave Chest 1/"
                     },
@@ -1565,6 +2321,14 @@
                     {
                         "name": "Left Beach Chest",
                         "ref": "The Coast/Left Beach Chest/"
+                    },
+                    {
+                        "name": "Left Beach Pedestal 1",
+                        "ref": "The Coast/Left Beach Pedestal 1/"
+                    },
+                    {
+                        "name": "Left Beach Pedestal 2",
+                        "ref": "The Coast/Left Beach Pedestal 2/"
                     },
                     {
                         "name": "House Chest",
@@ -1579,12 +2343,32 @@
                         "ref": "The Coast/House Beach Cave Chest/"
                     },
                     {
+                        "name": "House Beach Cave Pedestal 1",
+                        "ref": "The Coast/House Beach Cave Pedestal 1/"
+                    },
+                    {
+                        "name": "House Beach Cave Pedestal 2",
+                        "ref": "The Coast/House Beach Cave Pedestal 2/"
+                    },
+                    {
                         "name": "Right Beach Left Cave Chest",
                         "ref": "The Coast/Right Beach Left Cave Chest/"
                     },
                     {
                         "name": "Right Beach Right Cave Chest",
                         "ref": "The Coast/Right Beach Right Cave Chest/"
+                    },
+                    {
+                        "name": "River Mouth Pedestal 1",
+                        "ref": "The Coast/River Mouth Pedestal 1/"
+                    },
+                    {
+                        "name": "River Mouth Pedestal 2",
+                        "ref": "The Coast/River Mouth Pedestal 2/"
+                    },
+                    {
+                        "name": "Maze Left Hole Pedestal",
+                        "ref": "The Coast/Maze Left Hole Pedestal/"
                     },
                     {
                         "name": "Grass Hole Chest",
@@ -1650,8 +2434,32 @@
                         "ref": "The Dark Cloud/2D Entrance Chest/"
                     },
                     {
+                        "name": "2D Entrance Pedestal",
+                        "ref": "The Dark Cloud/2D Entrance Pedestal/"
+                    },
+                    {
+                        "name": "2D Ascent Pedestal",
+                        "ref": "The Dark Cloud/2D Ascent Pedestal/"
+                    },
+                    {
                         "name": "2D Cannons Chest",
                         "ref": "The Dark Cloud/2D Cannons Chest/"
+                    },
+                    {
+                        "name": "3D Entrance Pedestal 1",
+                        "ref": "The Dark Cloud/3D Entrance Pedestal 1/"
+                    },
+                    {
+                        "name": "3D Entrance Pedestal 2",
+                        "ref": "The Dark Cloud/3D Entrance Pedestal 2/"
+                    },
+                    {
+                        "name": "3D Entrance Pedestal 3",
+                        "ref": "The Dark Cloud/3D Entrance Pedestal 3/"
+                    },
+                    {
+                        "name": "3D Entrance Pedestal 4",
+                        "ref": "The Dark Cloud/3D Entrance Pedestal 4/"
                     },
                     {
                         "name": "First Battle Chest",
@@ -1668,6 +2476,22 @@
                     {
                         "name": "Windy Room Chest",
                         "ref": "The Dark Cloud/Windy Room Chest/"
+                    },
+                    {
+                        "name": "Windy Room Pedestal 1",
+                        "ref": "The Dark Cloud/Windy Room Pedestal 1/"
+                    },
+                    {
+                        "name": "Windy Room Pedestal 2",
+                        "ref": "The Dark Cloud/Windy Room Pedestal 2/"
+                    },
+                    {
+                        "name": "Windy Room Pedestal 3",
+                        "ref": "The Dark Cloud/Windy Room Pedestal 3/"
+                    },
+                    {
+                        "name": "Windy Room Pedestal 4",
+                        "ref": "The Dark Cloud/Windy Room Pedestal 4/"
                     },
                     {
                         "name": "Treasure Room Right Chest",
@@ -1782,12 +2606,32 @@
                         "ref": "The Dark Cloud/Spike Maze North West Chest/"
                     },
                     {
+                        "name": "Candle Room Left Pedestal 1",
+                        "ref": "The Dark Cloud/Candle Room Left Pedestal 1/"
+                    },
+                    {
+                        "name": "Candle Room Left Pedestal 2",
+                        "ref": "The Dark Cloud/Candle Room Left Pedestal 2/"
+                    },
+                    {
+                        "name": "Candle Room Right Pedestal 1",
+                        "ref": "The Dark Cloud/Candle Room Right Pedestal 1/"
+                    },
+                    {
+                        "name": "Candle Room Right Pedestal 2",
+                        "ref": "The Dark Cloud/Candle Room Right Pedestal 2/"
+                    },
+                    {
                         "name": "Candle Room Chest 1",
                         "ref": "The Dark Cloud/Candle Room Chest 1/"
                     },
                     {
                         "name": "Candle Room Chest 2",
                         "ref": "The Dark Cloud/Candle Room Chest 2/"
+                    },
+                    {
+                        "name": "Dark Mirror",
+                        "ref": "The Dark Cloud/Dark Mirror/"
                     },
                     {
                         "name": "Stage Clear",
@@ -1837,6 +2681,22 @@
                         "ref": "The Field/Lon Lon Ranch Basement Chest 2/"
                     },
                     {
+                        "name": "Lon Lon Ranch Basement Pedestal 1",
+                        "ref": "The Field/Lon Lon Ranch Basement Pedestal 1/"
+                    },
+                    {
+                        "name": "Lon Lon Ranch Basement Pedestal 2",
+                        "ref": "The Field/Lon Lon Ranch Basement Pedestal 2/"
+                    },
+                    {
+                        "name": "Lon Lon Ranch Basement Pedestal 3",
+                        "ref": "The Field/Lon Lon Ranch Basement Pedestal 3/"
+                    },
+                    {
+                        "name": "Lon Lon Ranch Basement Pedestal 4",
+                        "ref": "The Field/Lon Lon Ranch Basement Pedestal 4/"
+                    },
+                    {
                         "name": "House Right Hole Chest",
                         "ref": "The Field/House Right Hole Chest/"
                     },
@@ -1865,20 +2725,40 @@
                         "ref": "The Field/Fairy Gap Chest/"
                     },
                     {
-                        "name": "Storeroom North North Hole Chest",
-                        "ref": "The Field/Storeroom North North Hole Chest/"
+                        "name": "Storage Pedestal 1",
+                        "ref": "The Field/Storage Pedestal 1/"
                     },
                     {
-                        "name": "Storeroom North West Hole Chest",
-                        "ref": "The Field/Storeroom North West Hole Chest/"
+                        "name": "Storage Pedestal 2",
+                        "ref": "The Field/Storage Pedestal 2/"
                     },
                     {
-                        "name": "Storeroom North East Hole Chest",
-                        "ref": "The Field/Storeroom North East Hole Chest/"
+                        "name": "Storage Pedestal 3",
+                        "ref": "The Field/Storage Pedestal 3/"
                     },
                     {
-                        "name": "Storeroom North South Hole Chest",
-                        "ref": "The Field/Storeroom North South Hole Chest/"
+                        "name": "Storage Pedestal 4",
+                        "ref": "The Field/Storage Pedestal 4/"
+                    },
+                    {
+                        "name": "Strange Cave Pedestal",
+                        "ref": "The Field/Strange Cave Pedestal/"
+                    },
+                    {
+                        "name": "Storage North North Hole Chest",
+                        "ref": "The Field/Storage North North Hole Chest/"
+                    },
+                    {
+                        "name": "Storage North West Hole Chest",
+                        "ref": "The Field/Storage North West Hole Chest/"
+                    },
+                    {
+                        "name": "Storage North East Hole Chest",
+                        "ref": "The Field/Storage North East Hole Chest/"
+                    },
+                    {
+                        "name": "Storage North South Hole Chest",
+                        "ref": "The Field/Storage North South Hole Chest/"
                     },
                     {
                         "name": "Movable House Hole Chest 1",
@@ -1887,6 +2767,26 @@
                     {
                         "name": "Movable House Hole Chest 2",
                         "ref": "The Field/Movable House Hole Chest 2/"
+                    },
+                    {
+                        "name": "Movable House Pedestal 1",
+                        "ref": "The Field/Movable House Pedestal 1/"
+                    },
+                    {
+                        "name": "Movable House Pedestal 2",
+                        "ref": "The Field/Movable House Pedestal 2/"
+                    },
+                    {
+                        "name": "Movable House Pedestal 3",
+                        "ref": "The Field/Movable House Pedestal 3/"
+                    },
+                    {
+                        "name": "Movable House Pedestal 4",
+                        "ref": "The Field/Movable House Pedestal 4/"
+                    },
+                    {
+                        "name": "Blue Royal Jewel",
+                        "ref": "The Field/Blue Royal Jewel/"
                     },
                     {
                         "name": "Stage Clear",
@@ -1924,8 +2824,32 @@
                         "ref": "The Ice Temple/Entrance Chest/"
                     },
                     {
+                        "name": "South Corridor Pedestal 1",
+                        "ref": "The Ice Temple/South Corridor Pedestal 1/"
+                    },
+                    {
+                        "name": "South Corridor Pedestal 2",
+                        "ref": "The Ice Temple/South Corridor Pedestal 2/"
+                    },
+                    {
                         "name": "Bomb Break Puzzle Chest",
                         "ref": "The Ice Temple/Bomb Break Puzzle Chest/"
+                    },
+                    {
+                        "name": "Bomb Break Puzzle Pedestal 1",
+                        "ref": "The Ice Temple/Bomb Break Puzzle Pedestal 1/"
+                    },
+                    {
+                        "name": "Bomb Break Puzzle Pedestal 2",
+                        "ref": "The Ice Temple/Bomb Break Puzzle Pedestal 2/"
+                    },
+                    {
+                        "name": "Bomb Break Puzzle Pedestal 3",
+                        "ref": "The Ice Temple/Bomb Break Puzzle Pedestal 3/"
+                    },
+                    {
+                        "name": "Bomb Break Puzzle Pedestal 4",
+                        "ref": "The Ice Temple/Bomb Break Puzzle Pedestal 4/"
                     },
                     {
                         "name": "T Split Center Chest",
@@ -1992,6 +2916,10 @@
                         "ref": "The Ice Temple/Fire Puzzle Chest 2/"
                     },
                     {
+                        "name": "2F Pedestal",
+                        "ref": "The Ice Temple/2F Pedestal/"
+                    },
+                    {
                         "name": "Stage Clear",
                         "ref": "The Ice Temple/Stage Clear/"
                     }
@@ -2023,6 +2951,42 @@
                 ],
                 "sections": [
                     {
+                        "name": "Start Left Cave Upper Pedestal 1",
+                        "ref": "The Mountain Path/Start Left Cave Upper Pedestal 1/"
+                    },
+                    {
+                        "name": "Start Left Cave Upper Pedestal 2",
+                        "ref": "The Mountain Path/Start Left Cave Upper Pedestal 2/"
+                    },
+                    {
+                        "name": "Start Left Cave Lower Pedestal 1",
+                        "ref": "The Mountain Path/Start Left Cave Lower Pedestal 1/"
+                    },
+                    {
+                        "name": "Start Left Cave Lower Pedestal 2",
+                        "ref": "The Mountain Path/Start Left Cave Lower Pedestal 2/"
+                    },
+                    {
+                        "name": "Start Left Cave Lower Pedestal 3",
+                        "ref": "The Mountain Path/Start Left Cave Lower Pedestal 3/"
+                    },
+                    {
+                        "name": "Start Left Cave Lower Pedestal 4",
+                        "ref": "The Mountain Path/Start Left Cave Lower Pedestal 4/"
+                    },
+                    {
+                        "name": "Platform Wall Center Pedestal 1",
+                        "ref": "The Mountain Path/Platform Wall Center Pedestal 1/"
+                    },
+                    {
+                        "name": "Platform Wall Center Pedestal 2",
+                        "ref": "The Mountain Path/Platform Wall Center Pedestal 2/"
+                    },
+                    {
+                        "name": "Platform Wall Center Pedestal 3",
+                        "ref": "The Mountain Path/Platform Wall Center Pedestal 3/"
+                    },
+                    {
                         "name": "Platform Wall Center Chest",
                         "ref": "The Mountain Path/Platform Wall Center Chest/"
                     },
@@ -2035,8 +2999,72 @@
                         "ref": "The Mountain Path/Platform Wall Right Chest 2/"
                     },
                     {
+                        "name": "Big Bombs Pedestal 1",
+                        "ref": "The Mountain Path/Big Bombs Pedestal 1/"
+                    },
+                    {
+                        "name": "Big Bombs Pedestal 2",
+                        "ref": "The Mountain Path/Big Bombs Pedestal 2/"
+                    },
+                    {
+                        "name": "House Pedestal 1",
+                        "ref": "The Mountain Path/House Pedestal 1/"
+                    },
+                    {
+                        "name": "House Pedestal 2",
+                        "ref": "The Mountain Path/House Pedestal 2/"
+                    },
+                    {
                         "name": "House Chest",
                         "ref": "The Mountain Path/House Chest/"
+                    },
+                    {
+                        "name": "Water Storage Pedestal 1",
+                        "ref": "The Mountain Path/Water Storage Pedestal 1/"
+                    },
+                    {
+                        "name": "Water Storage Pedestal 2",
+                        "ref": "The Mountain Path/Water Storage Pedestal 2/"
+                    },
+                    {
+                        "name": "Battle Left House Pedestal 1",
+                        "ref": "The Mountain Path/Battle Left House Pedestal 1/"
+                    },
+                    {
+                        "name": "Battle Left House Pedestal 2",
+                        "ref": "The Mountain Path/Battle Left House Pedestal 2/"
+                    },
+                    {
+                        "name": "Battle Left House Pedestal 3",
+                        "ref": "The Mountain Path/Battle Left House Pedestal 3/"
+                    },
+                    {
+                        "name": "Battle Left House Pedestal 4",
+                        "ref": "The Mountain Path/Battle Left House Pedestal 4/"
+                    },
+                    {
+                        "name": "Battle Right House Pedestal 1",
+                        "ref": "The Mountain Path/Battle Right House Pedestal 1/"
+                    },
+                    {
+                        "name": "Battle Right House Pedestal 2",
+                        "ref": "The Mountain Path/Battle Right House Pedestal 2/"
+                    },
+                    {
+                        "name": "Battle Right House Pedestal 3",
+                        "ref": "The Mountain Path/Battle Right House Pedestal 3/"
+                    },
+                    {
+                        "name": "Battle Right House Pedestal 4",
+                        "ref": "The Mountain Path/Battle Right House Pedestal 4/"
+                    },
+                    {
+                        "name": "Boss Battle Left Pedestal",
+                        "ref": "The Mountain Path/Boss Battle Left Pedestal/"
+                    },
+                    {
+                        "name": "Boss Battle Right Pedestal",
+                        "ref": "The Mountain Path/Boss Battle Right Pedestal/"
                     },
                     {
                         "name": "Stage Clear",
@@ -2074,6 +3102,38 @@
                         "ref": "The Swamp/East Cave Chest/"
                     },
                     {
+                        "name": "East Cave Pedestal 1",
+                        "ref": "The Swamp/East Cave Pedestal 1/"
+                    },
+                    {
+                        "name": "East Cave Pedestal 2",
+                        "ref": "The Swamp/East Cave Pedestal 2/"
+                    },
+                    {
+                        "name": "East Cave Pedestal 3",
+                        "ref": "The Swamp/East Cave Pedestal 3/"
+                    },
+                    {
+                        "name": "East Cave Pedestal 4",
+                        "ref": "The Swamp/East Cave Pedestal 4/"
+                    },
+                    {
+                        "name": "East Lily Pad Pedestal 1",
+                        "ref": "The Swamp/East Lily Pad Pedestal 1/"
+                    },
+                    {
+                        "name": "East Lily Pad Pedestal 2",
+                        "ref": "The Swamp/East Lily Pad Pedestal 2/"
+                    },
+                    {
+                        "name": "East Lily Pad Pedestal 3",
+                        "ref": "The Swamp/East Lily Pad Pedestal 3/"
+                    },
+                    {
+                        "name": "East Lily Pad Pedestal 4",
+                        "ref": "The Swamp/East Lily Pad Pedestal 4/"
+                    },
+                    {
                         "name": "East Lily Pad Chest 1",
                         "ref": "The Swamp/East Lily Pad Chest 1/"
                     },
@@ -2092,6 +3152,10 @@
                     {
                         "name": "Graveyard Entrance North Cave Chest",
                         "ref": "The Swamp/Graveyard Entrance North Cave Chest/"
+                    },
+                    {
+                        "name": "Graveyard West Pedestal",
+                        "ref": "The Swamp/Graveyard West Pedestal/"
                     },
                     {
                         "name": "Graveyard West Grave Chest 1",
@@ -2120,6 +3184,22 @@
                     {
                         "name": "Graveyard East Chest 4",
                         "ref": "The Swamp/Graveyard East Chest 4/"
+                    },
+                    {
+                        "name": "Graveyard Exit Pedestal 1",
+                        "ref": "The Swamp/Graveyard Exit Pedestal 1/"
+                    },
+                    {
+                        "name": "Graveyard Exit Pedestal 2",
+                        "ref": "The Swamp/Graveyard Exit Pedestal 2/"
+                    },
+                    {
+                        "name": "Graveyard Exit Pedestal 3",
+                        "ref": "The Swamp/Graveyard Exit Pedestal 3/"
+                    },
+                    {
+                        "name": "Graveyard Exit Pedestal 4",
+                        "ref": "The Swamp/Graveyard Exit Pedestal 4/"
                     },
                     {
                         "name": "Stage Clear",
@@ -2153,8 +3233,48 @@
                 ],
                 "sections": [
                     {
+                        "name": "Entrance Pedestal 1",
+                        "ref": "Tower of Flames/Entrance Pedestal 1/"
+                    },
+                    {
+                        "name": "Entrance Pedestal 2",
+                        "ref": "Tower of Flames/Entrance Pedestal 2/"
+                    },
+                    {
+                        "name": "2F Pedestal 1",
+                        "ref": "Tower of Flames/2F Pedestal 1/"
+                    },
+                    {
+                        "name": "2F Pedestal 2",
+                        "ref": "Tower of Flames/2F Pedestal 2/"
+                    },
+                    {
                         "name": "2F Chest",
                         "ref": "Tower of Flames/2F Chest/"
+                    },
+                    {
+                        "name": "2F Chest 2",
+                        "ref": "Tower of Flames/2F Chest 2/"
+                    },
+                    {
+                        "name": "2F Chest 3",
+                        "ref": "Tower of Flames/2F Chest 3/"
+                    },
+                    {
+                        "name": "3F Pedestal 1",
+                        "ref": "Tower of Flames/3F Pedestal 1/"
+                    },
+                    {
+                        "name": "3F Pedestal 2",
+                        "ref": "Tower of Flames/3F Pedestal 2/"
+                    },
+                    {
+                        "name": "3F Pedestal 3",
+                        "ref": "Tower of Flames/3F Pedestal 3/"
+                    },
+                    {
+                        "name": "3F Pedestal 4",
+                        "ref": "Tower of Flames/3F Pedestal 4/"
                     },
                     {
                         "name": "3F Chest 1",
@@ -2177,6 +3297,10 @@
                         "ref": "Tower of Flames/4F Chest 3/"
                     },
                     {
+                        "name": "5F Pedestal",
+                        "ref": "Tower of Flames/5F Pedestal/"
+                    },
+                    {
                         "name": "6F Chest 1",
                         "ref": "Tower of Flames/6F Chest 1/"
                     },
@@ -2189,12 +3313,44 @@
                         "ref": "Tower of Flames/6F Chest 3/"
                     },
                     {
+                        "name": "6F Pedestal 1",
+                        "ref": "Tower of Flames/6F Pedestal 1/"
+                    },
+                    {
+                        "name": "6F Pedestal 2",
+                        "ref": "Tower of Flames/6F Pedestal 2/"
+                    },
+                    {
+                        "name": "6F Pedestal 3",
+                        "ref": "Tower of Flames/6F Pedestal 3/"
+                    },
+                    {
+                        "name": "6F Pedestal 4",
+                        "ref": "Tower of Flames/6F Pedestal 4/"
+                    },
+                    {
                         "name": "7F Chest 1",
                         "ref": "Tower of Flames/7F Chest 1/"
                     },
                     {
                         "name": "7F Chest 2",
                         "ref": "Tower of Flames/7F Chest 2/"
+                    },
+                    {
+                        "name": "7F Pedestal 1",
+                        "ref": "Tower of Flames/7F Pedestal 1/"
+                    },
+                    {
+                        "name": "7F Pedestal 2",
+                        "ref": "Tower of Flames/7F Pedestal 2/"
+                    },
+                    {
+                        "name": "7F Pedestal 3",
+                        "ref": "Tower of Flames/7F Pedestal 3/"
+                    },
+                    {
+                        "name": "7F Pedestal 4",
+                        "ref": "Tower of Flames/7F Pedestal 4/"
                     },
                     {
                         "name": "Stage Clear",
@@ -2228,12 +3384,32 @@
                 ],
                 "sections": [
                     {
+                        "name": "2F Pedestal",
+                        "ref": "Tower of Winds/2F Pedestal/"
+                    },
+                    {
+                        "name": "2F Pedestal 2",
+                        "ref": "Tower of Winds/2F Pedestal 2/"
+                    },
+                    {
+                        "name": "2F Pedestal 3",
+                        "ref": "Tower of Winds/2F Pedestal 3/"
+                    },
+                    {
+                        "name": "2F Pedestal 4",
+                        "ref": "Tower of Winds/2F Pedestal 4/"
+                    },
+                    {
                         "name": "2F Chest 1",
                         "ref": "Tower of Winds/2F Chest 1/"
                     },
                     {
                         "name": "2F Chest 2",
                         "ref": "Tower of Winds/2F Chest 2/"
+                    },
+                    {
+                        "name": "3F Pedestal",
+                        "ref": "Tower of Winds/3F Pedestal/"
                     },
                     {
                         "name": "3F Chest",
@@ -2248,12 +3424,68 @@
                         "ref": "Tower of Winds/3F Inside Right Chest/"
                     },
                     {
+                        "name": "3F Inside Bottom Pedestal 1",
+                        "ref": "Tower of Winds/3F Inside Bottom Pedestal 1/"
+                    },
+                    {
+                        "name": "3F Inside Bottom Pedestal 2",
+                        "ref": "Tower of Winds/3F Inside Bottom Pedestal 2/"
+                    },
+                    {
+                        "name": "3F Inside Bottom Pedestal 3",
+                        "ref": "Tower of Winds/3F Inside Bottom Pedestal 3/"
+                    },
+                    {
+                        "name": "3F Inside Bottom Pedestal 4",
+                        "ref": "Tower of Winds/3F Inside Bottom Pedestal 4/"
+                    },
+                    {
+                        "name": "3F Inside Top Left Pedestal",
+                        "ref": "Tower of Winds/3F Inside Top Left Pedestal/"
+                    },
+                    {
+                        "name": "3F Inside Top Left Pedestal 2",
+                        "ref": "Tower of Winds/3F Inside Top Left Pedestal 2/"
+                    },
+                    {
+                        "name": "3F Inside Top Right Pedestal",
+                        "ref": "Tower of Winds/3F Inside Top Right Pedestal/"
+                    },
+                    {
+                        "name": "3F Inside Top Right Pedestal 2",
+                        "ref": "Tower of Winds/3F Inside Top Right Pedestal 2/"
+                    },
+                    {
+                        "name": "3F Inside Top Center Pedestal",
+                        "ref": "Tower of Winds/3F Inside Top Center Pedestal/"
+                    },
+                    {
+                        "name": "3F Inside Top Center Pedestal 2",
+                        "ref": "Tower of Winds/3F Inside Top Center Pedestal 2/"
+                    },
+                    {
                         "name": "4F Left Chest",
                         "ref": "Tower of Winds/4F Left Chest/"
                     },
                     {
                         "name": "4F Right Chest",
                         "ref": "Tower of Winds/4F Right Chest/"
+                    },
+                    {
+                        "name": "5F Pedestal 1",
+                        "ref": "Tower of Winds/5F Pedestal 1/"
+                    },
+                    {
+                        "name": "5F Pedestal 2",
+                        "ref": "Tower of Winds/5F Pedestal 2/"
+                    },
+                    {
+                        "name": "5F Pedestal 3",
+                        "ref": "Tower of Winds/5F Pedestal 3/"
+                    },
+                    {
+                        "name": "5F Pedestal 4",
+                        "ref": "Tower of Winds/5F Pedestal 4/"
                     },
                     {
                         "name": "6F Top Chest 1",
@@ -2268,8 +3500,56 @@
                         "ref": "Tower of Winds/6F Bottom Chest/"
                     },
                     {
+                        "name": "6F Pedestal 1",
+                        "ref": "Tower of Winds/6F Pedestal 1/"
+                    },
+                    {
+                        "name": "6F Pedestal 2",
+                        "ref": "Tower of Winds/6F Pedestal 2/"
+                    },
+                    {
+                        "name": "6F Pedestal 3",
+                        "ref": "Tower of Winds/6F Pedestal 3/"
+                    },
+                    {
+                        "name": "6F Pedestal 4",
+                        "ref": "Tower of Winds/6F Pedestal 4/"
+                    },
+                    {
+                        "name": "8F Pedestal 1",
+                        "ref": "Tower of Winds/8F Pedestal 1/"
+                    },
+                    {
+                        "name": "8F Pedestal 2",
+                        "ref": "Tower of Winds/8F Pedestal 2/"
+                    },
+                    {
+                        "name": "8F Pedestal 3",
+                        "ref": "Tower of Winds/8F Pedestal 3/"
+                    },
+                    {
+                        "name": "8F Pedestal 4",
+                        "ref": "Tower of Winds/8F Pedestal 4/"
+                    },
+                    {
                         "name": "Boss Floor Chest",
                         "ref": "Tower of Winds/Boss Floor Chest/"
+                    },
+                    {
+                        "name": "Boss Floor Pedestal 1",
+                        "ref": "Tower of Winds/Boss Floor Pedestal 1/"
+                    },
+                    {
+                        "name": "Boss Floor Pedestal 2",
+                        "ref": "Tower of Winds/Boss Floor Pedestal 2/"
+                    },
+                    {
+                        "name": "Boss Floor Pedestal 3",
+                        "ref": "Tower of Winds/Boss Floor Pedestal 3/"
+                    },
+                    {
+                        "name": "Boss Floor Pedestal 4",
+                        "ref": "Tower of Winds/Boss Floor Pedestal 4/"
                     },
                     {
                         "name": "Stage Clear",
@@ -2315,6 +3595,62 @@
                         "ref": "Village of the Blue Maiden/Village East Chest/"
                     },
                     {
+                        "name": "Village East Barn Pedestal 1",
+                        "ref": "Village of the Blue Maiden/Village East Barn Pedestal 1/"
+                    },
+                    {
+                        "name": "Village East Barn Pedestal 2",
+                        "ref": "Village of the Blue Maiden/Village East Barn Pedestal 2/"
+                    },
+                    {
+                        "name": "Village East Right House Pedestal 1",
+                        "ref": "Village of the Blue Maiden/Village East Right House Pedestal 1/"
+                    },
+                    {
+                        "name": "Village East Right House Pedestal 2",
+                        "ref": "Village of the Blue Maiden/Village East Right House Pedestal 2/"
+                    },
+                    {
+                        "name": "Village East Right House Pedestal 3",
+                        "ref": "Village of the Blue Maiden/Village East Right House Pedestal 3/"
+                    },
+                    {
+                        "name": "Village East Right House Pedestal 4",
+                        "ref": "Village of the Blue Maiden/Village East Right House Pedestal 4/"
+                    },
+                    {
+                        "name": "Village East RNG Pedestal 1-1",
+                        "ref": "Village of the Blue Maiden/Village East RNG Pedestal 1-1/"
+                    },
+                    {
+                        "name": "Village East RNG Pedestal 1-2",
+                        "ref": "Village of the Blue Maiden/Village East RNG Pedestal 1-2/"
+                    },
+                    {
+                        "name": "Village East RNG Pedestal 2-1",
+                        "ref": "Village of the Blue Maiden/Village East RNG Pedestal 2-1/"
+                    },
+                    {
+                        "name": "Village East RNG Pedestal 2-2",
+                        "ref": "Village of the Blue Maiden/Village East RNG Pedestal 2-2/"
+                    },
+                    {
+                        "name": "Village East RNG Pedestal 3-1",
+                        "ref": "Village of the Blue Maiden/Village East RNG Pedestal 3-1/"
+                    },
+                    {
+                        "name": "Village East RNG Pedestal 3-2",
+                        "ref": "Village of the Blue Maiden/Village East RNG Pedestal 3-2/"
+                    },
+                    {
+                        "name": "Village East RNG Pedestal 4-1",
+                        "ref": "Village of the Blue Maiden/Village East RNG Pedestal 4-1/"
+                    },
+                    {
+                        "name": "Village East RNG Pedestal 4-2",
+                        "ref": "Village of the Blue Maiden/Village East RNG Pedestal 4-2/"
+                    },
+                    {
                         "name": "Village North Chest 1",
                         "ref": "Village of the Blue Maiden/Village North Chest 1/"
                     },
@@ -2329,6 +3665,22 @@
                     {
                         "name": "Village West Left Dark House Chest",
                         "ref": "Village of the Blue Maiden/Village West Left Dark House Chest/"
+                    },
+                    {
+                        "name": "Village West Right Dark House Pedestal 1",
+                        "ref": "Village of the Blue Maiden/Village West Right Dark House Pedestal 1/"
+                    },
+                    {
+                        "name": "Village West Right Dark House Pedestal 2",
+                        "ref": "Village of the Blue Maiden/Village West Right Dark House Pedestal 2/"
+                    },
+                    {
+                        "name": "Village West Right Dark House Pedestal 3",
+                        "ref": "Village of the Blue Maiden/Village West Right Dark House Pedestal 3/"
+                    },
+                    {
+                        "name": "Village North Long House Pedestal",
+                        "ref": "Village of the Blue Maiden/Village North Long House Pedestal/"
                     },
                     {
                         "name": "Stage Clear",

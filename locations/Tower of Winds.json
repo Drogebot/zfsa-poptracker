@@ -16,6 +16,7 @@
         "access_rules": [
           ""
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -42,6 +43,7 @@
         "access_rules": [
           "towerofwindsprogressivekey"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -68,6 +70,7 @@
         "access_rules": [
           "progressivefirerod,progressiverocsfeather,towerofwindsprogressivekey","progressivelamp,progressiverocsfeather,towerofwindsprogressivekey"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -94,6 +97,7 @@
         "access_rules": [
           "progressivefirerod,towerofwindsprogressivekey","progressivelamp,towerofwindsprogressivekey"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -120,6 +124,7 @@
         "access_rules": [
           "progressivefirerod,progressiverocsfeather,towerofwindsprogressivekey","progressivelamp,progressiverocsfeather,towerofwindsprogressivekey"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -146,6 +151,7 @@
         "access_rules": [
           "progressivefirerod,progressiverocsfeather,towerofwindsprogressivekey","progressivelamp,progressiverocsfeather,towerofwindsprogressivekey"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -172,6 +178,7 @@
         "access_rules": [
           "progressivefirerod,progressiverocsfeather,towerofwindsprogressivekey","progressivelamp,progressiverocsfeather,towerofwindsprogressivekey"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -198,6 +205,7 @@
         "access_rules": [
           "progressivefirerod,progressiverocsfeather,towerofwindsprogressivekey_stage2","progressivelamp,progressiverocsfeather,towerofwindsprogressivekey_stage2"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -224,6 +232,7 @@
         "access_rules": [
           "progressivefirerod,progressiverocsfeather,towerofwindsprogressivekey_stage2","progressivelamp,progressiverocsfeather,towerofwindsprogressivekey_stage2"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -250,6 +259,7 @@
         "access_rules": [
           "progressivefirerod,progressiverocsfeather,towerofwindsprogressivekey_stage2","progressivelamp,progressiverocsfeather,towerofwindsprogressivekey_stage2"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -276,6 +286,7 @@
         "access_rules": [
           "progressivefirerod,progressiverocsfeather,towerofwindsprogressivekey_stage2","progressivelamp,progressiverocsfeather,towerofwindsprogressivekey_stage2"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -328,6 +339,9 @@
         "access_rules": [
           ""
         ],
+        "visibility_rules": [
+          "$item_pedestals"
+        ],
         "sections": [
           {
             "name": "",
@@ -344,9 +358,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -356,6 +367,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           ""
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -373,9 +387,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -385,6 +396,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "towerofwindsprogressivekey"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -402,9 +416,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -414,6 +425,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "towerofwindsprogressivekey"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -431,9 +445,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -443,6 +454,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "progressivefirerod,progressiverocsfeather,towerofwindsprogressivekey","progressivelamp,progressiverocsfeather,towerofwindsprogressivekey"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -460,9 +474,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -472,6 +483,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "progressivefirerod,progressiverocsfeather,towerofwindsprogressivekey","progressivelamp,progressiverocsfeather,towerofwindsprogressivekey"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -489,9 +503,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -501,6 +512,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "progressivefirerod,towerofwindsprogressivekey","progressivelamp,towerofwindsprogressivekey"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -518,9 +532,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -530,6 +541,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "progressivefirerod,progressiverocsfeather,towerofwindsprogressivekey_stage2","progressivelamp,progressiverocsfeather,towerofwindsprogressivekey_stage2"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -547,9 +561,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -559,6 +570,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "progressivefirerod,progressiverocsfeather,towerofwindsprogressivekey_stage2","progressivelamp,progressiverocsfeather,towerofwindsprogressivekey_stage2"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -576,9 +590,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -588,6 +599,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "progressivefirerod,progressiverocsfeather,towerofwindsprogressivekey_stage2","progressivelamp,progressiverocsfeather,towerofwindsprogressivekey_stage2"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -605,9 +619,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -617,6 +628,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "progressivefirerod,progressiverocsfeather,towerofwindsprogressivekey_stage2","progressivelamp,progressiverocsfeather,towerofwindsprogressivekey_stage2"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -634,9 +648,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -646,6 +657,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "progressivefirerod,progressiverocsfeather,towerofwindsprogressivekey_stage2","progressivelamp,progressiverocsfeather,towerofwindsprogressivekey_stage2"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -663,9 +677,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -675,6 +686,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "progressivefirerod,progressiverocsfeather,towerofwindsprogressivekey_stage2","progressivelamp,progressiverocsfeather,towerofwindsprogressivekey_stage2"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -692,9 +706,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -704,6 +715,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "progressivefirerod,progressiverocsfeather,towerofwindsprogressivekey_stage2","progressivelamp,progressiverocsfeather,towerofwindsprogressivekey_stage2"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -721,9 +735,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -733,6 +744,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "progressivefirerod,progressiverocsfeather,towerofwindsprogressivekey_stage2","progressivelamp,progressiverocsfeather,towerofwindsprogressivekey_stage2"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -750,9 +764,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -762,6 +773,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "progressivefirerod,progressiverocsfeather,towerofwindsprogressivekey_stage2","progressivelamp,progressiverocsfeather,towerofwindsprogressivekey_stage2"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -779,9 +793,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -791,6 +802,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "progressivefirerod,progressiverocsfeather,towerofwindsprogressivekey_stage2","progressivelamp,progressiverocsfeather,towerofwindsprogressivekey_stage2"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -808,9 +822,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -820,6 +831,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "progressivefirerod,progressiverocsfeather,towerofwindsprogressivekey_stage2","progressivelamp,progressiverocsfeather,towerofwindsprogressivekey_stage2"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -837,9 +851,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -849,6 +860,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "progressivefirerod,progressiverocsfeather,towerofwindsprogressivekey_stage2","progressivelamp,progressiverocsfeather,towerofwindsprogressivekey_stage2"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -866,9 +880,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -878,6 +889,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "progressivefirerod,progressiverocsfeather,towerofwindsprogressivekey_stage2","progressivelamp,progressiverocsfeather,towerofwindsprogressivekey_stage2"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -895,9 +909,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -907,6 +918,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "progressivefirerod,progressiverocsfeather,towerofwindsprogressivekey_stage2","progressivelamp,progressiverocsfeather,towerofwindsprogressivekey_stage2"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -924,9 +938,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -936,6 +947,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "progressivefirerod,progressiverocsfeather,towerofwindsprogressivekey_stage2","progressivelamp,progressiverocsfeather,towerofwindsprogressivekey_stage2"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -953,9 +967,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -965,6 +976,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "progressivefirerod,progressiverocsfeather,towerofwindsprogressivekey_stage2","progressivelamp,progressiverocsfeather,towerofwindsprogressivekey_stage2"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -982,9 +996,238 @@
             "size": 60,
             "shape": "rect"
           }
+        ]
+      },
+      {
+        "name": "2F Pedestal 2",
+        "chest_unopened_img": "/images/items/close.png",
+        "chest_opened_img": "/images/items/open.png",
+        "overlay_background": "#000000",
+        "access_rules": [
+          ""
         ],
         "visibility_rules": [
-          "$item_pedestals"
+          "$item_pedestals,$multi_player"
+        ],
+        "sections": [
+          {
+            "name": "",
+            "access_rules": [],
+            "visibility_rules": [],
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Tower of Winds",
+            "x": 1436,
+            "y": 2201,
+            "size": 60,
+            "shape": "rect"
+          }
+        ]
+      },
+      {
+        "name": "2F Pedestal 3",
+        "chest_unopened_img": "/images/items/close.png",
+        "chest_opened_img": "/images/items/open.png",
+        "overlay_background": "#000000",
+        "access_rules": [
+          ""
+        ],
+        "visibility_rules": [
+          "$item_pedestals,$multi_player"
+        ],
+        "sections": [
+          {
+            "name": "",
+            "access_rules": [],
+            "visibility_rules": [],
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Tower of Winds",
+            "x": 1400,
+            "y": 2234,
+            "size": 60,
+            "shape": "rect"
+          }
+        ]
+      },
+      {
+        "name": "2F Pedestal 4",
+        "chest_unopened_img": "/images/items/close.png",
+        "chest_opened_img": "/images/items/open.png",
+        "overlay_background": "#000000",
+        "access_rules": [
+          ""
+        ],
+        "visibility_rules": [
+          "$item_pedestals,$multi_player"
+        ],
+        "sections": [
+          {
+            "name": "",
+            "access_rules": [],
+            "visibility_rules": [],
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Tower of Winds",
+            "x": 1438,
+            "y": 2235,
+            "size": 60,
+            "shape": "rect"
+          }
+        ]
+      },
+      {
+        "name": "3F Inside Bottom Pedestal 3",
+        "chest_unopened_img": "/images/items/close.png",
+        "chest_opened_img": "/images/items/open.png",
+        "overlay_background": "#000000",
+        "access_rules": [
+          "towerofwindsprogressivekey"
+        ],
+        "visibility_rules": [
+          "$item_pedestals,$multi_player"
+        ],
+        "sections": [
+          {
+            "name": "",
+            "access_rules": [],
+            "visibility_rules": [],
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Tower of Winds",
+            "x": 115,
+            "y": 1833,
+            "size": 60,
+            "shape": "rect"
+          }
+        ]
+      },
+      {
+        "name": "3F Inside Bottom Pedestal 4",
+        "chest_unopened_img": "/images/items/close.png",
+        "chest_opened_img": "/images/items/open.png",
+        "overlay_background": "#000000",
+        "access_rules": [
+          "towerofwindsprogressivekey"
+        ],
+        "visibility_rules": [
+          "$item_pedestals,$multi_player"
+        ],
+        "sections": [
+          {
+            "name": "",
+            "access_rules": [],
+            "visibility_rules": [],
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Tower of Winds",
+            "x": 128,
+            "y": 1835,
+            "size": 60,
+            "shape": "rect"
+          }
+        ]
+      },
+      {
+        "name": "3F Inside Top Left Pedestal 2",
+        "chest_unopened_img": "/images/items/close.png",
+        "chest_opened_img": "/images/items/open.png",
+        "overlay_background": "#000000",
+        "access_rules": [
+          "progressivefirerod,progressiverocsfeather,towerofwindsprogressivekey","progressivelamp,progressiverocsfeather,towerofwindsprogressivekey"
+        ],
+        "visibility_rules": [
+          "$item_pedestals,$multi_player"
+        ],
+        "sections": [
+          {
+            "name": "",
+            "access_rules": [],
+            "visibility_rules": [],
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Tower of Winds",
+            "x": 128,
+            "y": 1065,
+            "size": 60,
+            "shape": "rect"
+          }
+        ]
+      },
+      {
+        "name": "3F Inside Top Right Pedestal 2",
+        "chest_unopened_img": "/images/items/close.png",
+        "chest_opened_img": "/images/items/open.png",
+        "overlay_background": "#000000",
+        "access_rules": [
+          "progressivefirerod,progressiverocsfeather,towerofwindsprogressivekey","progressivelamp,progressiverocsfeather,towerofwindsprogressivekey"
+        ],
+        "visibility_rules": [
+          "$item_pedestals,$multi_player"
+        ],
+        "sections": [
+          {
+            "name": "",
+            "access_rules": [],
+            "visibility_rules": [],
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Tower of Winds",
+            "x": 477,
+            "y": 1066,
+            "size": 60,
+            "shape": "rect"
+          }
+        ]
+      },
+      {
+        "name": "3F Inside Top Center Pedestal 2",
+        "chest_unopened_img": "/images/items/close.png",
+        "chest_opened_img": "/images/items/open.png",
+        "overlay_background": "#000000",
+        "access_rules": [
+          "progressivefirerod,towerofwindsprogressivekey","progressivelamp,towerofwindsprogressivekey"
+        ],
+        "visibility_rules": [
+          "$item_pedestals,$multi_player"
+        ],
+        "sections": [
+          {
+            "name": "",
+            "access_rules": [],
+            "visibility_rules": [],
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Tower of Winds",
+            "x": 401,
+            "y": 1248,
+            "size": 60,
+            "shape": "rect"
+          }
         ]
       }
     ]

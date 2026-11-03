@@ -32,7 +32,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Platform Wall Right Chest 1",
@@ -58,7 +59,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Platform Wall Right Chest 2",
@@ -84,7 +86,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "House Chest",
@@ -110,7 +113,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Stage Clear",

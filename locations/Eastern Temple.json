@@ -16,6 +16,7 @@
         "access_rules": [
           ""
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -42,6 +43,7 @@
         "access_rules": [
           ""
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -68,6 +70,7 @@
         "access_rules": [
           "easterntempleentrancekey,progressivebombs"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -94,6 +97,7 @@
         "access_rules": [
           "easterntempleentrancekey,progressivebombs"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -120,6 +124,7 @@
         "access_rules": [
           "easterntempleentrancekey,progressivebombs"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -146,6 +151,7 @@
         "access_rules": [
           "easterntempleentrancekey,progressivebombs"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -172,6 +178,7 @@
         "access_rules": [
           "easterntempleentrancekey,progressivebombs"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -198,6 +205,7 @@
         "access_rules": [
           "easterntempleentrancekey,progressivebombs"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -224,6 +232,7 @@
         "access_rules": [
           "easterntempleentrancekey,easterntemplesoutheastkey"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -250,6 +259,7 @@
         "access_rules": [
           "easterntempleentrancekey,easterntemplesoutheastkey,progressivebombs"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -276,6 +286,7 @@
         "access_rules": [
           "easterntempleentrancekey,easterntemplesoutheastkey,progressivebombs"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -302,6 +313,7 @@
         "access_rules": [
           "easterntempleentrancekey,progressivebombs","easterntempleentrancekey,progressiveboomerang","easterntempleentrancekey,progressivebow","easterntempleentrancekey,progressivepegasusboots_stage2","easterntempleentrancekey,progressiveslingshot"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -328,6 +340,7 @@
         "access_rules": [
           "easterntempleentrancekey,progressivebombs","easterntempleentrancekey,progressiveboomerang","easterntempleentrancekey,progressivebow","easterntempleentrancekey,progressivepegasusboots_stage2","easterntempleentrancekey,progressiveslingshot"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -354,6 +367,7 @@
         "access_rules": [
           "easterntempleentrancekey,progressivebombs","easterntempleentrancekey,progressiveboomerang","easterntempleentrancekey,progressivebow","easterntempleentrancekey,progressivepegasusboots_stage2","easterntempleentrancekey,progressiveslingshot"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -380,6 +394,7 @@
         "access_rules": [
           "easterntempleentrancekey,progressivebombs","easterntempleentrancekey,progressiveboomerang","easterntempleentrancekey,progressivebow","easterntempleentrancekey,progressivepegasusboots_stage2","easterntempleentrancekey,progressiveslingshot"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -406,6 +421,7 @@
         "access_rules": [
           "easterntempleentrancekey,easterntemplesouthwestkey,progressivebow"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -431,6 +447,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "easterntempleentrancekey,progressivebow,progressivefirerod","easterntempleentrancekey,progressivebow,progressivelamp","easterntempleentrancekey,progressivefirerod,progressivepegasusboots_stage2","easterntempleentrancekey,progressivelamp,progressivepegasusboots_stage2"
+        ],
+        "visibility_rules": [
+          "$single_player"
         ],
         "sections": [
           {
@@ -458,6 +477,9 @@
         "access_rules": [
           "easterntempleentrancekey,progressivebow,progressivefirerod","easterntempleentrancekey,progressivebow,progressivelamp","easterntempleentrancekey,progressivefirerod,progressivepegasusboots_stage2","easterntempleentrancekey,progressivelamp,progressivepegasusboots_stage2"
         ],
+        "visibility_rules": [
+          "$single_player"
+        ],
         "sections": [
           {
             "name": "",
@@ -482,8 +504,9 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "easterntempleentrancekey,progressivebow,progressivefirerod","easterntempleentrancekey,progressivebow,progressivelamp","easterntempleentrancekey,progressivefirerod,progressivepegasusboots_stage2","easterntempleentrancekey,progressivelamp,progressivepegasusboots_stage2"
+          "easterntempleentrancekey,progressivebow,progressivefirerod","easterntempleentrancekey,progressivebow,progressivelamp","easterntempleentrancekey,progressivefirerod,progressivepegasusboots_stage2","easterntempleentrancekey,progressivelamp,progressivepegasusboots_stage2","$multi_player,easterntempleentrancekey,progressivefirerod,progressiverocsfeather","$multi_player,easterntempleentrancekey,progressivelamp,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -510,6 +533,9 @@
         "access_rules": [
           "easterntempleentrancekey,progressivebow,progressivefirerod","easterntempleentrancekey,progressivebow,progressivelamp","easterntempleentrancekey,progressivefirerod,progressivepegasusboots_stage2","easterntempleentrancekey,progressivelamp,progressivepegasusboots_stage2"
         ],
+        "visibility_rules": [
+          "$single_player"
+        ],
         "sections": [
           {
             "name": "",
@@ -534,7 +560,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "easterntempleentrancekey,progressiveboomerang,progressivebow,progressivefirerod","easterntempleentrancekey,progressiveboomerang,progressivebow,progressivelamp","easterntempleentrancekey,progressiveboomerang,progressivefirerod,progressivepegasusboots_stage2","easterntempleentrancekey,progressiveboomerang,progressivelamp,progressivepegasusboots_stage2"
+          "easterntempleentrancekey,progressiveboomerang,progressivebow,progressivefirerod","easterntempleentrancekey,progressiveboomerang,progressivebow,progressivelamp","easterntempleentrancekey,progressiveboomerang,progressivefirerod,progressivepegasusboots_stage2","easterntempleentrancekey,progressiveboomerang,progressivelamp,progressivepegasusboots_stage2","$multi_player,easterntempleentrancekey,progressiveboomerang,progressivefirerod,progressiverocsfeather","$multi_player,easterntempleentrancekey,progressiveboomerang,progressivelamp,progressiverocsfeather"
         ],
         "sections": [
           {
@@ -562,6 +588,9 @@
         "access_rules": [
           "easterntempleentrancekey"
         ],
+        "visibility_rules": [
+          "$item_pedestals"
+        ],
         "sections": [
           {
             "name": "",
@@ -578,9 +607,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -590,6 +616,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "easterntempleentrancekey,easterntemplenortheastmoongate"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -607,9 +636,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -619,6 +645,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "easterntempleentrancekey,easterntemplenortheastmoongate"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -636,9 +665,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -648,6 +674,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "easterntempleentrancekey,easterntemplenortheastmoongate"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -665,9 +694,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -677,6 +703,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "easterntempleentrancekey,easterntemplenortheastmoongate"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -694,9 +723,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -706,6 +732,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "easterntempleentrancekey,progressivebombs"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -723,9 +752,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -735,6 +761,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "easterntempleentrancekey,easterntemplesouthwestkey"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -752,9 +781,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -764,6 +790,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "easterntempleentrancekey,easterntemplesoutheastkey,progressivebombs"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -781,9 +810,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -792,7 +818,10 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "easterntempleentrancekey,progressivebow,progressivefirerod","easterntempleentrancekey,progressivebow,progressivelamp","easterntempleentrancekey,progressivefirerod,progressivepegasusboots_stage2","easterntempleentrancekey,progressivelamp,progressivepegasusboots_stage2"
+          "easterntempleentrancekey,progressivebow,progressivefirerod","easterntempleentrancekey,progressivebow,progressivelamp","easterntempleentrancekey,progressivefirerod,progressivepegasusboots_stage2","easterntempleentrancekey,progressivelamp,progressivepegasusboots_stage2","$multi_player,easterntempleentrancekey,progressivefirerod,progressiverocsfeather","$multi_player,easterntempleentrancekey,progressivelamp,progressiverocsfeather"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -810,9 +839,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -821,7 +847,10 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "easterntempleentrancekey,progressivebow,progressivefirerod","easterntempleentrancekey,progressivebow,progressivelamp","easterntempleentrancekey,progressivefirerod,progressivepegasusboots_stage2","easterntempleentrancekey,progressivelamp,progressivepegasusboots_stage2"
+          "easterntempleentrancekey,progressivebow,progressivefirerod","easterntempleentrancekey,progressivebow,progressivelamp","easterntempleentrancekey,progressivefirerod,progressivepegasusboots_stage2","easterntempleentrancekey,progressivelamp,progressivepegasusboots_stage2","$multi_player,easterntempleentrancekey,progressivefirerod,progressiverocsfeather","$multi_player,easterntempleentrancekey,progressivelamp,progressiverocsfeather"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -839,9 +868,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -850,7 +876,10 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "easterntempleentrancekey,progressivebow,progressivefirerod","easterntempleentrancekey,progressivebow,progressivelamp","easterntempleentrancekey,progressivefirerod,progressivepegasusboots_stage2","easterntempleentrancekey,progressivelamp,progressivepegasusboots_stage2"
+          "easterntempleentrancekey,progressivebow,progressivefirerod","easterntempleentrancekey,progressivebow,progressivelamp","easterntempleentrancekey,progressivefirerod,progressivepegasusboots_stage2","easterntempleentrancekey,progressivelamp,progressivepegasusboots_stage2","$multi_player,easterntempleentrancekey,progressivefirerod,progressiverocsfeather","$multi_player,easterntempleentrancekey,progressivelamp,progressiverocsfeather"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -868,9 +897,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -879,7 +905,10 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "easterntempleentrancekey,progressivebow,progressivefirerod","easterntempleentrancekey,progressivebow,progressivelamp","easterntempleentrancekey,progressivefirerod,progressivepegasusboots_stage2","easterntempleentrancekey,progressivelamp,progressivepegasusboots_stage2"
+          "easterntempleentrancekey,progressivebow,progressivefirerod","easterntempleentrancekey,progressivebow,progressivelamp","easterntempleentrancekey,progressivefirerod,progressivepegasusboots_stage2","easterntempleentrancekey,progressivelamp,progressivepegasusboots_stage2","$multi_player,easterntempleentrancekey,progressivefirerod,progressiverocsfeather","$multi_player,easterntempleentrancekey,progressivelamp,progressiverocsfeather"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -897,9 +926,35 @@
             "size": 60,
             "shape": "rect"
           }
+        ]
+      },
+      {
+        "name": "North Room Chest",
+        "chest_unopened_img": "/images/items/close.png",
+        "chest_opened_img": "/images/items/open.png",
+        "overlay_background": "#000000",
+        "access_rules": [
+          "easterntempleentrancekey,progressivebombs,progressivebow,progressivefirerod","easterntempleentrancekey,progressivebombs,progressivebow,progressivelamp","easterntempleentrancekey,progressivebombs,progressivefirerod,progressivepegasusboots_stage2","easterntempleentrancekey,progressivebombs,progressivefirerod,progressiverocsfeather","easterntempleentrancekey,progressivebombs,progressivelamp,progressivepegasusboots_stage2","easterntempleentrancekey,progressivebombs,progressivelamp,progressiverocsfeather"
         ],
         "visibility_rules": [
-          "$item_pedestals"
+          "$multi_player"
+        ],
+        "sections": [
+          {
+            "name": "",
+            "access_rules": [],
+            "visibility_rules": [],
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Eastern Temple",
+            "x": 826,
+            "y": 1500,
+            "size": 60,
+            "shape": "rect"
+          }
         ]
       }
     ]

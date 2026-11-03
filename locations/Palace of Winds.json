@@ -16,6 +16,7 @@
         "access_rules": [
           ""
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -42,6 +43,7 @@
         "access_rules": [
           ""
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -68,6 +70,7 @@
         "access_rules": [
           ""
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -94,6 +97,7 @@
         "access_rules": [
           ""
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -120,6 +124,7 @@
         "access_rules": [
           ""
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -146,6 +151,7 @@
         "access_rules": [
           ""
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -172,6 +178,7 @@
         "access_rules": [
           ""
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -198,6 +205,7 @@
         "access_rules": [
           ""
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -224,6 +232,7 @@
         "access_rules": [
           ""
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -250,6 +259,7 @@
         "access_rules": [
           ""
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -276,6 +286,7 @@
         "access_rules": [
           ""
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -302,6 +313,7 @@
         "access_rules": [
           ""
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -328,6 +340,7 @@
         "access_rules": [
           ""
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -354,6 +367,7 @@
         "access_rules": [
           ""
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -380,6 +394,7 @@
         "access_rules": [
           ""
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -406,6 +421,7 @@
         "access_rules": [
           ""
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -432,6 +448,7 @@
         "access_rules": [
           ""
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -458,6 +475,7 @@
         "access_rules": [
           "progressivemagichammer"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -484,6 +502,7 @@
         "access_rules": [
           "progressivemagichammer"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -510,6 +529,7 @@
         "access_rules": [
           "progressivemagichammer"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -536,6 +556,7 @@
         "access_rules": [
           "palaceofwinds2feastkey,progressivepegasusboots_stage2","palaceofwinds2feastkey,progressiverocsfeather_stage2"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -562,6 +583,7 @@
         "access_rules": [
           "palaceofwinds2feastkey,progressivepegasusboots_stage2","palaceofwinds2feastkey,progressiverocsfeather_stage2"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -588,6 +610,7 @@
         "access_rules": [
           "palaceofwinds2feastkey,progressivepegasusboots_stage2","palaceofwinds2feastkey,progressiverocsfeather_stage2"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -614,6 +637,7 @@
         "access_rules": [
           "palaceofwinds2feastkey,progressivepegasusboots_stage2","palaceofwinds2feastkey,progressiverocsfeather_stage2"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -640,6 +664,7 @@
         "access_rules": [
           "palaceofwinds2feastkey,progressivepegasusboots_stage2"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -666,6 +691,7 @@
         "access_rules": [
           "palaceofwinds2feastkey,progressivepegasusboots_stage2"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -692,6 +718,7 @@
         "access_rules": [
           "palaceofwinds2feastkey,progressivepegasusboots_stage2","palaceofwinds2feastkey,progressiverocsfeather_stage2"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -718,6 +745,7 @@
         "access_rules": [
           "palaceofwinds2feastkey,progressivepegasusboots_stage2","palaceofwinds2feastkey,progressiverocsfeather_stage2"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -744,6 +772,7 @@
         "access_rules": [
           "palaceofwinds2feastkey,progressivepegasusboots_stage2"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -770,6 +799,7 @@
         "access_rules": [
           "progressiveboomerang"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -796,6 +826,7 @@
         "access_rules": [
           "progressiveboomerang"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -822,6 +853,7 @@
         "access_rules": [
           "progressivebow"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -848,6 +880,7 @@
         "access_rules": [
           "progressivebow"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -874,6 +907,7 @@
         "access_rules": [
           "progressivebow"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -900,6 +934,7 @@
         "access_rules": [
           "progressivebow"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -926,6 +961,7 @@
         "access_rules": [
           "palaceofwindsprogressivemoongate"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -952,6 +988,7 @@
         "access_rules": [
           "palaceofwindsprogressivemoongate_stage2"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -978,6 +1015,7 @@
         "access_rules": [
           "palaceofwindsprogressivemoongate_stage3"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -1004,6 +1042,7 @@
         "access_rules": [
           "palaceofwindsprogressivemoongate_stage4"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -1030,6 +1069,7 @@
         "access_rules": [
           "[glitches],palaceofwindsprogressive2fnorthkey,palaceofwindsprogressivemoongate_stage4","palaceofwindsprogressive2fnorthkey,palaceofwindsprogressivemoongate_stage4,progressivebow"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -1056,6 +1096,7 @@
         "access_rules": [
           "[glitches],palaceofwindsprogressive2fnorthkey,palaceofwindsprogressivemoongate_stage4","palaceofwindsprogressive2fnorthkey,palaceofwindsprogressivemoongate_stage4,progressivebow"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -1082,6 +1123,7 @@
         "access_rules": [
           "[glitches],palaceofwindsprogressive2fnorthkey,palaceofwindsprogressivemoongate_stage4","palaceofwindsprogressive2fnorthkey,palaceofwindsprogressivemoongate_stage4,progressivebow"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -1108,6 +1150,7 @@
         "access_rules": [
           "palaceofwindsprogressive2fnorthkey,palaceofwindsprogressive2fnorthkey_stage2,palaceofwindsprogressivemoongate_stage4","palaceofwindsprogressive2fnorthkey,palaceofwindsprogressivemoongate_stage4,progressivebombs,progressivepegasusboots_stage2","palaceofwindsprogressive2fnorthkey,palaceofwindsprogressivemoongate_stage4,progressivebombs,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -1134,6 +1177,7 @@
         "access_rules": [
           "palaceofwindsprogressive2fnorthkey,palaceofwindsprogressive2fnorthkey_stage2,palaceofwindsprogressivemoongate_stage4","palaceofwindsprogressive2fnorthkey,palaceofwindsprogressivemoongate_stage4,progressivebombs,progressivepegasusboots_stage2","palaceofwindsprogressive2fnorthkey,palaceofwindsprogressivemoongate_stage4,progressivebombs,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -1160,6 +1204,7 @@
         "access_rules": [
           "palaceofwindsprogressive2fnorthkey,palaceofwindsprogressive2fnorthkey_stage2,palaceofwindsprogressivemoongate_stage4","palaceofwindsprogressive2fnorthkey,palaceofwindsprogressivemoongate_stage4,progressivebombs,progressivepegasusboots_stage2","palaceofwindsprogressive2fnorthkey,palaceofwindsprogressivemoongate_stage4,progressivebombs,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -1186,6 +1231,7 @@
         "access_rules": [
           "palaceofwindsprogressive2fnorthkey,palaceofwindsprogressive2fnorthkey_stage2,palaceofwindsprogressivemoongate_stage4","palaceofwindsprogressive2fnorthkey,palaceofwindsprogressivemoongate_stage4,progressivebombs,progressivepegasusboots_stage2","palaceofwindsprogressive2fnorthkey,palaceofwindsprogressivemoongate_stage4,progressivebombs,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -1212,6 +1258,7 @@
         "access_rules": [
           "palaceofwindsprogressive2fnorthkey,palaceofwindsprogressive2fnorthkey_stage2,palaceofwindsprogressivemoongate_stage4","palaceofwindsprogressive2fnorthkey,palaceofwindsprogressivemoongate_stage4,progressivebombs,progressivepegasusboots_stage2","palaceofwindsprogressive2fnorthkey,palaceofwindsprogressivemoongate_stage4,progressivebombs,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -1238,6 +1285,7 @@
         "access_rules": [
           "palaceofwindsprogressive2fnorthkey,palaceofwindsprogressive2fnorthkey_stage2,palaceofwindsprogressivemoongate_stage4,progressivepegasusboots_stage2","palaceofwindsprogressive2fnorthkey,palaceofwindsprogressive2fnorthkey_stage2,palaceofwindsprogressivemoongate_stage4,progressiverocsfeather","palaceofwindsprogressive2fnorthkey,palaceofwindsprogressivemoongate_stage4,progressivebombs,progressivepegasusboots_stage2","palaceofwindsprogressive2fnorthkey,palaceofwindsprogressivemoongate_stage4,progressivebombs,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -1264,6 +1312,7 @@
         "access_rules": [
           "palaceofwindsprogressive2fnorthkey,palaceofwindsprogressive2fnorthkey_stage2,palaceofwindsprogressivemoongate_stage4,progressivepegasusboots_stage2","palaceofwindsprogressive2fnorthkey,palaceofwindsprogressive2fnorthkey_stage2,palaceofwindsprogressivemoongate_stage4,progressiverocsfeather","palaceofwindsprogressive2fnorthkey,palaceofwindsprogressivemoongate_stage4,progressivebombs,progressivepegasusboots_stage2","palaceofwindsprogressive2fnorthkey,palaceofwindsprogressivemoongate_stage4,progressivebombs,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -1290,6 +1339,7 @@
         "access_rules": [
           "palaceofwindsprogressive2fnorthkey,palaceofwindsprogressive2fnorthkey_stage2,palaceofwindsprogressivemoongate_stage4,progressivepegasusboots_stage2","palaceofwindsprogressive2fnorthkey,palaceofwindsprogressive2fnorthkey_stage2,palaceofwindsprogressivemoongate_stage4,progressiverocsfeather","palaceofwindsprogressive2fnorthkey,palaceofwindsprogressivemoongate_stage4,progressivebombs,progressivepegasusboots_stage2","palaceofwindsprogressive2fnorthkey,palaceofwindsprogressivemoongate_stage4,progressivebombs,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -1316,6 +1366,9 @@
         "access_rules": [
           ""
         ],
+        "visibility_rules": [
+          "$item_pedestals"
+        ],
         "sections": [
           {
             "name": "",
@@ -1332,9 +1385,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -1344,6 +1394,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           ""
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -1361,9 +1414,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -1373,6 +1423,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           ""
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -1390,9 +1443,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -1402,6 +1452,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           ""
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -1419,9 +1472,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -1431,6 +1481,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           ""
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -1448,9 +1501,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -1460,6 +1510,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           ""
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -1477,9 +1530,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -1489,6 +1539,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           ""
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -1506,9 +1559,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -1518,6 +1568,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           ""
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -1535,9 +1588,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -1547,6 +1597,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           ""
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -1564,9 +1617,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -1576,6 +1626,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           ""
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -1593,9 +1646,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -1605,6 +1655,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           ""
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -1622,9 +1675,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -1634,6 +1684,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           ""
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -1651,9 +1704,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -1663,6 +1713,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           ""
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -1680,9 +1733,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -1692,6 +1742,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           ""
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -1709,18 +1762,18 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
-        "name": "B5F Pedestal 1",
+        "name": "Descent B5F Pedestal 1",
         "chest_unopened_img": "/images/items/close.png",
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
           "palaceofwindsprogressive2fnorthkey,palaceofwindsprogressive2fnorthkey_stage2,palaceofwindsprogressivemoongate_stage4","palaceofwindsprogressive2fnorthkey,palaceofwindsprogressivemoongate_stage4,progressivebombs,progressivepegasusboots_stage2","palaceofwindsprogressive2fnorthkey,palaceofwindsprogressivemoongate_stage4,progressivebombs,progressiverocsfeather"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -1738,18 +1791,18 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
-        "name": "B5F Pedestal 2",
+        "name": "Descent B5F Pedestal 2",
         "chest_unopened_img": "/images/items/close.png",
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
           "palaceofwindsprogressive2fnorthkey,palaceofwindsprogressive2fnorthkey_stage2,palaceofwindsprogressivemoongate_stage4","palaceofwindsprogressive2fnorthkey,palaceofwindsprogressivemoongate_stage4,progressivebombs,progressivepegasusboots_stage2","palaceofwindsprogressive2fnorthkey,palaceofwindsprogressivemoongate_stage4,progressivebombs,progressiverocsfeather"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -1767,18 +1820,18 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
-        "name": "B5F Pedestal 3",
+        "name": "Descent B5F Pedestal 3",
         "chest_unopened_img": "/images/items/close.png",
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
           "palaceofwindsprogressive2fnorthkey,palaceofwindsprogressive2fnorthkey_stage2,palaceofwindsprogressivemoongate_stage4","palaceofwindsprogressive2fnorthkey,palaceofwindsprogressivemoongate_stage4,progressivebombs,progressivepegasusboots_stage2","palaceofwindsprogressive2fnorthkey,palaceofwindsprogressivemoongate_stage4,progressivebombs,progressiverocsfeather"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -1796,18 +1849,18 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
-        "name": "B5F Pedestal 4",
+        "name": "Descent B5F Pedestal 4",
         "chest_unopened_img": "/images/items/close.png",
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
           "palaceofwindsprogressive2fnorthkey,palaceofwindsprogressive2fnorthkey_stage2,palaceofwindsprogressivemoongate_stage4","palaceofwindsprogressive2fnorthkey,palaceofwindsprogressivemoongate_stage4,progressivebombs,progressivepegasusboots_stage2","palaceofwindsprogressive2fnorthkey,palaceofwindsprogressivemoongate_stage4,progressivebombs,progressiverocsfeather"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -1825,18 +1878,18 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
-        "name": "B6F Pedestal",
+        "name": "Descent B6F Pedestal",
         "chest_unopened_img": "/images/items/close.png",
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
           "palaceofwindsprogressive2fnorthkey,palaceofwindsprogressive2fnorthkey_stage2,palaceofwindsprogressivemoongate_stage4,progressivepegasusboots_stage2","palaceofwindsprogressive2fnorthkey,palaceofwindsprogressive2fnorthkey_stage2,palaceofwindsprogressivemoongate_stage4,progressiverocsfeather","palaceofwindsprogressive2fnorthkey,palaceofwindsprogressivemoongate_stage4,progressivebombs,progressivepegasusboots_stage2","palaceofwindsprogressive2fnorthkey,palaceofwindsprogressivemoongate_stage4,progressivebombs,progressiverocsfeather"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -1854,9 +1907,32 @@
             "size": 60,
             "shape": "rect"
           }
+        ]
+      },
+      {
+        "name": "Ganon's Defeat!",
+        "chest_unopened_img": "/images/items/close.png",
+        "chest_opened_img": "/images/items/open.png",
+        "overlay_background": "#000000",
+        "access_rules": [
+          "blueroyaljewel,greenroyaljewel,palaceofwindsprogressive2fnorthkey,palaceofwindsprogressive2fnorthkey_stage2,palaceofwindsprogressivemoongate_stage4,progressivebow,progressivepegasusboots_stage2,purpleroyaljewel,redroyaljewel","blueroyaljewel,greenroyaljewel,palaceofwindsprogressive2fnorthkey,palaceofwindsprogressive2fnorthkey_stage2,palaceofwindsprogressivemoongate_stage4,progressivebow,progressiverocsfeather,purpleroyaljewel,redroyaljewel","blueroyaljewel,greenroyaljewel,palaceofwindsprogressive2fnorthkey,palaceofwindsprogressivemoongate_stage4,progressivebombs,progressivebow,progressivepegasusboots_stage2,purpleroyaljewel,redroyaljewel","blueroyaljewel,greenroyaljewel,palaceofwindsprogressive2fnorthkey,palaceofwindsprogressivemoongate_stage4,progressivebombs,progressivebow,progressiverocsfeather,purpleroyaljewel,redroyaljewel"
         ],
-        "visibility_rules": [
-          "$item_pedestals"
+        "sections": [
+          {
+            "name": "",
+            "access_rules": [],
+            "visibility_rules": [],
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Palace of Winds",
+            "x": 2863,
+            "y": 3092,
+            "size": 60,
+            "shape": "rect"
+          }
         ]
       }
     ]

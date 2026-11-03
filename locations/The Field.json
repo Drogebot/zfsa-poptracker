@@ -32,7 +32,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Lon Lon Ranch Hole Chest 2",
@@ -58,7 +59,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Lon Lon Ranch Basement Chest 1",
@@ -84,7 +86,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Lon Lon Ranch Basement Chest 2",
@@ -110,7 +113,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "House Right Hole Chest",
@@ -136,7 +140,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "House Left Hole Chest",
@@ -162,7 +167,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "House Yard Chest",
@@ -188,7 +194,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "House North Left Hole Chest",
@@ -214,7 +221,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "House North Right Hole Chest",
@@ -240,7 +248,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Fairy Cave Chest",
@@ -266,7 +275,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Fairy Gap Chest",
@@ -292,7 +302,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Storage North North Hole Chest",
@@ -318,7 +329,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Storage North West Hole Chest",
@@ -344,7 +356,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Storage North East Hole Chest",
@@ -370,7 +383,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Storage North South Hole Chest",
@@ -396,7 +410,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Movable House Hole Chest 1",
@@ -422,7 +437,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Movable House Hole Chest 2",
@@ -448,7 +464,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Blue Royal Jewel",

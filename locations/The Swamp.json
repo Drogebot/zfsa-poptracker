@@ -32,7 +32,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "East Lily Pad Chest 1",
@@ -58,7 +59,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "East Lily Pad Chest 2",
@@ -84,7 +86,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Graveyard Entrance South Cave Chest 1",
@@ -110,7 +113,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Graveyard Entrance South Cave Chest 2",
@@ -136,7 +140,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Graveyard Entrance North Cave Chest",
@@ -162,7 +167,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Graveyard West Grave Chest 1",
@@ -188,7 +194,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Graveyard West Grave Chest 2",
@@ -214,7 +221,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Dampe Chest",
@@ -240,7 +248,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Graveyard East Chest 1",
@@ -266,7 +275,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Graveyard East Chest 2",
@@ -292,7 +302,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Graveyard East Chest 3",
@@ -318,7 +329,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Graveyard East Chest 4",
@@ -344,7 +356,8 @@
             "size": 60,
             "shape": "rect"
           }
-        ]
+        ],
+        "visibility_rules": []
       },
       {
         "name": "Stage Clear",
@@ -634,7 +647,7 @@
         ]
       },
       {
-        "name": "Gravetard Exit Pedestal 1",
+        "name": "Graveyard Exit Pedestal 1",
         "chest_unopened_img": "/images/items/close.png",
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
@@ -663,7 +676,7 @@
         ]
       },
       {
-        "name": "Gravetard Exit Pedestal 2",
+        "name": "Graveyard Exit Pedestal 2",
         "chest_unopened_img": "/images/items/close.png",
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
@@ -692,7 +705,7 @@
         ]
       },
       {
-        "name": "Gravetard Exit Pedestal 3",
+        "name": "Graveyard Exit Pedestal 3",
         "chest_unopened_img": "/images/items/close.png",
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
@@ -721,7 +734,7 @@
         ]
       },
       {
-        "name": "Gravetard Exit Pedestal 4",
+        "name": "Graveyard Exit Pedestal 4",
         "chest_unopened_img": "/images/items/close.png",
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",

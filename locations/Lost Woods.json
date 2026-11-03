@@ -16,6 +16,7 @@
         "access_rules": [
           "progressiveshovel"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -42,6 +43,7 @@
         "access_rules": [
           "progressiveshovel"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -68,6 +70,7 @@
         "access_rules": [
           "progressivebombs","progressivefirerod","progressivelamp"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -94,6 +97,7 @@
         "access_rules": [
           "progressivepegasusboots_stage2","progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -120,6 +124,7 @@
         "access_rules": [
           "progressivepegasusboots_stage2","progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -146,6 +151,7 @@
         "access_rules": [
           "progressivebombs,progressiveshovel","progressivefirerod,progressiveshovel","progressivelamp,progressiveshovel"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -172,6 +178,7 @@
         "access_rules": [
           "progressivebombs,progressiveshovel","progressivefirerod,progressiveshovel","progressivelamp,progressiveshovel"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -198,6 +205,7 @@
         "access_rules": [
           "progressivebombs,progressiveshovel","progressivefirerod,progressiveshovel","progressivelamp,progressiveshovel"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -224,6 +232,7 @@
         "access_rules": [
           "progressivebombs,progressiveshovel","progressivefirerod,progressiveshovel","progressivelamp,progressiveshovel"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -250,6 +259,7 @@
         "access_rules": [
           "powerbracelet,progressivebombs","powerbracelet,progressivefirerod","powerbracelet,progressivelamp"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -276,6 +286,7 @@
         "access_rules": [
           "progressivebombs","progressivefirerod","progressivelamp"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -302,6 +313,7 @@
         "access_rules": [
           "progressivebombs","progressivefirerod","progressivelamp"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -328,6 +340,7 @@
         "access_rules": [
           "powerbracelet,progressivebombs","powerbracelet,progressivefirerod","powerbracelet,progressivelamp"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -354,6 +367,7 @@
         "access_rules": [
           "powerbracelet,progressivebombs,progressivebow","powerbracelet,progressivebow,progressivefirerod","powerbracelet,progressivebow,progressivelamp"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -380,6 +394,7 @@
         "access_rules": [
           "progressivebombs","progressivefirerod","progressivelamp"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -406,6 +421,7 @@
         "access_rules": [
           "progressivebombs","progressivefirerod","progressivelamp"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -432,6 +448,7 @@
         "access_rules": [
           "progressivebombs","progressivefirerod","progressivelamp"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -484,6 +501,9 @@
         "access_rules": [
           "progressiveshovel"
         ],
+        "visibility_rules": [
+          "$item_pedestals"
+        ],
         "sections": [
           {
             "name": "",
@@ -500,9 +520,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -512,6 +529,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "lostwoodsnorthwoodsstoragekey,progressivebombs","lostwoodsnorthwoodsstoragekey,progressivefirerod","lostwoodsnorthwoodsstoragekey,progressivelamp"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -529,9 +549,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -541,6 +558,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "lostwoodsnorthwoodsstoragekey,progressivebombs","lostwoodsnorthwoodsstoragekey,progressivefirerod","lostwoodsnorthwoodsstoragekey,progressivelamp"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -558,9 +578,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -570,6 +587,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "lostwoodsnorthwoodsstoragekey,progressivebombs","lostwoodsnorthwoodsstoragekey,progressivefirerod","lostwoodsnorthwoodsstoragekey,progressivelamp"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -587,9 +607,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -599,6 +616,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "lostwoodsnorthwoodsstoragekey,progressivebombs","lostwoodsnorthwoodsstoragekey,progressivefirerod","lostwoodsnorthwoodsstoragekey,progressivelamp"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -616,9 +636,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -628,6 +645,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "lostwoodseastwoodsmoongate"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -645,9 +665,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -657,6 +674,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "lostwoodseastwoodsmoongate"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -674,9 +694,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -686,6 +703,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "powerbracelet,progressivebombs","powerbracelet,progressivefirerod","powerbracelet,progressivelamp"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -703,9 +723,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -715,6 +732,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "powerbracelet,progressivebombs","powerbracelet,progressivefirerod","powerbracelet,progressivelamp"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -732,9 +752,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -744,6 +761,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "powerbracelet,progressivebombs","powerbracelet,progressivefirerod","powerbracelet,progressivelamp"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -761,9 +781,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -773,6 +790,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "powerbracelet,progressivebombs","powerbracelet,progressivefirerod","powerbracelet,progressivelamp"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -790,9 +810,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -802,6 +819,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "lostwoodssouthwoodsstoragekey"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -819,9 +839,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -831,6 +848,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "lostwoodssouthwoodsstoragekey"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -848,9 +868,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -860,6 +877,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "lostwoodssouthwoodsstoragekey"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -877,9 +897,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -889,6 +906,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "lostwoodssouthwoodsstoragekey"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -906,9 +926,122 @@
             "size": 60,
             "shape": "rect"
           }
+        ]
+      },
+      {
+        "name": "Central Woods Kill Chest 2",
+        "chest_unopened_img": "/images/items/close.png",
+        "chest_opened_img": "/images/items/open.png",
+        "overlay_background": "#000000",
+        "access_rules": [
+          "progressivebombs","progressivefirerod","progressivelamp"
         ],
         "visibility_rules": [
-          "$item_pedestals"
+          "$multi_player"
+        ],
+        "sections": [
+          {
+            "name": "",
+            "access_rules": [],
+            "visibility_rules": [],
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Lost Woods",
+            "x": 1339,
+            "y": 938,
+            "size": 60,
+            "shape": "rect"
+          }
+        ]
+      },
+      {
+        "name": "Central Woods Kill Chest 3",
+        "chest_unopened_img": "/images/items/close.png",
+        "chest_opened_img": "/images/items/open.png",
+        "overlay_background": "#000000",
+        "access_rules": [
+          "progressivebombs","progressivefirerod","progressivelamp"
+        ],
+        "visibility_rules": [
+          "$multi_player"
+        ],
+        "sections": [
+          {
+            "name": "",
+            "access_rules": [],
+            "visibility_rules": [],
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Lost Woods",
+            "x": 1227,
+            "y": 1034,
+            "size": 60,
+            "shape": "rect"
+          }
+        ]
+      },
+      {
+        "name": "South Woods Pot Storage Chest 4",
+        "chest_unopened_img": "/images/items/close.png",
+        "chest_opened_img": "/images/items/open.png",
+        "overlay_background": "#000000",
+        "access_rules": [
+          "progressivebombs","progressivefirerod","progressivelamp"
+        ],
+        "visibility_rules": [
+          "$multi_player"
+        ],
+        "sections": [
+          {
+            "name": "",
+            "access_rules": [],
+            "visibility_rules": [],
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Lost Woods",
+            "x": 1371,
+            "y": 2153,
+            "size": 60,
+            "shape": "rect"
+          }
+        ]
+      },
+      {
+        "name": "South Woods Pot Storage Chest 5",
+        "chest_unopened_img": "/images/items/close.png",
+        "chest_opened_img": "/images/items/open.png",
+        "overlay_background": "#000000",
+        "access_rules": [
+          "progressivebombs","progressivefirerod","progressivelamp"
+        ],
+        "visibility_rules": [
+          "$multi_player"
+        ],
+        "sections": [
+          {
+            "name": "",
+            "access_rules": [],
+            "visibility_rules": [],
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Lost Woods",
+            "x": 1307,
+            "y": 2155,
+            "size": 60,
+            "shape": "rect"
+          }
         ]
       }
     ]

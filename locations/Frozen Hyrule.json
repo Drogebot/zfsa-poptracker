@@ -16,6 +16,7 @@
         "access_rules": [
           ""
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -42,6 +43,7 @@
         "access_rules": [
           ""
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -68,6 +70,7 @@
         "access_rules": [
           "frozenhyrulehousekey"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -94,6 +97,7 @@
         "access_rules": [
           "frozenhyrulehousekey"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -120,6 +124,7 @@
         "access_rules": [
           "powerbracelet"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -146,6 +151,7 @@
         "access_rules": [
           "powerbracelet,progressivebombs,progressivefirerod","powerbracelet,progressivebombs,progressivelamp"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -172,6 +178,7 @@
         "access_rules": [
           "powerbracelet,progressivebombs,progressivefirerod","powerbracelet,progressivebombs,progressivelamp"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -198,6 +205,7 @@
         "access_rules": [
           "powerbracelet,progressivefirerod"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -276,6 +284,9 @@
         "access_rules": [
           ""
         ],
+        "visibility_rules": [
+          "$item_pedestals"
+        ],
         "sections": [
           {
             "name": "",
@@ -292,9 +303,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -304,6 +312,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           ""
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -321,9 +332,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -333,6 +341,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           ""
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -350,9 +361,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -362,6 +370,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           ""
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -379,9 +390,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -391,6 +399,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "frozenhyrulehousekey"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -408,9 +419,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -420,6 +428,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "frozenhyrulehousekey"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -437,9 +448,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -449,6 +457,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "frozenhyrulehousekey"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -466,9 +477,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -478,6 +486,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "frozenhyrulehousekey"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -495,9 +506,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -507,6 +515,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "frozenhyrulehousekey"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -524,9 +535,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -536,6 +544,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "progressivebombs"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -553,9 +564,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -565,6 +573,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "progressivebombs"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -582,9 +593,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -594,6 +602,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "progressivebombs"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -611,9 +622,6 @@
             "size": 60,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -623,6 +631,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "progressivebombs"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -640,9 +651,64 @@
             "size": 60,
             "shape": "rect"
           }
+        ]
+      },
+      {
+        "name": "West Cave Pedestal 1",
+        "chest_unopened_img": "/images/items/close.png",
+        "chest_opened_img": "/images/items/open.png",
+        "overlay_background": "#000000",
+        "access_rules": [
+          "powerbracelet,progressivefirerod","powerbracelet,progressivelamp"
         ],
         "visibility_rules": [
-          "$item_pedestals"
+          "$item_pedestals,$multi_player"
+        ],
+        "sections": [
+          {
+            "name": "",
+            "access_rules": [],
+            "visibility_rules": [],
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Frozen Hyrule",
+            "x": 400,
+            "y": 2502,
+            "size": 60,
+            "shape": "rect"
+          }
+        ]
+      },
+      {
+        "name": "West Cave Pedestal 2",
+        "chest_unopened_img": "/images/items/close.png",
+        "chest_opened_img": "/images/items/open.png",
+        "overlay_background": "#000000",
+        "access_rules": [
+          "powerbracelet,progressivefirerod","powerbracelet,progressivelamp"
+        ],
+        "visibility_rules": [
+          "$item_pedestals,$multi_player"
+        ],
+        "sections": [
+          {
+            "name": "",
+            "access_rules": [],
+            "visibility_rules": [],
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Frozen Hyrule",
+            "x": 431,
+            "y": 2503,
+            "size": 60,
+            "shape": "rect"
+          }
         ]
       }
     ]
