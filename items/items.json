@@ -1,6 +1,6 @@
 [
     {
-        "name": "theicetempleprogressivekey",
+        "name": "progressivepegasusboots",
         "type": "progressive",
         "loop": false,
         "allow_disabled": true,
@@ -8,93 +8,19 @@
         "overlay_align": "right",
         "stages": [
             {
-                "name": "theicetempleprogressivekey stage1",
+                "name": "pegasus boots",
                 "inherit_codes": true,
-                "img": "/images/items/key.png",
-                "codes": "theicetempleprogressivekey, theicetempleprogressivekey_stage1"
+                "img": "/images/items/pegasus_boots.png",
+                "codes": "progressivepegasusboots, progressivepegasusboots_stage1"
             },
             {
-                "name": "theicetempleprogressivekey stage2",
+                "name": "pegasus boots L2",
                 "inherit_codes": true,
-                "img": "/images/items/key.png",
-                "codes": "theicetempleprogressivekey_stage2"
-            },
-            {
-                "name": "theicetempleprogressivekey stage3",
-                "inherit_codes": true,
-                "img": "/images/items/key.png",
-                "codes": "theicetempleprogressivekey_stage3"
-            },
-            {
-                "name": "theicetempleprogressivekey stage4",
-                "inherit_codes": true,
-                "img": "/images/items/key.png",
-                "codes": "theicetempleprogressivekey_stage4"
-            }
-        ]
-    },
-    {
-        "name": "realmoftheheavenssouthwestsidemoongate",
-        "type": "toggle",
-        "img": "images/items/moon_pearl.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "realmoftheheavenssouthwestsidemoongate"
-    },
-    {
-        "name": "lostwoodseastwoodsmoongate",
-        "type": "toggle",
-        "img": "images/items/moon_pearl.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "lostwoodseastwoodsmoongate"
-    },
-    {
-        "name": "realmoftheheavenseastsidekey",
-        "type": "toggle",
-        "img": "images/items/key.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "realmoftheheavenseastsidekey"
-    },
-    {
-        "name": "progressivebombs",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "bombs",
-                "inherit_codes": true,
-                "img": "/images/items/bombs.png",
-                "codes": "progressivebombs, progressivebombs_stage1"
-            },
-            {
-                "name": "bombs L2",
-                "inherit_codes": true,
-                "img": "/images/items/bombs.png",
+                "img": "/images/items/pegasus_boots.png",
 				"img_mods": "overlay|/images/items/numbers/l2.png",
-                "codes": "progressivebombs_stage2"
+                "codes": "progressivepegasusboots_stage2"
             }
         ]
-    },
-    {
-        "name": "easterntempleentrancekey",
-        "type": "toggle",
-        "img": "images/items/key.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "easterntempleentrancekey"
-    },
-    {
-        "name": "frozenhyrulehousewestmoongate",
-        "type": "toggle",
-        "img": "images/items/moon_pearl.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "frozenhyrulehousewestmoongate"
     },
     {
         "name": "progressivelamp",
@@ -120,7 +46,7 @@
         ]
     },
     {
-        "name": "caveofnoreturnprogressivekey",
+        "name": "progressiveboomerang",
         "type": "progressive",
         "loop": false,
         "allow_disabled": true,
@@ -128,35 +54,22 @@
         "overlay_align": "right",
         "stages": [
             {
-                "name": "caveofnoreturnprogressivekey stage1",
+                "name": "boomerang",
                 "inherit_codes": true,
-                "img": "/images/items/key.png",
-                "codes": "caveofnoreturnprogressivekey, caveofnoreturnprogressivekey_stage1"
+                "img": "/images/items/boomerang.png",
+                "codes": "progressiveboomerang, progressiveboomerang_stage1"
             },
             {
-                "name": "caveofnoreturnprogressivekey stage2",
+                "name": "boomerang L2",
                 "inherit_codes": true,
-                "img": "/images/items/key.png",
-                "codes": "caveofnoreturnprogressivekey_stage2"
-            },
-            {
-                "name": "caveofnoreturnprogressivekey stage3",
-                "inherit_codes": true,
-                "img": "/images/items/key.png",
-                "codes": "caveofnoreturnprogressivekey_stage3"
+                "img": "/images/items/boomerang.png",
+				"img_mods": "overlay|/images/items/numbers/l2.png",
+                "codes": "progressiveboomerang_stage2"
             }
         ]
     },
     {
-        "name": "villageofthebluemaidenvillagenorthmoongate",
-        "type": "toggle",
-        "img": "images/items/moon_pearl.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "villageofthebluemaidenvillagenorthmoongate"
-    },
-    {
-        "name": "progressiveshovel",
+        "name": "progressivebow",
         "type": "progressive",
         "loop": false,
         "allow_disabled": true,
@@ -164,17 +77,40 @@
         "overlay_align": "right",
         "stages": [
             {
-                "name": "shovel",
+                "name": "bow",
                 "inherit_codes": true,
-                "img": "/images/items/shovel.png",
-                "codes": "progressiveshovel, progressiveshovel_stage1"
+                "img": "/images/items/bow.png",
+                "codes": "progressivebow, progressivebow_stage1"
             },
             {
-                "name": "shovel L2",
+                "name": "bow L2",
                 "inherit_codes": true,
-                "img": "/images/items/shovel.png",
+                "img": "/images/items/bow.png",
 				"img_mods": "overlay|/images/items/numbers/l2.png",
-                "codes": "progressiveshovel_stage2"
+                "codes": "progressivebow_stage2"
+            }
+        ]
+    },
+    {
+        "name": "progressivemagichammer",
+        "type": "progressive",
+        "loop": false,
+        "allow_disabled": true,
+        "initial_stage_idx": 0,
+        "overlay_align": "right",
+        "stages": [
+            {
+                "name": "magic hammer",
+                "inherit_codes": true,
+                "img": "/images/items/magic_hammer.png",
+                "codes": "progressivemagichammer, progressivemagichammer_stage1"
+            },
+            {
+                "name": "magic hammer L2",
+                "inherit_codes": true,
+                "img": "/images/items/magic_hammer.png",
+				"img_mods": "overlay|/images/items/numbers/l2.png",
+                "codes": "progressivemagichammer_stage2"
             }
         ]
     },
@@ -202,79 +138,7 @@
         ]
     },
     {
-        "name": "villageofthebluemaidenletter",
-        "type": "toggle",
-        "img": "images/items/letter.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "villageofthebluemaidenletter"
-    },
-    {
-        "name": "green royal jewel",
-        "type": "toggle",
-        "img": "images/items/green_royal_jewel.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "greenroyaljewel"
-    },
-    {
-        "name": "easterntemplesoutheastkey",
-        "type": "toggle",
-        "img": "images/items/key.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "easterntemplesoutheastkey"
-    },
-    {
-        "name": "bigblueforcegem",
-        "type": "toggle",
-        "img": "images/items/bigblueforcegem.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "bigblueforcegem"
-    },
-    {
-        "name": "infiltrationofhyrulecastleoutsidejailkey",
-        "type": "toggle",
-        "img": "images/items/key.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "infiltrationofhyrulecastleoutsidejailkey"
-    },
-    {
-        "name": "red royal jewel",
-        "type": "toggle",
-        "img": "images/items/red_royal_jewel.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "redroyaljewel"
-    },
-    {
-        "name": "greenforcegem",
-        "type": "toggle",
-        "img": "images/items/greenforcegem.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "greenforcegem"
-    },
-    {
-        "name": "easterntemplenortheastmoongate",
-        "type": "toggle",
-        "img": "images/items/moon_pearl.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "easterntemplenortheastmoongate"
-    },
-    {
-        "name": "villageofthebluemaidenvillagewestmoongate",
-        "type": "toggle",
-        "img": "images/items/moon_pearl.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "villageofthebluemaidenvillagewestmoongate"
-    },
-    {
-        "name": "palaceofwindsprogressive2fnorthkey",
+        "name": "progressiverocsfeather",
         "type": "progressive",
         "loop": false,
         "allow_disabled": true,
@@ -282,129 +146,65 @@
         "overlay_align": "right",
         "stages": [
             {
-                "name": "palaceofwindsprogressive2fnorthkey stage1",
+                "name": "roc's feather",
                 "inherit_codes": true,
-                "img": "/images/items/key.png",
-				"img_mods": "overlay|/images/items/numbers/1.png",
-                "codes": "palaceofwindsprogressive2fnorthkey, palaceofwindsprogressive2fnorthkey_stage1"
+                "img": "/images/items/rocs_feather.png",
+                "codes": "progressiverocsfeather, progressiverocsfeather_stage1"
             },
             {
-                "name": "palaceofwindsprogressive2fnorthkey stage2",
+                "name": "roc's feather L2",
                 "inherit_codes": true,
-                "img": "/images/items/key.png",
-				"img_mods": "overlay|/images/items/numbers/2.png",
-                "codes": "palaceofwindsprogressive2fnorthkey_stage2"
-            }
-        ]
-    },
-    {
-        "name": "theswampprogressivegraveyardeastkey",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "theswampprogressivegraveyardeastkey stage1",
-                "inherit_codes": true,
-                "img": "/images/items/key.png",
-                "codes": "theswampprogressivegraveyardeastkey, theswampprogressivegraveyardeastkey_stage1"
-            },
-            {
-                "name": "theswampprogressivegraveyardeastkey stage2",
-                "inherit_codes": true,
-                "img": "/images/items/key.png",
-                "codes": "theswampprogressivegraveyardeastkey_stage2"
-            }
-        ]
-    },
-    {
-        "name": "pyramidsouthcorridorkey",
-        "type": "toggle",
-        "img": "images/items/key.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "pyramidsouthcorridorkey"
-    },
-    {
-        "name": "blue bracelet",
-        "type": "toggle",
-        "img": "images/items/blue_bracelet.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "bluebracelet"
-    },
-    {
-        "name": "purple royal jewel",
-        "type": "toggle",
-        "img": "images/items/purple_royal_jewel.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "purpleroyaljewel"
-    },
-    {
-        "name": "lostwoodsnorthwoodsstoragekey",
-        "type": "toggle",
-        "img": "images/items/key.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "lostwoodsnorthwoodsstoragekey"
-    },
-    {
-        "name": "smallredforcegem",
-        "type": "toggle",
-        "img": "images/items/smallredforcegem.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "smallredforcegem"
-    },
-    {
-        "name": "hyrulecastleinnerwallkey",
-        "type": "toggle",
-        "img": "images/items/key.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "hyrulecastleinnerwallkey"
-    },
-    {
-        "name": "blue royal jewel",
-        "type": "toggle",
-        "img": "images/items/blue_royal_jewel.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "blueroyaljewel"
-    },
-    {
-        "name": "progressivebow",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "bow",
-                "inherit_codes": true,
-                "img": "/images/items/bow.png",
-                "codes": "progressivebow, progressivebow_stage1"
-            },
-            {
-                "name": "bow L2",
-                "inherit_codes": true,
-                "img": "/images/items/bow.png",
+                "img": "/images/items/rocs_feather.png",
 				"img_mods": "overlay|/images/items/numbers/l2.png",
-                "codes": "progressivebow_stage2"
+                "codes": "progressiverocsfeather_stage2"
             }
         ]
     },
     {
-        "name": "power bracelet",
-        "type": "toggle",
-        "img": "images/items/power_bracelet.png",
-        "initial_active_state": false,
+        "name": "progressivebombs",
+        "type": "progressive",
+        "loop": false,
+        "allow_disabled": true,
+        "initial_stage_idx": 0,
         "overlay_align": "right",
-        "codes": "powerbracelet"
+        "stages": [
+            {
+                "name": "bombs",
+                "inherit_codes": true,
+                "img": "/images/items/bombs.png",
+                "codes": "progressivebombs, progressivebombs_stage1"
+            },
+            {
+                "name": "bombs L2",
+                "inherit_codes": true,
+                "img": "/images/items/bombs.png",
+				"img_mods": "overlay|/images/items/numbers/l2.png",
+                "codes": "progressivebombs_stage2"
+            }
+        ]
+    },
+    {
+        "name": "progressiveshovel",
+        "type": "progressive",
+        "loop": false,
+        "allow_disabled": true,
+        "initial_stage_idx": 0,
+        "overlay_align": "right",
+        "stages": [
+            {
+                "name": "shovel",
+                "inherit_codes": true,
+                "img": "/images/items/shovel.png",
+                "codes": "progressiveshovel, progressiveshovel_stage1"
+            },
+            {
+                "name": "shovel L2",
+                "inherit_codes": true,
+                "img": "/images/items/shovel.png",
+				"img_mods": "overlay|/images/items/numbers/l2.png",
+                "codes": "progressiveshovel_stage2"
+            }
+        ]
     },
     {
         "name": "progressiveslingshot",
@@ -430,730 +230,116 @@
         ]
     },
     {
-        "name": "lakehyliahousekey",
-        "type": "toggle",
-        "img": "images/items/key.png",
-        "initial_active_state": false,
+        "name": "level 1 ticket",
+        "type": "consumable",
+        "img": "images/items/ticket.png",
+        "min_quantity": 1,
+        "max_quantity": 3,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
         "overlay_align": "right",
-        "codes": "lakehyliahousekey"
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "progressivelevel1ticket"
     },
     {
-        "name": "smallblueforcegem",
-        "type": "toggle",
-        "img": "images/items/smallblueforcegem.png",
-        "initial_active_state": false,
+        "name": "level 2 ticket",
+        "type": "consumable",
+        "img": "images/items/ticket.png",
+        "min_quantity": 1,
+        "max_quantity": 3,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
         "overlay_align": "right",
-        "codes": "smallblueforcegem"
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "progressivelevel2ticket"
     },
     {
-        "name": "villageofthebluemaidenvillageeastmoongate",
-        "type": "toggle",
-        "img": "images/items/moon_pearl.png",
-        "initial_active_state": false,
+        "name": "level 3 ticket",
+        "type": "consumable",
+        "img": "images/items/ticket.png",
+        "min_quantity": 1,
+        "max_quantity": 3,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
         "overlay_align": "right",
-        "codes": "villageofthebluemaidenvillageeastmoongate"
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "progressivelevel3ticket"
     },
     {
-        "name": "palaceofwindsprogressivemoongate",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
+        "name": "level 4 ticket",
+        "type": "consumable",
+        "img": "images/items/ticket.png",
+        "min_quantity": 1,
+        "max_quantity": 3,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
         "overlay_align": "right",
-        "stages": [
-            {
-                "name": "palaceofwindsprogressivemoongate stage1",
-                "inherit_codes": true,
-                "img": "/images/items/moon_pearl.png",
-				"img_mods": "overlay|/images/items/numbers/1.png",
-                "codes": "palaceofwindsprogressivemoongate, palaceofwindsprogressivemoongate_stage1"
-            },
-            {
-                "name": "palaceofwindsprogressivemoongate stage2",
-                "inherit_codes": true,
-                "img": "/images/items/moon_pearl.png",
-				"img_mods": "overlay|/images/items/numbers/2.png",
-                "codes": "palaceofwindsprogressivemoongate_stage2"
-            },
-            {
-                "name": "palaceofwindsprogressivemoongate stage3",
-                "inherit_codes": true,
-                "img": "/images/items/moon_pearl.png",
-				"img_mods": "overlay|/images/items/numbers/3.png",
-                "codes": "palaceofwindsprogressivemoongate_stage3"
-            },
-            {
-                "name": "palaceofwindsprogressivemoongate stage4",
-                "inherit_codes": true,
-                "img": "/images/items/moon_pearl.png",
-				"img_mods": "overlay|/images/items/numbers/4.png",
-                "codes": "palaceofwindsprogressivemoongate_stage4"
-            }
-        ]
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "progressivelevel4ticket"
     },
     {
-        "name": "progressivelevel6ticket",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
+        "name": "level 5 ticket",
+        "type": "consumable",
+        "img": "images/items/ticket.png",
+        "min_quantity": 1,
+        "max_quantity": 3,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
         "overlay_align": "right",
-        "stages": [
-            {
-                "name": "level 6-2 ticket",
-                "inherit_codes": true,
-                "img": "/images/items/ticket.png",
-				"img_mods": "overlay|/images/items/numbers/2.png",
-                "codes": "progressivelevel6ticket, progressivelevel6ticket_stage1"
-            },
-            {
-                "name": "level 6-3 ticket",
-                "inherit_codes": true,
-                "img": "/images/items/ticket.png",
-				"img_mods": "overlay|/images/items/numbers/3.png",
-                "codes": "progressivelevel6ticket_stage2"
-            }
-        ]
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "progressivelevel5ticket"
     },
     {
-        "name": "pyramidcentermoongate",
-        "type": "toggle",
-        "img": "images/items/moon_pearl.png",
-        "initial_active_state": false,
+        "name": "level 6 ticket",
+        "type": "consumable",
+        "img": "images/items/ticket.png",
+        "min_quantity": 1,
+        "max_quantity": 3,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
         "overlay_align": "right",
-        "codes": "pyramidcentermoongate"
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "progressivelevel6ticket"
     },
     {
-        "name": "infiltrationofhyrulecastleprogressivebasementkey",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
+        "name": "level 7 ticket",
+        "type": "consumable",
+        "img": "images/items/ticket.png",
+        "min_quantity": 1,
+        "max_quantity": 3,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
         "overlay_align": "right",
-        "stages": [
-            {
-                "name": "infiltrationofhyrulecastleprogressivebasementkey stage1",
-                "inherit_codes": true,
-                "img": "/images/items/key.png",
-                "codes": "infiltrationofhyrulecastleprogressivebasementkey, infiltrationofhyrulecastleprogressivebasementkey_stage1"
-            },
-            {
-                "name": "infiltrationofhyrulecastleprogressivebasementkey stage2",
-                "inherit_codes": true,
-                "img": "/images/items/key.png",
-                "codes": "infiltrationofhyrulecastleprogressivebasementkey_stage2"
-            },
-            {
-                "name": "infiltrationofhyrulecastleprogressivebasementkey stage3",
-                "inherit_codes": true,
-                "img": "/images/items/key.png",
-                "codes": "infiltrationofhyrulecastleprogressivebasementkey_stage3"
-            }
-        ]
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "progressivelevel7ticket"
     },
     {
-        "name": "villageofthebluemaidenvillageentrancemoongate",
-        "type": "toggle",
-        "img": "images/items/moon_pearl.png",
-        "initial_active_state": false,
+        "name": "level 8 ticket",
+        "type": "consumable",
+        "img": "images/items/ticket.png",
+        "min_quantity": 1,
+        "max_quantity": 3,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
         "overlay_align": "right",
-        "codes": "villageofthebluemaidenvillageentrancemoongate"
-    },
-    {
-        "name": "progressivelevel8ticket",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "level 8-2 ticket",
-                "inherit_codes": true,
-                "img": "/images/items/ticket.png",
-				"img_mods": "overlay|/images/items/numbers/2.png",
-                "codes": "progressivelevel8ticket, progressivelevel8ticket_stage1"
-            },
-            {
-                "name": "level 8-3 ticket",
-                "inherit_codes": true,
-                "img": "/images/items/ticket.png",
-				"img_mods": "overlay|/images/items/numbers/3.png",
-                "codes": "progressivelevel8ticket_stage2"
-            }
-        ]
-    },
-    {
-        "name": "progressivelevel2ticket",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "level 2-2 ticket",
-                "inherit_codes": true,
-                "img": "/images/items/ticket.png",
-				"img_mods": "overlay|/images/items/numbers/2.png",
-                "codes": "progressivelevel2ticket, progressivelevel2ticket_stage1"
-            },
-            {
-                "name": "level 2-3 ticket",
-                "inherit_codes": true,
-                "img": "/images/items/ticket.png",
-				"img_mods": "overlay|/images/items/numbers/3.png",
-                "codes": "progressivelevel2ticket_stage2"
-            }
-        ]
-    },
-    {
-        "name": "pyramidsoutheastprogressivekey",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "pyramidsoutheastprogressivekey stage1",
-                "inherit_codes": true,
-                "img": "/images/items/key.png",
-                "codes": "pyramidsoutheastprogressivekey, pyramidsoutheastprogressivekey_stage1"
-            },
-            {
-                "name": "pyramidsoutheastprogressivekey stage2",
-                "inherit_codes": true,
-                "img": "/images/items/moon_pearl.png",
-                "codes": "pyramidsoutheastprogressivekey_stage2"
-            }
-        ]
-    },
-    {
-        "name": "firetrap",
-        "type": "toggle",
-        "img": "images/items/firetrap.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "firetrap"
-    },
-    {
-        "name": "blueforcegem",
-        "type": "toggle",
-        "img": "images/items/blueforcegem.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "blueforcegem"
-    },
-    {
-        "name": "progressivelevel3ticket",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "level 3-2 ticket",
-                "inherit_codes": true,
-                "img": "/images/items/ticket.png",
-				"img_mods": "overlay|/images/items/numbers/2.png",
-                "codes": "progressivelevel3ticket, progressivelevel3ticket_stage1"
-            },
-            {
-                "name": "level 3-3 ticket",
-                "inherit_codes": true,
-                "img": "/images/items/ticket.png",
-				"img_mods": "overlay|/images/items/numbers/3.png",
-                "codes": "progressivelevel3ticket_stage2"
-            }
-        ]
-    },
-    {
-        "name": "thefieldstoragekey",
-        "type": "toggle",
-        "img": "images/items/key.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "thefieldstoragekey"
-    },
-    {
-        "name": "villageofthebluemaidenbook",
-        "type": "toggle",
-        "img": "images/items/magic_book.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "villageofthebluemaidenbook"
-    },
-    {
-        "name": "deserttemplelaserroommoongate",
-        "type": "toggle",
-        "img": "images/items/moon_pearl.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "deserttemplelaserroommoongate"
-    },
-    {
-        "name": "templeofdarknesssecretroommoongate",
-        "type": "toggle",
-        "img": "images/items/moon_pearl.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "templeofdarknesssecretroommoongate"
-    },
-    {
-        "name": "progressiveboomerang",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "boomerang",
-                "inherit_codes": true,
-                "img": "/images/items/boomerang.png",
-                "codes": "progressiveboomerang, progressiveboomerang_stage1"
-            },
-            {
-                "name": "boomerang L2",
-                "inherit_codes": true,
-                "img": "/images/items/boomerang.png",
-				"img_mods": "overlay|/images/items/numbers/l2.png",
-                "codes": "progressiveboomerang_stage2"
-            }
-        ]
-    },
-    {
-        "name": "templeofdarknessprogressivekey",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "templeofdarknessprogressivekey stage1",
-                "inherit_codes": true,
-                "img": "/images/items/key.png",
-                "codes": "templeofdarknessprogressivekey, templeofdarknessprogressivekey_stage1"
-            },
-            {
-                "name": "templeofdarknessprogressivekey stage2",
-                "inherit_codes": true,
-                "img": "/images/items/key.png",
-                "codes": "templeofdarknessprogressivekey_stage2"
-            },
-            {
-                "name": "templeofdarknessprogressivekey stage3",
-                "inherit_codes": true,
-                "img": "/images/items/key.png",
-                "codes": "templeofdarknessprogressivekey_stage3"
-            },
-            {
-                "name": "templeofdarknessprogressivekey stage4",
-                "inherit_codes": true,
-                "img": "/images/items/key.png",
-                "codes": "templeofdarknessprogressivekey_stage4"
-            },
-            {
-                "name": "templeofdarknessprogressivekey stage5",
-                "inherit_codes": true,
-                "img": "/images/items/key.png",
-                "codes": "templeofdarknessprogressivekey_stage5"
-            }
-        ]
-    },
-    {
-        "name": "themountainpathwaterstoragekey",
-        "type": "toggle",
-        "img": "images/items/key.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "themountainpathwaterstoragekey"
-    },
-    {
-        "name": "smallgreenforcegem",
-        "type": "toggle",
-        "img": "images/items/smallgreenforcegem.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "smallgreenforcegem"
-    },
-    {
-        "name": "heart",
-        "type": "toggle",
-        "img": "images/items/heart.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "heart"
-    },
-    {
-        "name": "progressivelevel7ticket",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "level 7-2 ticket",
-                "inherit_codes": true,
-                "img": "/images/items/ticket.png",
-				"img_mods": "overlay|/images/items/numbers/2.png",
-                "codes": "progressivelevel7ticket, progressivelevel7ticket_stage1"
-            },
-            {
-                "name": "level 7-3 ticket",
-                "inherit_codes": true,
-                "img": "/images/items/ticket.png",
-				"img_mods": "overlay|/images/items/numbers/3.png",
-                "codes": "progressivelevel7ticket_stage2"
-            }
-        ]
-    },
-    {
-        "name": "thedarkcloud3dmoongate",
-        "type": "toggle",
-        "img": "images/items/moon_pearl.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "thedarkcloud3dmoongate"
-    },
-    {
-        "name": "desertofdoubtgerudotownnortheastmoongate",
-        "type": "toggle",
-        "img": "images/items/moon_pearl.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "desertofdoubtgerudotownnortheastmoongate"
-    },
-    {
-        "name": "heartpiece",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "heartpiece stage1",
-                "inherit_codes": true,
-                "img": "/images/items/heart_piece.png",
-				"img_mods": "overlay|/images/items/numbers/1.png",
-                "codes": "heartpiece, heartpiece_stage1"
-            },
-            {
-                "name": "heartpiece stage2",
-                "inherit_codes": true,
-                "img": "/images/items/heart_piece.png",
-				"img_mods": "overlay|/images/items/numbers/2.png",
-                "codes": "heartpiece_stage2"
-            },
-            {
-                "name": "heartpiece stage3",
-                "inherit_codes": true,
-                "img": "/images/items/heart_piece.png",
-				"img_mods": "overlay|/images/items/numbers/3.png",
-                "codes": "heartpiece_stage3"
-            },
-            {
-                "name": "heartpiece stage4",
-                "inherit_codes": true,
-                "img": "/images/items/heart_piece.png",
-				"img_mods": "overlay|/images/items/numbers/4.png",
-                "codes": "heartpiece_stage4"
-            },
-            {
-                "name": "heartpiece stage5",
-                "inherit_codes": true,
-                "img": "/images/items/heart_piece.png",
-				"img_mods": "overlay|/images/items/numbers/5.png",
-                "codes": "heartpiece_stage5"
-            },
-            {
-                "name": "heartpiece stage6",
-                "inherit_codes": true,
-                "img": "/images/items/heart_piece.png",
-				"img_mods": "overlay|/images/items/numbers/6.png",
-                "codes": "heartpiece_stage6"
-            },
-            {
-                "name": "heartpiece stage7",
-                "inherit_codes": true,
-                "img": "/images/items/heart_piece.png",
-				"img_mods": "overlay|/images/items/numbers/7.png",
-                "codes": "heartpiece_stage7"
-            },
-            {
-                "name": "heartpiece stage8",
-                "inherit_codes": true,
-                "img": "/images/items/heart_piece.png",
-				"img_mods": "overlay|/images/items/numbers/8.png",
-                "codes": "heartpiece_stage8"
-            },
-            {
-                "name": "heartpiece stage9",
-                "inherit_codes": true,
-                "img": "/images/items/heart_piece.png",
-				"img_mods": "overlay|/images/items/numbers/9.png",
-                "codes": "heartpiece_stage9"
-            },
-            {
-                "name": "heartpiece stage10",
-                "inherit_codes": true,
-                "img": "/images/items/heart_piece.png",
-				"img_mods": "overlay|/images/items/numbers/10.png",
-                "codes": "heartpiece_stage10"
-            },
-            {
-                "name": "heartpiece stage11",
-                "inherit_codes": true,
-                "img": "/images/items/heart_piece.png",
-				"img_mods": "overlay|/images/items/numbers/11.png",
-                "codes": "heartpiece_stage11"
-            },
-            {
-                "name": "heartpiece stage12",
-                "inherit_codes": true,
-                "img": "/images/items/heart_piece.png",
-				"img_mods": "overlay|/images/items/numbers/12.png",
-                "codes": "heartpiece_stage12"
-            },
-            {
-                "name": "heartpiece stage13",
-                "inherit_codes": true,
-                "img": "/images/items/heart_piece.png",
-				"img_mods": "overlay|/images/items/numbers/13.png",
-                "codes": "heartpiece_stage13"
-            },
-            {
-                "name": "heartpiece stage14",
-                "inherit_codes": true,
-                "img": "/images/items/heart_piece.png",
-				"img_mods": "overlay|/images/items/numbers/14.png",
-                "codes": "heartpiece_stage14"
-            },
-            {
-                "name": "heartpiece stage15",
-                "inherit_codes": true,
-                "img": "/images/items/heart_piece.png",
-				"img_mods": "overlay|/images/items/numbers/15.png",
-                "codes": "heartpiece_stage15"
-            },
-            {
-                "name": "heartpiece stage16",
-                "inherit_codes": true,
-                "img": "/images/items/heart_piece.png",
-				"img_mods": "overlay|/images/items/numbers/16.png",
-                "codes": "heartpiece_stage16"
-            },
-            {
-                "name": "heartpiece stage17",
-                "inherit_codes": true,
-                "img": "/images/items/heart_piece.png",
-				"img_mods": "overlay|/images/items/numbers/17.png",
-                "codes": "heartpiece_stage17"
-            },
-            {
-                "name": "heartpiece stage18",
-                "inherit_codes": true,
-                "img": "/images/items/heart_piece.png",
-				"img_mods": "overlay|/images/items/numbers/18.png",
-                "codes": "heartpiece_stage18"
-            },
-            {
-                "name": "heartpiece stage19",
-                "inherit_codes": true,
-                "img": "/images/items/heart_piece.png",
-				"img_mods": "overlay|/images/items/numbers/19.png",
-                "codes": "heartpiece_stage19"
-            },
-            {
-                "name": "heartpiece stage20",
-                "inherit_codes": true,
-                "img": "/images/items/heart_piece.png",
-				"img_mods": "overlay|/images/items/numbers/20.png",
-                "codes": "heartpiece_stage20"
-            },
-            {
-                "name": "heartpiece stage21",
-                "inherit_codes": true,
-                "img": "/images/items/heart_piece.png",
-				"img_mods": "overlay|/images/items/numbers/21.png",
-                "codes": "heartpiece_stage21"
-            },
-            {
-                "name": "heartpiece stage22",
-                "inherit_codes": true,
-                "img": "/images/items/heart_piece.png",
-				"img_mods": "overlay|/images/items/numbers/22.png",
-                "codes": "heartpiece_stage22"
-            },
-            {
-                "name": "heartpiece stage23",
-                "inherit_codes": true,
-                "img": "/images/items/heart_piece.png",
-				"img_mods": "overlay|/images/items/numbers/23.png",
-                "codes": "heartpiece_stage23"
-            },
-            {
-                "name": "heartpiece stage24",
-                "inherit_codes": true,
-                "img": "/images/items/heart_piece.png",
-				"img_mods": "overlay|/images/items/numbers/24.png",
-                "codes": "heartpiece_stage24"
-            },
-            {
-                "name": "heartpiece stage25",
-                "inherit_codes": true,
-                "img": "/images/items/heart_piece.png",
-				"img_mods": "overlay|/images/items/numbers/25.png",
-                "codes": "heartpiece_stage25"
-            },
-            {
-                "name": "heartpiece stage26",
-                "inherit_codes": true,
-                "img": "/images/items/heart_piece.png",
-				"img_mods": "overlay|/images/items/numbers/26.png",
-                "codes": "heartpiece_stage26"
-            },
-            {
-                "name": "heartpiece stage27",
-                "inherit_codes": true,
-                "img": "/images/items/heart_piece.png",
-				"img_mods": "overlay|/images/items/numbers/27.png",
-                "codes": "heartpiece_stage27"
-            },
-            {
-                "name": "heartpiece stage28",
-                "inherit_codes": true,
-                "img": "/images/items/heart_piece.png",
-				"img_mods": "overlay|/images/items/numbers/28.png",
-                "codes": "heartpiece_stage28"
-            },
-            {
-                "name": "heartpiece stage29",
-                "inherit_codes": true,
-                "img": "/images/items/heart_piece.png",
-				"img_mods": "overlay|/images/items/numbers/29.png",
-                "codes": "heartpiece_stage29"
-            },
-            {
-                "name": "heartpiece stage30",
-                "inherit_codes": true,
-                "img": "/images/items/heart_piece.png",
-				"img_mods": "overlay|/images/items/numbers/30.png",
-                "codes": "heartpiece_stage30"
-            },
-            {
-                "name": "heartpiece stage31",
-                "inherit_codes": true,
-                "img": "/images/items/heart_piece.png",
-				"img_mods": "overlay|/images/items/numbers/31.png",
-                "codes": "heartpiece_stage31"
-            },
-            {
-                "name": "heartpiece stage32",
-                "inherit_codes": true,
-                "img": "/images/items/heart_piece.png",
-				"img_mods": "overlay|/images/items/numbers/32.png",
-                "codes": "heartpiece_stage32"
-            }
-        ]
-    },
-    {
-        "name": "smallpurpleforcegem",
-        "type": "toggle",
-        "img": "images/items/smallpurpleforcegem.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "smallpurpleforcegem"
-    },
-    {
-        "name": "palaceofwinds2feastkey",
-        "type": "toggle",
-        "img": "images/items/key.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "palaceofwinds2feastkey"
-    },
-    {
-        "name": "progressivelevel4ticket",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "level 4-2 ticket",
-                "inherit_codes": true,
-                "img": "/images/items/ticket.png",
-				"img_mods": "overlay|/images/items/numbers/2.png",
-                "codes": "progressivelevel4ticket, progressivelevel4ticket_stage1"
-            },
-            {
-                "name": "level 4-3 ticket",
-                "inherit_codes": true,
-                "img": "/images/items/ticket.png",
-				"img_mods": "overlay|/images/items/numbers/3.png",
-                "codes": "progressivelevel4ticket_stage2"
-            }
-        ]
-    },
-    {
-        "name": "towerofwindsprogressivekey",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "towerofwindsprogressivekey stage1",
-                "inherit_codes": true,
-                "img": "/images/items/key.png",
-                "codes": "towerofwindsprogressivekey, towerofwindsprogressivekey_stage1"
-            },
-            {
-                "name": "towerofwindsprogressivekey stage2",
-                "inherit_codes": true,
-                "img": "/images/items/key.png",
-                "codes": "towerofwindsprogressivekey_stage2"
-            }
-        ]
-    },
-    {
-        "name": "progressivepegasusboots",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "pegasus boots",
-                "inherit_codes": true,
-                "img": "/images/items/pegasus_boots.png",
-                "codes": "progressivepegasusboots, progressivepegasusboots_stage1"
-            },
-            {
-                "name": "pegasus boots L2",
-                "inherit_codes": true,
-                "img": "/images/items/pegasus_boots.png",
-				"img_mods": "overlay|/images/items/numbers/l2.png",
-                "codes": "progressivepegasusboots_stage2"
-            }
-        ]
-    },
-    {
-        "name": "redforcegem",
-        "type": "toggle",
-        "img": "images/items/redforcegem.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "redforcegem"
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "progressivelevel8ticket"
     },
     {
         "name": "progressivemaiden",
@@ -1215,194 +401,768 @@
         ]
     },
     {
-        "name": "progressiverocsfeather",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "roc's feather",
-                "inherit_codes": true,
-                "img": "/images/items/rocs_feather.png",
-                "codes": "progressiverocsfeather, progressiverocsfeather_stage1"
-            },
-            {
-                "name": "roc's feather L2",
-                "inherit_codes": true,
-                "img": "/images/items/rocs_feather.png",
-				"img_mods": "overlay|/images/items/numbers/l2.png",
-                "codes": "progressiverocsfeather_stage2"
-            }
-        ]
-    },
-    {
-        "name": "thefieldstangecavekey",
+        "name": "power bracelet",
         "type": "toggle",
-        "img": "images/items/key.png",
+        "img": "images/items/power_bracelet.png",
         "initial_active_state": false,
         "overlay_align": "right",
-        "codes": "thefieldstangecavekey"
+        "codes": "powerbracelet"
     },
     {
-        "name": "kakarikovillagesoutheasthousekey",
+        "name": "blue bracelet",
         "type": "toggle",
-        "img": "images/items/key.png",
+        "img": "images/items/blue_bracelet.png",
         "initial_active_state": false,
         "overlay_align": "right",
-        "codes": "kakarikovillagesoutheasthousekey"
+        "codes": "bluebracelet"
     },
     {
-        "name": "progressivemagichammer",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
+        "name": "heart piece",
+        "type": "consumable",
+        "img": "images/items/heart_piece.png",
+        "min_quantity": 0,
+        "max_quantity": 32,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
         "overlay_align": "right",
-        "stages": [
-            {
-                "name": "magic hammer",
-                "inherit_codes": true,
-                "img": "/images/items/magic_hammer.png",
-                "codes": "progressivemagichammer, progressivemagichammer_stage1"
-            },
-            {
-                "name": "magic hammer L2",
-                "inherit_codes": true,
-                "img": "/images/items/magic_hammer.png",
-				"img_mods": "overlay|/images/items/numbers/l2.png",
-                "codes": "progressivemagichammer_stage2"
-            }
-        ]
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "heartpiece"
     },
     {
-        "name": "forcefairy",
+        "name": "green royal jewel",
+        "type": "toggle",
+        "img": "images/items/green_royal_jewel.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "greenroyaljewel"
+    },
+    {
+        "name": "red royal jewel",
+        "type": "toggle",
+        "img": "images/items/red_royal_jewel.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "redroyaljewel"
+    },
+    {
+        "name": "blue royal jewel",
+        "type": "toggle",
+        "img": "images/items/blue_royal_jewel.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "blueroyaljewel"
+    },
+    {
+        "name": "purple royal jewel",
+        "type": "toggle",
+        "img": "images/items/purple_royal_jewel.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "purpleroyaljewel"
+    },
+    {
+        "name": "lake hylia key",
+        "type": "consumable",
+        "img": "images/items/key.png",
+        "min_quantity": 0,
+        "max_quantity": 1,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "lakehyliakey"
+    },
+    {
+        "name": "cave of no return key",
+        "type": "consumable",
+        "img": "images/items/key.png",
+        "min_quantity": 0,
+        "max_quantity": 3,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "caveofnoreturnkey"
+    },
+    {
+        "name": "hyrule castle key",
+        "type": "consumable",
+        "img": "images/items/key.png",
+        "min_quantity": 0,
+        "max_quantity": 1,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "hyrulecastlekey"
+    },
+    {
+        "name": "village of the blue maiden moon pearl",
+        "type": "consumable",
+        "img": "images/items/moon_pearl.png",
+        "min_quantity": 0,
+        "max_quantity": 4,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "villageofthebluemaidenmoonpearl"
+    },
+    {
+        "name": "village of the blue maiden letter",
+        "type": "consumable",
+        "img": "images/items/letter.png",
+        "min_quantity": 0,
+        "max_quantity": 1,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "villageofthebluemaidenletter"
+    },
+    {
+        "name": "village of the blue maiden book",
+        "type": "consumable",
+        "img": "images/items/magic_book.png",
+        "min_quantity": 0,
+        "max_quantity": 1,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "villageofthebluemaidenbook"
+    },
+    {
+        "name": "eastern temple key",
+        "type": "consumable",
+        "img": "images/items/key.png",
+        "min_quantity": 0,
+        "max_quantity": 3,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "easterntemplekey"
+    },
+    {
+        "name": "eastern temple moon pearl",
+        "type": "consumable",
+        "img": "images/items/moon_pearl.png",
+        "min_quantity": 0,
+        "max_quantity": 2,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "easterntemplemoonpearl"
+    },
+    {
+        "name": "eastern temple big key",
+        "type": "consumable",
+        "img": "images/items/big_key.png",
+        "min_quantity": 0,
+        "max_quantity": 1,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "easterntemplebigkey"
+    },
+    {
+        "name": "the mountain path key",
+        "type": "consumable",
+        "img": "images/items/key.png",
+        "min_quantity": 0,
+        "max_quantity": 1,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "themountainpathkey"
+    },
+    {
+        "name": "tower of flames key",
+        "type": "consumable",
+        "img": "images/items/key.png",
+        "min_quantity": 0,
+        "max_quantity": 1,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "towerofflameskey"
+    },
+    {
+        "name": "the field key",
+        "type": "consumable",
+        "img": "images/items/key.png",
+        "min_quantity": 0,
+        "max_quantity": 2,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "thefieldkey"
+    },
+    {
+        "name": "the swamp key",
+        "type": "consumable",
+        "img": "images/items/key.png",
+        "min_quantity": 0,
+        "max_quantity": 2,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "theswampkey"
+    },
+    {
+        "name": "the swamp moon pearl",
+        "type": "consumable",
+        "img": "images/items/moon_pearl.png",
+        "min_quantity": 0,
+        "max_quantity": 1,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "theswampmoonpearl"
+    },
+    {
+        "name": "infiltration of hyrule castle key",
+        "type": "consumable",
+        "img": "images/items/key.png",
+        "min_quantity": 0,
+        "max_quantity": 4,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "infiltrationofhyrulecastlekey"
+    },
+    {
+        "name": "infiltration of hyrule castle moon pearl",
+        "type": "consumable",
+        "img": "images/items/moon_pearl.png",
+        "min_quantity": 0,
+        "max_quantity": 1,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "infiltrationofhyrulecastlemoonpearl"
+    },
+    {
+        "name": "lost woods key",
+        "type": "consumable",
+        "img": "images/items/key.png",
+        "min_quantity": 0,
+        "max_quantity": 2,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "lostwoodskey"
+    },
+    {
+        "name": "lost woods moon pearl",
+        "type": "consumable",
+        "img": "images/items/moon_pearl.png",
+        "min_quantity": 0,
+        "max_quantity": 1,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "lostwoodsmoonpearl"
+    },
+    {
+        "name": "kakariko village key",
+        "type": "consumable",
+        "img": "images/items/key.png",
+        "min_quantity": 0,
+        "max_quantity": 1,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "kakarikovillagekey"
+    },
+    {
+        "name": "temple of darkness key",
+        "type": "consumable",
+        "img": "images/items/key.png",
+        "min_quantity": 0,
+        "max_quantity": 4,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "templeofdarknesskey"
+    },
+    {
+        "name": "temple of darkness moon pearl",
+        "type": "consumable",
+        "img": "images/items/moon_pearl.png",
+        "min_quantity": 0,
+        "max_quantity": 2,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "templeofdarknessmoonpearl"
+    },
+    {
+        "name": "desert of doubt moon pearl",
+        "type": "consumable",
+        "img": "images/items/moon_pearl.png",
+        "min_quantity": 0,
+        "max_quantity": 1,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "desertofdoubtmoonpearl"
+    },
+    {
+        "name": "desert temple key",
+        "type": "consumable",
+        "img": "images/items/key.png",
+        "min_quantity": 0,
+        "max_quantity": 3,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "deserttemplekey"
+    },
+    {
+        "name": "desert temple moon pearl",
+        "type": "consumable",
+        "img": "images/items/moon_pearl.png",
+        "min_quantity": 0,
+        "max_quantity": 1,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "deserttemplemoonpearl"
+    },
+    {
+        "name": "pyramid key",
+        "type": "consumable",
+        "img": "images/items/key.png",
+        "min_quantity": 0,
+        "max_quantity": 2,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "pyramidkey"
+    },
+    {
+        "name": "pyramid moon pearl",
+        "type": "consumable",
+        "img": "images/items/moon_pearl.png",
+        "min_quantity": 0,
+        "max_quantity": 2,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "pyramidmoonpearl"
+    },
+    {
+        "name": "pyramid big key",
+        "type": "consumable",
+        "img": "images/items/big_key.png",
+        "min_quantity": 0,
+        "max_quantity": 1,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "pyramidbigkey"
+    },
+    {
+        "name": "frozen hyrule key",
+        "type": "consumable",
+        "img": "images/items/key.png",
+        "min_quantity": 0,
+        "max_quantity": 1,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "frozenhyrulekey"
+    },
+    {
+        "name": "frozen hyrule moon pearl",
+        "type": "consumable",
+        "img": "images/items/moon_pearl.png",
+        "min_quantity": 0,
+        "max_quantity": 1,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "frozenhyrulemoonpearl"
+    },
+    {
+        "name": "the ice temple key",
+        "type": "consumable",
+        "img": "images/items/key.png",
+        "min_quantity": 0,
+        "max_quantity": 4,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "theicetemplekey"
+    },
+    {
+        "name": "tower of winds key",
+        "type": "consumable",
+        "img": "images/items/key.png",
+        "min_quantity": 0,
+        "max_quantity": 2,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "towerofwindskey"
+    },
+    {
+        "name": "realm of the heavens key",
+        "type": "consumable",
+        "img": "images/items/key.png",
+        "min_quantity": 0,
+        "max_quantity": 1,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "realmoftheheavenskey"
+    },
+    {
+        "name": "realm of the heavens moon pearl",
+        "type": "consumable",
+        "img": "images/items/moon_pearl.png",
+        "min_quantity": 0,
+        "max_quantity": 1,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "realmoftheheavensmoonpearl"
+    },
+    {
+        "name": "the dark cloud big key",
+        "type": "consumable",
+        "img": "images/items/big_key.png",
+        "min_quantity": 0,
+        "max_quantity": 1,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "thedarkcloudbigkey"
+    },
+    {
+        "name": "the dark cloud moon pearl",
+        "type": "consumable",
+        "img": "images/items/moon_pearl.png",
+        "min_quantity": 0,
+        "max_quantity": 2,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "thedarkcloudmoonpearl"
+    },
+    {
+        "name": "palace of winds key",
+        "type": "consumable",
+        "img": "images/items/key.png",
+        "min_quantity": 0,
+        "max_quantity": 3,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "palaceofwindskey"
+    },
+    {
+        "name": "palace of winds moon pearl",
+        "type": "consumable",
+        "img": "images/items/moon_pearl.png",
+        "min_quantity": 0,
+        "max_quantity": 4,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "palaceofwindsmoonpearl"
+    },
+    {
+        "name": "small green force gem",
+        "type": "consumable",
+        "img": "images/items/smallgreenforcegem.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "smallgreenforcegem"
+    },
+    {
+        "name": "small blue force gem",
+        "type": "consumable",
+        "img": "images/items/smallblueforcegem.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "smallblueforcegem"
+    },
+    {
+        "name": "small red force gem",
+        "type": "consumable",
+        "img": "images/items/smallredforcegem.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "smallredforcegem"
+    },
+    {
+        "name": "small purple force gem",
+        "type": "consumable",
+        "img": "images/items/smallpurpleforcegem.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "smallpurpleforcegem"
+    },
+    {
+        "name": "green force gem",
+        "type": "consumable",
+        "img": "images/items/greenforcegem.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "greenforcegem"
+    },
+    {
+        "name": "blue force gem",
+        "type": "consumable",
+        "img": "images/items/blueforcegem.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "blueforcegem"
+    },
+    {
+        "name": "red force gem",
+        "type": "consumable",
+        "img": "images/items/redforcegem.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "redforcegem"
+    },
+    {
+        "name": "purple force gem",
+        "type": "consumable",
+        "img": "images/items/purpleforcegem.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "purpleforcegem"
+    },
+    {
+        "name": "big green force gem",
+        "type": "consumable",
+        "img": "images/items/biggreenforcegem.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "biggreenforcegem"
+    },
+    {
+        "name": "big blue force gem",
+        "type": "consumable",
+        "img": "images/items/bigblueforcegem.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "bigblueforcegem"
+    },
+    {
+        "name": "big red force gem",
+        "type": "consumable",
+        "img": "images/items/bigredforcegem.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "bigredforcegem"
+    },
+    {
+        "name": "big purple force gem",
+        "type": "consumable",
+        "img": "images/items/bigpurpleforcegem.png",
+        "min_quantity": 0,
+        "max_quantity": 10,
+        "increment": 1,
+        "decrement": 1,
+        "initial_quantity": 0,
+        "overlay_align": "right",
+        "overlay_font_size": 14,
+        "overlay_background": "#000000",
+        "codes": "bigpurpleforcegem"
+    },
+    {
+        "name": "heart",
+        "type": "toggle",
+        "img": "images/items/heart.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "heart"
+    },
+    {
+        "name": "force fairy",
         "type": "toggle",
         "img": "images/items/forcefairy.png",
         "initial_active_state": false,
         "overlay_align": "right",
         "codes": "forcefairy"
-    },
-    {
-        "name": "towerofflames4fkey",
-        "type": "toggle",
-        "img": "images/items/key.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "towerofflames4fkey"
-    },
-    {
-        "name": "theswampmoongate",
-        "type": "toggle",
-        "img": "images/items/moon_pearl.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "theswampmoongate"
-    },
-    {
-        "name": "tingletrap",
-        "type": "toggle",
-        "img": "images/items/tingletrap.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "tingletrap"
-    },
-    {
-        "name": "easterntemplesouthwestkey",
-        "type": "toggle",
-        "img": "images/items/key.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "easterntemplesouthwestkey"
-    },
-    {
-        "name": "easterntemplesouthwestmoongate",
-        "type": "toggle",
-        "img": "images/items/moon_pearl.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "easterntemplesouthwestmoongate"
-    },
-    {
-        "name": "lostwoodssouthwoodsstoragekey",
-        "type": "toggle",
-        "img": "images/items/key.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "lostwoodssouthwoodsstoragekey"
-    },
-    {
-        "name": "biggreenforcegem",
-        "type": "toggle",
-        "img": "images/items/biggreenforcegem.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "biggreenforcegem"
-    },
-    {
-        "name": "bigredforcegem",
-        "type": "toggle",
-        "img": "images/items/bigredforcegem.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "bigredforcegem"
-    },
-    {
-        "name": "infiltrationofhyrulecastlebasementstairsmoongate",
-        "type": "toggle",
-        "img": "images/items/moon_pearl.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "infiltrationofhyrulecastlebasementstairsmoongate"
-    },
-    {
-        "name": "purpleforcegem",
-        "type": "toggle",
-        "img": "images/items/purpleforcegem.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "purpleforcegem"
-    },
-    {
-        "name": "frozenhyrulehousekey",
-        "type": "toggle",
-        "img": "images/items/key.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "frozenhyrulehousekey"
-    },
-    {
-        "name": "progressivelevel5ticket",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "level 5-2 ticket",
-                "inherit_codes": true,
-                "img": "/images/items/ticket.png",
-				"img_mods": "overlay|/images/items/numbers/2.png",
-                "codes": "progressivelevel5ticket, progressivelevel5ticket_stage1"
-            },
-            {
-                "name": "level 5-3 ticket",
-                "inherit_codes": true,
-                "img": "/images/items/ticket.png",
-				"img_mods": "overlay|/images/items/numbers/3.png",
-                "codes": "progressivelevel5ticket_stage2"
-            }
-        ]
-    },
-    {
-        "name": "bigpurpleforcegem",
-        "type": "toggle",
-        "img": "images/items/bigpurpleforcegem.png",
-        "initial_active_state": false,
-        "overlay_align": "right",
-        "codes": "bigpurpleforcegem"
     },
     {
         "name": "nothing",
@@ -1413,64 +1173,36 @@
         "codes": "nothing"
     },
     {
-        "name": "deserttempleprogressivekey",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "deserttempleprogressivekey stage1",
-                "inherit_codes": true,
-                "img": "/images/items/key.png",
-                "codes": "deserttempleprogressivekey, deserttempleprogressivekey_stage1"
-            },
-            {
-                "name": "deserttempleprogressivekey stage2",
-                "inherit_codes": true,
-                "img": "/images/items/key.png",
-                "codes": "deserttempleprogressivekey_stage2"
-            },
-            {
-                "name": "deserttempleprogressivekey stage3",
-                "inherit_codes": true,
-                "img": "/images/items/key.png",
-                "codes": "deserttempleprogressivekey_stage3"
-            }
-        ]
-    },
-    {
-        "name": "progressivelevel1ticket",
-        "type": "progressive",
-        "loop": false,
-        "allow_disabled": true,
-        "initial_stage_idx": 0,
-        "overlay_align": "right",
-        "stages": [
-            {
-                "name": "level 1-2 ticket",
-                "inherit_codes": true,
-                "img": "/images/items/ticket.png",
-				"img_mods": "overlay|/images/items/numbers/2.png",
-                "codes": "progressivelevel1ticket, progressivelevel1ticket_stage1"
-            },
-            {
-                "name": "level 1-3 ticket",
-                "inherit_codes": true,
-                "img": "/images/items/ticket.png",
-				"img_mods": "overlay|/images/items/numbers/3.png",
-                "codes": "progressivelevel1ticket_stage2"
-            }
-        ]
-    },
-    {
-        "name": "thedarkcloudmergeleftmoongate",
+        "name": "tingle trap",
         "type": "toggle",
-        "img": "images/items/moon_pearl.png",
+        "img": "images/items/tingletrap.png",
         "initial_active_state": false,
         "overlay_align": "right",
-        "codes": "thedarkcloudmergeleftmoongate"
+        "codes": "tingletrap"
+    },
+    {
+        "name": "fire trap",
+        "type": "toggle",
+        "img": "images/items/firetrap.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "firetrap"
+    },
+    {
+        "name": "nova bomb trap",
+        "type": "toggle",
+        "img": "images/items/novabombtrap.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "novabombtrap"
+    },
+    {
+        "name": "cucco trap",
+        "type": "toggle",
+        "img": "images/items/cuccotrap.png",
+        "initial_active_state": false,
+        "overlay_align": "right",
+        "codes": "cuccotrap"
     },
     {
         "name": "update",

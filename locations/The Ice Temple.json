@@ -5,7 +5,7 @@
     "chest_opened_img": "/images/items/open.png",
     "overlay_background": "#000000",
     "access_rules": [
-      "blueroyaljewel,greenroyaljewel,progressivelevel7ticket,progressivemaiden_stage6,purpleroyaljewel,redroyaljewel"
+      "blueroyaljewel,greenroyaljewel,progressivelevel7ticket:2,progressivemaiden_stage6,purpleroyaljewel,redroyaljewel"
     ],
     "children": [
       {
@@ -29,7 +29,7 @@
             "map": "The Ice Temple",
             "x": 2682,
             "y": 4766,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -41,7 +41,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "theicetempleprogressivekey"
+          "theicetemplekey"
         ],
         "sections": [
           {
@@ -56,7 +56,7 @@
             "map": "The Ice Temple",
             "x": 3555,
             "y": 3972,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -68,7 +68,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "progressivefirerod,theicetempleprogressivekey","progressivelamp,theicetempleprogressivekey"
+          "progressivefirerod,theicetemplekey","progressivelamp,theicetemplekey"
         ],
         "sections": [
           {
@@ -83,7 +83,7 @@
             "map": "The Ice Temple",
             "x": 2791,
             "y": 3256,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -95,7 +95,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "progressivefirerod,theicetempleprogressivekey","progressivelamp,theicetempleprogressivekey"
+          "progressivefirerod,theicetemplekey","progressivelamp,theicetemplekey"
         ],
         "sections": [
           {
@@ -110,7 +110,7 @@
             "map": "The Ice Temple",
             "x": 2599,
             "y": 3369,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -122,7 +122,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "progressivefirerod,theicetempleprogressivekey","progressivelamp,theicetempleprogressivekey"
+          "progressivefirerod,theicetemplekey","progressivelamp,theicetemplekey"
         ],
         "sections": [
           {
@@ -137,7 +137,7 @@
             "map": "The Ice Temple",
             "x": 2889,
             "y": 3368,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -149,7 +149,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "progressivefirerod,theicetempleprogressivekey","progressivelamp,theicetempleprogressivekey"
+          "progressivefirerod,theicetemplekey","progressivelamp,theicetemplekey"
         ],
         "sections": [
           {
@@ -164,7 +164,7 @@
             "map": "The Ice Temple",
             "x": 2407,
             "y": 3551,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -176,7 +176,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "progressivefirerod,theicetempleprogressivekey_stage2"
+          "progressivefirerod,theicetemplekey:2"
         ],
         "sections": [
           {
@@ -191,7 +191,7 @@
             "map": "The Ice Temple",
             "x": 1127,
             "y": 3631,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -203,7 +203,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "progressivefirerod,theicetempleprogressivekey_stage2","progressivelamp,theicetempleprogressivekey_stage2","progressivepegasusboots_stage2,theicetempleprogressivekey_stage2","progressiverocsfeather_stage2,theicetempleprogressivekey_stage2"
+          "progressivefirerod,theicetemplekey:2","progressivelamp,theicetemplekey:2","progressivepegasusboots_stage2,theicetemplekey:2","progressiverocsfeather_stage2,theicetemplekey:2"
         ],
         "sections": [
           {
@@ -218,7 +218,7 @@
             "map": "The Ice Temple",
             "x": 1127,
             "y": 3759,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -230,7 +230,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "progressivefirerod,theicetempleprogressivekey_stage2","progressivelamp,theicetempleprogressivekey_stage2"
+          "progressivefirerod,theicetemplekey:2","progressivelamp,theicetemplekey:2"
         ],
         "sections": [
           {
@@ -245,7 +245,7 @@
             "map": "The Ice Temple",
             "x": 1623,
             "y": 2447,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -257,7 +257,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "progressivefirerod,theicetempleprogressivekey_stage2","progressivelamp,theicetempleprogressivekey_stage2"
+          "progressivefirerod,theicetemplekey:2","progressivelamp,theicetemplekey:2"
         ],
         "sections": [
           {
@@ -272,7 +272,7 @@
             "map": "The Ice Temple",
             "x": 1624,
             "y": 2591,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -284,7 +284,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "progressivefirerod,theicetempleprogressivekey_stage2","progressivelamp,theicetempleprogressivekey_stage2"
+          "progressivefirerod,theicetemplekey:2","progressivelamp,theicetemplekey:2"
         ],
         "sections": [
           {
@@ -299,7 +299,7 @@
             "map": "The Ice Temple",
             "x": 328,
             "y": 2529,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -311,7 +311,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "progressivefirerod,theicetempleprogressivekey_stage2","progressivelamp,theicetempleprogressivekey_stage2"
+          "progressivefirerod,theicetemplekey:2","progressivelamp,theicetemplekey:2"
         ],
         "sections": [
           {
@@ -326,7 +326,7 @@
             "map": "The Ice Temple",
             "x": 490,
             "y": 2814,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -338,7 +338,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "progressivefirerod,progressivefirerod_stage2,theicetempleprogressivekey_stage3","progressivefirerod,progressivepegasusboots_stage2,theicetempleprogressivekey_stage3","progressivefirerod,progressiverocsfeather_stage2,theicetempleprogressivekey_stage3","progressivefirerod_stage2,progressivelamp,theicetempleprogressivekey_stage3","progressivelamp,progressivepegasusboots_stage2,theicetempleprogressivekey_stage3","progressivelamp,progressiverocsfeather_stage2,theicetempleprogressivekey_stage3"
+          "progressivefirerod,progressivefirerod_stage2,theicetemplekey:3","progressivefirerod,progressivepegasusboots_stage2,theicetemplekey:3","progressivefirerod,progressiverocsfeather_stage2,theicetemplekey:3","progressivefirerod_stage2,progressivelamp,theicetemplekey:3","progressivelamp,progressivepegasusboots_stage2,theicetemplekey:3","progressivelamp,progressiverocsfeather_stage2,theicetemplekey:3"
         ],
         "sections": [
           {
@@ -353,7 +353,7 @@
             "map": "The Ice Temple",
             "x": 1640,
             "y": 2047,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -365,7 +365,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "progressivefirerod,progressivefirerod_stage2,theicetempleprogressivekey_stage3","progressivefirerod,progressivepegasusboots_stage2,theicetempleprogressivekey_stage3","progressivefirerod,progressiverocsfeather_stage2,theicetempleprogressivekey_stage3","progressivefirerod_stage2,progressivelamp,theicetempleprogressivekey_stage3","progressivelamp,progressivepegasusboots_stage2,theicetempleprogressivekey_stage3","progressivelamp,progressiverocsfeather_stage2,theicetempleprogressivekey_stage3"
+          "progressivefirerod,progressivefirerod_stage2,theicetemplekey:3","progressivefirerod,progressivepegasusboots_stage2,theicetemplekey:3","progressivefirerod,progressiverocsfeather_stage2,theicetemplekey:3","progressivefirerod_stage2,progressivelamp,theicetemplekey:3","progressivelamp,progressivepegasusboots_stage2,theicetemplekey:3","progressivelamp,progressiverocsfeather_stage2,theicetemplekey:3"
         ],
         "sections": [
           {
@@ -380,7 +380,7 @@
             "map": "The Ice Temple",
             "x": 1896,
             "y": 2112,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -392,7 +392,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "progressivefirerod,progressivefirerod_stage2,theicetempleprogressivekey_stage3","progressivefirerod,progressivepegasusboots_stage2,theicetempleprogressivekey_stage3","progressivefirerod,progressiverocsfeather_stage2,theicetempleprogressivekey_stage3","progressivefirerod_stage2,progressivelamp,theicetempleprogressivekey_stage3","progressivelamp,progressivepegasusboots_stage2,theicetempleprogressivekey_stage3","progressivelamp,progressiverocsfeather_stage2,theicetempleprogressivekey_stage3"
+          "progressivefirerod,progressivefirerod_stage2,theicetemplekey:3","progressivefirerod,progressivepegasusboots_stage2,theicetemplekey:3","progressivefirerod,progressiverocsfeather_stage2,theicetemplekey:3","progressivefirerod_stage2,progressivelamp,theicetemplekey:3","progressivelamp,progressivepegasusboots_stage2,theicetemplekey:3","progressivelamp,progressiverocsfeather_stage2,theicetemplekey:3"
         ],
         "sections": [
           {
@@ -407,7 +407,7 @@
             "map": "The Ice Temple",
             "x": 1896,
             "y": 2161,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -419,7 +419,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "progressivefirerod,progressivefirerod_stage2,theicetempleprogressivekey_stage3","progressivefirerod,progressivepegasusboots_stage2,theicetempleprogressivekey_stage3","progressivefirerod,progressiverocsfeather_stage2,theicetempleprogressivekey_stage3","progressivefirerod_stage2,progressivelamp,theicetempleprogressivekey_stage3","progressivelamp,progressivepegasusboots_stage2,theicetempleprogressivekey_stage3","progressivelamp,progressiverocsfeather_stage2,theicetempleprogressivekey_stage3"
+          "progressivefirerod,progressivefirerod_stage2,theicetemplekey:3","progressivefirerod,progressivepegasusboots_stage2,theicetemplekey:3","progressivefirerod,progressiverocsfeather_stage2,theicetemplekey:3","progressivefirerod_stage2,progressivelamp,theicetemplekey:3","progressivelamp,progressivepegasusboots_stage2,theicetemplekey:3","progressivelamp,progressiverocsfeather_stage2,theicetemplekey:3"
         ],
         "sections": [
           {
@@ -434,7 +434,7 @@
             "map": "The Ice Temple",
             "x": 1640,
             "y": 2223,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -446,7 +446,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "progressivefirerod_stage2,theicetempleprogressivekey_stage3"
+          "progressivefirerod_stage2,theicetemplekey:3"
         ],
         "sections": [
           {
@@ -461,7 +461,7 @@
             "map": "The Ice Temple",
             "x": 888,
             "y": 2014,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -473,7 +473,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "progressivefirerod_stage2,theicetempleprogressivekey_stage3"
+          "progressivefirerod_stage2,theicetemplekey:3"
         ],
         "sections": [
           {
@@ -488,7 +488,7 @@
             "map": "The Ice Temple",
             "x": 904,
             "y": 2015,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -500,7 +500,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "blueroyaljewel,greenroyaljewel,progressivefirerod_stage2,purpleroyaljewel,redroyaljewel,theicetempleprogressivekey_stage4"
+          "blueroyaljewel,greenroyaljewel,progressivefirerod_stage2,purpleroyaljewel,redroyaljewel,theicetemplekey:4"
         ],
         "sections": [
           {
@@ -515,7 +515,7 @@
             "map": "The Ice Temple",
             "x": 1281,
             "y": 213,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -526,7 +526,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "theicetempleprogressivekey"
+          "theicetemplekey"
         ],
         "sections": [
           {
@@ -541,7 +541,7 @@
             "map": "The Ice Temple",
             "x": 2967,
             "y": 4302,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -555,7 +555,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "theicetempleprogressivekey"
+          "theicetemplekey"
         ],
         "sections": [
           {
@@ -570,7 +570,7 @@
             "map": "The Ice Temple",
             "x": 2985,
             "y": 4303,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -584,7 +584,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "theicetempleprogressivekey"
+          "theicetemplekey"
         ],
         "sections": [
           {
@@ -599,7 +599,7 @@
             "map": "The Ice Temple",
             "x": 3128,
             "y": 3633,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -613,7 +613,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "theicetempleprogressivekey"
+          "theicetemplekey"
         ],
         "sections": [
           {
@@ -628,7 +628,7 @@
             "map": "The Ice Temple",
             "x": 3177,
             "y": 3632,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -642,7 +642,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "theicetempleprogressivekey"
+          "theicetemplekey"
         ],
         "sections": [
           {
@@ -657,7 +657,7 @@
             "map": "The Ice Temple",
             "x": 3129,
             "y": 3713,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -671,7 +671,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "theicetempleprogressivekey"
+          "theicetemplekey"
         ],
         "sections": [
           {
@@ -686,7 +686,7 @@
             "map": "The Ice Temple",
             "x": 3177,
             "y": 3712,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -700,7 +700,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "progressivefirerod,progressivefirerod_stage2,theicetempleprogressivekey_stage4","progressivefirerod,progressivepegasusboots_stage2,theicetempleprogressivekey_stage4","progressivefirerod,progressiverocsfeather_stage2,theicetempleprogressivekey_stage4","progressivefirerod_stage2,progressivelamp,theicetempleprogressivekey_stage4","progressivelamp,progressivepegasusboots_stage2,theicetempleprogressivekey_stage4","progressivelamp,progressiverocsfeather_stage2,theicetempleprogressivekey_stage4"
+          "progressivefirerod,progressivefirerod_stage2,theicetemplekey:4","progressivefirerod,progressivepegasusboots_stage2,theicetemplekey:4","progressivefirerod,progressiverocsfeather_stage2,theicetemplekey:4","progressivefirerod_stage2,progressivelamp,theicetemplekey:4","progressivelamp,progressivepegasusboots_stage2,theicetemplekey:4","progressivelamp,progressiverocsfeather_stage2,theicetemplekey:4"
         ],
         "sections": [
           {
@@ -715,7 +715,7 @@
             "map": "The Ice Temple",
             "x": 1353,
             "y": 1324,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],

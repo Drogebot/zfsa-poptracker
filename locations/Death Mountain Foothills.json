@@ -30,7 +30,7 @@
             "map": "Death Mountain Foothills",
             "x": 705,
             "y": 3297,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -44,7 +44,7 @@
           "[glitches]","progressivebow","progressivepegasusboots_stage2","progressiverocsfeather_stage2"
         ],
         "visibility_rules": [
-          "$multi_player"
+          "$single_player"
         ],
         "sections": [
           {
@@ -59,7 +59,7 @@
             "map": "Death Mountain Foothills",
             "x": 675,
             "y": 2526,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -73,7 +73,7 @@
           "[glitches]","progressivebow","progressivepegasusboots_stage2","progressiverocsfeather_stage2"
         ],
         "visibility_rules": [
-          "$multi_player"
+          "$single_player"
         ],
         "sections": [
           {
@@ -88,7 +88,7 @@
             "map": "Death Mountain Foothills",
             "x": 706,
             "y": 2526,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -99,10 +99,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "[glitches]",
-          "progressivebow",
-          "progressivepegasusboots_stage2",
-          "progressiverocsfeather_stage2"
+          "[glitches]","progressivebow","progressivepegasusboots_stage2","progressiverocsfeather_stage2"
         ],
         "visibility_rules": [
           "$multi_player"
@@ -120,7 +117,7 @@
             "map": "Death Mountain Foothills",
             "x": 1043,
             "y": 2526,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -131,10 +128,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "[glitches]",
-          "progressivebow",
-          "progressivepegasusboots_stage2",
-          "progressiverocsfeather_stage2"
+          "[glitches]","progressivebow","progressivepegasusboots_stage2","progressiverocsfeather_stage2"
         ],
         "visibility_rules": [
           "$multi_player"
@@ -152,7 +146,7 @@
             "map": "Death Mountain Foothills",
             "x": 1075,
             "y": 2528,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -179,7 +173,7 @@
             "map": "Death Mountain Foothills",
             "x": 557,
             "y": 2092,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -206,7 +200,7 @@
             "map": "Death Mountain Foothills",
             "x": 749,
             "y": 2092,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -233,7 +227,7 @@
             "map": "Death Mountain Foothills",
             "x": 841,
             "y": 1986,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -260,7 +254,7 @@
             "map": "Death Mountain Foothills",
             "x": 959,
             "y": 1040,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -287,7 +281,7 @@
             "map": "Death Mountain Foothills",
             "x": 1580,
             "y": 1413,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -314,7 +308,7 @@
             "map": "Death Mountain Foothills",
             "x": 1666,
             "y": 465,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -341,7 +335,7 @@
             "map": "Death Mountain Foothills",
             "x": 1685,
             "y": 465,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -367,7 +361,7 @@
             "map": "Death Mountain Foothills",
             "x": 1793,
             "y": 53,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -396,7 +390,7 @@
             "map": "Death Mountain Foothills",
             "x": 566,
             "y": 2623,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -425,7 +419,7 @@
             "map": "Death Mountain Foothills",
             "x": 582,
             "y": 2621,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -454,7 +448,7 @@
             "map": "Death Mountain Foothills",
             "x": 566,
             "y": 2653,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -483,7 +477,7 @@
             "map": "Death Mountain Foothills",
             "x": 582,
             "y": 2654,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -512,7 +506,7 @@
             "map": "Death Mountain Foothills",
             "x": 661,
             "y": 2785,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -541,7 +535,7 @@
             "map": "Death Mountain Foothills",
             "x": 679,
             "y": 2786,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -570,7 +564,7 @@
             "map": "Death Mountain Foothills",
             "x": 662,
             "y": 2820,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -599,7 +593,7 @@
             "map": "Death Mountain Foothills",
             "x": 678,
             "y": 2819,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -628,7 +622,7 @@
             "map": "Death Mountain Foothills",
             "x": 852,
             "y": 2237,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -657,7 +651,7 @@
             "map": "Death Mountain Foothills",
             "x": 1098,
             "y": 1657,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -686,7 +680,7 @@
             "map": "Death Mountain Foothills",
             "x": 1114,
             "y": 1659,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -715,7 +709,7 @@
             "map": "Death Mountain Foothills",
             "x": 1098,
             "y": 1691,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -744,7 +738,7 @@
             "map": "Death Mountain Foothills",
             "x": 1114,
             "y": 1690,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -773,7 +767,7 @@
             "map": "Death Mountain Foothills",
             "x": 959,
             "y": 1087,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]

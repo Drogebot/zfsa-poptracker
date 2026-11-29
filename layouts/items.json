@@ -31,8 +31,8 @@
                                 "progressiveslingshot"
                             ],
                             [
-								"powerbracelet",
-								"bluebracelet",
+                                "powerbracelet",
+                                "bluebracelet",
                                 "progressivelevel1ticket",
                                 "progressivelevel2ticket",
                                 "progressivelevel3ticket",
@@ -40,7 +40,7 @@
                                 "progressivelevel5ticket",
                                 "progressivelevel6ticket",
                                 "progressivelevel7ticket",
-                                "progressivelevel8ticket",
+                                "progressivelevel8ticket"
                             ],
                             [
                                 "heartpiece",
@@ -49,10 +49,58 @@
                                 "redroyaljewel",
                                 "purpleroyaljewel",
                                 "progressivemaiden",
-                                "palaceofwindsprogressivemoongate",
-                                "palaceofwindsprogressive2fnorthkey",
-								"",
-								"update"
+                                "",
+                                "",
+                                "",
+                                ""
+                            ],
+                            [
+                                "lakehyliakey",
+                                "caveofnoreturnkey",
+                                "hyrulecastlekey",
+                                "villageofthebluemaidenmoonpearl",
+                                "villageofthebluemaidenletter",
+                                "villageofthebluemaidenbook",
+                                "easterntemplekey",
+                                "easterntemplemoonpearl",
+                                "easterntemplebigkey",
+                                "themountainpathkey"
+                            ],
+                            [
+                                "towerofflameskey",
+                                "thefieldkey",
+                                "theswampkey",
+                                "theswampmoonpearl",
+                                "infiltrationofhyrulecastlekey",
+                                "infiltrationofhyrulecastlemoonpearl",
+                                "lostwoodskey",
+                                "lostwoodsmoonpearl",
+                                "kakarikovillagekey",
+                                "templeofdarknesskey"
+                            ],
+                            [
+                                "templeofdarknessmoonpearl",
+                                "desertofdoubtmoonpearl",
+                                "deserttemplekey",
+                                "deserttemplemoonpearl",
+                                "pyramidkey",
+                                "pyramidmoonpearl",
+                                "pyramidbigkey",
+                                "frozenhyrulekey",
+                                "frozenhyrulemoonpearl",
+                                "theicetemplekey"
+                            ],
+                            [
+                                "towerofwindskey",
+                                "realmoftheheavenskey",
+                                "realmoftheheavensmoonpearl",
+                                "thedarkcloudbigkey",
+                                "thedarkcloudmoonpearl",
+                                "palaceofwindskey",
+                                "palaceofwindsmoonpearl",
+                                "",
+                                "",
+                                ""
                             ]
                         ]
                     }
@@ -92,8 +140,8 @@
                                 "progressiveslingshot"
                             ],
                             [
-								"powerbracelet",
-								"bluebracelet",
+                                "powerbracelet",
+                                "bluebracelet",
                                 "progressivelevel1ticket",
                                 "progressivelevel2ticket",
                                 "progressivelevel3ticket",
@@ -110,10 +158,58 @@
                                 "redroyaljewel",
                                 "purpleroyaljewel",
                                 "progressivemaiden",
-                                "palaceofwindsprogressivemoongate",
-                                "palaceofwindsprogressive2fnorthkey",
-								"",
-								"update"
+                                "",
+                                "",
+                                "",
+                                ""
+                            ],
+                            [
+                                "lakehyliakey",
+                                "caveofnoreturnkey",
+                                "hyrulecastlekey",
+                                "villageofthebluemaidenmoonpearl",
+                                "villageofthebluemaidenletter",
+                                "villageofthebluemaidenbook",
+                                "easterntemplekey",
+                                "easterntemplemoonpearl",
+                                "easterntemplebigkey",
+                                "themountainpathkey"
+                            ],
+                            [
+                                "towerofflameskey",
+                                "thefieldkey",
+                                "theswampkey",
+                                "theswampmoonpearl",
+                                "infiltrationofhyrulecastlekey",
+                                "infiltrationofhyrulecastlemoonpearl",
+                                "lostwoodskey",
+                                "lostwoodsmoonpearl",
+                                "kakarikovillagekey",
+                                "templeofdarknesskey"
+                            ],
+                            [
+                                "templeofdarknessmoonpearl",
+                                "desertofdoubtmoonpearl",
+                                "deserttemplekey",
+                                "deserttemplemoonpearl",
+                                "pyramidkey",
+                                "pyramidmoonpearl",
+                                "pyramidbigkey",
+                                "frozenhyrulekey",
+                                "frozenhyrulemoonpearl",
+                                "theicetemplekey"
+                            ],
+                            [
+                                "towerofwindskey",
+                                "realmoftheheavenskey",
+                                "realmoftheheavensmoonpearl",
+                                "thedarkcloudbigkey",
+                                "thedarkcloudmoonpearl",
+                                "palaceofwindskey",
+                                "palaceofwindsmoonpearl",
+                                "",
+                                "",
+                                ""
                             ]
                         ]
                     }

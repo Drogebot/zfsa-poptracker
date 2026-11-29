@@ -5,7 +5,7 @@
     "chest_opened_img": "/images/items/open.png",
     "overlay_background": "#000000",
     "access_rules": [
-      "progressivelevel4ticket"
+      "progressivelevel4ticket:2"
     ],
     "children": [
       {
@@ -16,6 +16,7 @@
         "access_rules": [
           ""
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -29,11 +30,10 @@
             "map": "The Swamp",
             "x": 1912,
             "y": 2919,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "East Lily Pad Chest 1",
@@ -43,6 +43,7 @@
         "access_rules": [
           "progressiverocsfeather","[glitches],progressivepegasusboots_stage2","progressivebombs,progressivepegasusboots_stage2"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -56,11 +57,10 @@
             "map": "The Swamp",
             "x": 1346,
             "y": 1794,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "East Lily Pad Chest 2",
@@ -70,6 +70,7 @@
         "access_rules": [
           "progressiverocsfeather","[glitches],progressivepegasusboots_stage2","progressivebombs,progressivepegasusboots_stage2"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -83,11 +84,10 @@
             "map": "The Swamp",
             "x": 1346,
             "y": 1985,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Graveyard Entrance South Cave Chest 1",
@@ -97,6 +97,7 @@
         "access_rules": [
           "progressiverocsfeather","[glitches],progressivepegasusboots_stage2","progressivebombs,progressivepegasusboots_stage2"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -108,13 +109,12 @@
         "map_locations": [
           {
             "map": "The Swamp",
-            "x": 663,
-            "y": 2091,
-            "size": 60,
+            "x": 673,
+            "y": 2037,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Graveyard Entrance South Cave Chest 2",
@@ -124,6 +124,7 @@
         "access_rules": [
           "progressiverocsfeather","[glitches],progressivepegasusboots_stage2","progressivebombs,progressivepegasusboots_stage2"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -135,13 +136,12 @@
         "map_locations": [
           {
             "map": "The Swamp",
-            "x": 696,
-            "y": 2092,
-            "size": 60,
+            "x": 704,
+            "y": 2035,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Graveyard Entrance North Cave Chest",
@@ -151,6 +151,7 @@
         "access_rules": [
           "progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -162,13 +163,12 @@
         "map_locations": [
           {
             "map": "The Swamp",
-            "x": 802,
-            "y": 1998,
-            "size": 60,
+            "x": 811,
+            "y": 1942,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Graveyard West Grave Chest 1",
@@ -178,6 +178,7 @@
         "access_rules": [
           "progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -191,11 +192,10 @@
             "map": "The Swamp",
             "x": 811,
             "y": 1575,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Graveyard West Grave Chest 2",
@@ -205,6 +205,7 @@
         "access_rules": [
           "progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -218,11 +219,10 @@
             "map": "The Swamp",
             "x": 861,
             "y": 1576,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Dampe Chest",
@@ -230,8 +230,9 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "progressivepegasusboots_stage2,progressiverocsfeather","progressiverocsfeather,progressiverocsfeather_stage2","progressiverocsfeather,theswampmoongate"
+          "progressivepegasusboots_stage2,progressiverocsfeather","progressiverocsfeather,progressiverocsfeather_stage2","progressiverocsfeather,theswampmoonpearl"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -245,11 +246,10 @@
             "map": "The Swamp",
             "x": 250,
             "y": 651,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Graveyard East Chest 1",
@@ -259,6 +259,7 @@
         "access_rules": [
           "progressivebow,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -272,11 +273,10 @@
             "map": "The Swamp",
             "x": 1708,
             "y": 1251,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Graveyard East Chest 2",
@@ -284,8 +284,9 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "progressivebow,progressiverocsfeather,theswampprogressivegraveyardeastkey_stage2"
+          "progressivebow,progressiverocsfeather,theswampkey:2"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -299,11 +300,10 @@
             "map": "The Swamp",
             "x": 1579,
             "y": 1104,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Graveyard East Chest 3",
@@ -311,8 +311,9 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "progressivebow,progressiverocsfeather,theswampprogressivegraveyardeastkey_stage2"
+          "progressivebow,progressiverocsfeather,theswampkey:2"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -326,11 +327,10 @@
             "map": "The Swamp",
             "x": 1660,
             "y": 1105,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Graveyard East Chest 4",
@@ -338,8 +338,9 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "progressivebow,progressiverocsfeather,theswampprogressivegraveyardeastkey_stage2"
+          "progressivebow,progressiverocsfeather,theswampkey:2"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -353,11 +354,10 @@
             "map": "The Swamp",
             "x": 1862,
             "y": 1137,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Stage Clear",
@@ -380,7 +380,7 @@
             "map": "The Swamp",
             "x": 834,
             "y": 159,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -392,6 +392,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           ""
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -406,12 +409,9 @@
             "map": "The Swamp",
             "x": 2211,
             "y": 2193,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -421,6 +421,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           ""
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -435,12 +438,9 @@
             "map": "The Swamp",
             "x": 2290,
             "y": 2208,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -450,6 +450,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           ""
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -464,12 +467,9 @@
             "map": "The Swamp",
             "x": 2402,
             "y": 2208,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -479,6 +479,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           ""
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -493,12 +496,9 @@
             "map": "The Swamp",
             "x": 2482,
             "y": 2195,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -508,6 +508,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           ""
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -522,12 +525,9 @@
             "map": "The Swamp",
             "x": 1753,
             "y": 2001,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -537,6 +537,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           ""
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -551,12 +554,9 @@
             "map": "The Swamp",
             "x": 1754,
             "y": 2047,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -566,6 +566,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           ""
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -580,12 +583,9 @@
             "map": "The Swamp",
             "x": 1755,
             "y": 2097,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -595,6 +595,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           ""
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -609,12 +612,9 @@
             "map": "The Swamp",
             "x": 1755,
             "y": 2145,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -624,6 +624,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "progressiverocsfeather"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -638,12 +641,9 @@
             "map": "The Swamp",
             "x": 560,
             "y": 1597,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -653,6 +653,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "powerbracelet,progressiverocsfeather"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -667,12 +670,9 @@
             "map": "The Swamp",
             "x": 578,
             "y": 1065,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -682,6 +682,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "powerbracelet,progressiverocsfeather"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -696,12 +699,9 @@
             "map": "The Swamp",
             "x": 610,
             "y": 1064,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -711,6 +711,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "powerbracelet,progressiverocsfeather"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -725,12 +728,9 @@
             "map": "The Swamp",
             "x": 579,
             "y": 1097,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -740,6 +740,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "powerbracelet,progressiverocsfeather"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -754,12 +757,9 @@
             "map": "The Swamp",
             "x": 612,
             "y": 1096,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       }
     ]

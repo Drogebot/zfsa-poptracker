@@ -29,7 +29,7 @@
             "map": "The Field",
             "x": 1171,
             "y": 3512,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -56,7 +56,7 @@
             "map": "The Field",
             "x": 1171,
             "y": 3544,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -83,7 +83,7 @@
             "map": "The Field",
             "x": 1457,
             "y": 3526,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -110,7 +110,7 @@
             "map": "The Field",
             "x": 1457,
             "y": 3558,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -137,7 +137,7 @@
             "map": "The Field",
             "x": 2972,
             "y": 1223,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -164,7 +164,7 @@
             "map": "The Field",
             "x": 3020,
             "y": 1479,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -191,7 +191,7 @@
             "map": "The Field",
             "x": 3402,
             "y": 1370,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -218,7 +218,7 @@
             "map": "The Field",
             "x": 2780,
             "y": 966,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -245,7 +245,7 @@
             "map": "The Field",
             "x": 2924,
             "y": 917,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -272,7 +272,7 @@
             "map": "The Field",
             "x": 3653,
             "y": 286,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -299,7 +299,7 @@
             "map": "The Field",
             "x": 3866,
             "y": 490,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -326,7 +326,7 @@
             "map": "The Field",
             "x": 4283,
             "y": 1193,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -353,7 +353,7 @@
             "map": "The Field",
             "x": 4151,
             "y": 1357,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -380,7 +380,7 @@
             "map": "The Field",
             "x": 4331,
             "y": 1357,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -407,7 +407,7 @@
             "map": "The Field",
             "x": 4569,
             "y": 1283,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -434,7 +434,7 @@
             "map": "The Field",
             "x": 4696,
             "y": 440,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -461,7 +461,7 @@
             "map": "The Field",
             "x": 4728,
             "y": 439,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -488,7 +488,7 @@
             "map": "The Field",
             "x": 4373,
             "y": 199,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -514,7 +514,7 @@
             "map": "The Field",
             "x": 4874,
             "y": 107,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -540,7 +540,7 @@
             "map": "The Field",
             "x": 1346,
             "y": 3560,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -569,7 +569,7 @@
             "map": "The Field",
             "x": 1377,
             "y": 3560,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -598,7 +598,7 @@
             "map": "The Field",
             "x": 1346,
             "y": 3593,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -627,7 +627,7 @@
             "map": "The Field",
             "x": 1377,
             "y": 3591,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -641,7 +641,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "thefieldstoragekey"
+          "thefieldkey:2","[glitches],thefieldkey"
         ],
         "sections": [
           {
@@ -656,7 +656,7 @@
             "map": "The Field",
             "x": 4222,
             "y": 1584,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -670,7 +670,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "thefieldstoragekey"
+          "thefieldkey:2","[glitches],thefieldkey"
         ],
         "sections": [
           {
@@ -685,7 +685,7 @@
             "map": "The Field",
             "x": 4299,
             "y": 1583,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -699,7 +699,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "thefieldstoragekey"
+          "thefieldkey:2","[glitches],thefieldkey"
         ],
         "sections": [
           {
@@ -714,7 +714,7 @@
             "map": "The Field",
             "x": 4220,
             "y": 1631,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -728,7 +728,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "thefieldstoragekey"
+          "thefieldkey:2","[glitches],thefieldkey"
         ],
         "sections": [
           {
@@ -743,7 +743,7 @@
             "map": "The Field",
             "x": 4300,
             "y": 1632,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -757,7 +757,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "progressivepegasusboots_stage2,thefieldstangecavekey","progressiverocsfeather,thefieldstangecavekey"
+          "progressivepegasusboots_stage2,thefieldkey:2","progressiverocsfeather,thefieldkey:2","[glitches],progressivepegasusboots_stage2,thefieldkey","[glitches],progressiverocsfeather,thefieldkey"
         ],
         "sections": [
           {
@@ -772,7 +772,7 @@
             "map": "The Field",
             "x": 2722,
             "y": 78,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -801,7 +801,7 @@
             "map": "The Field",
             "x": 4664,
             "y": 554,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -830,7 +830,7 @@
             "map": "The Field",
             "x": 4744,
             "y": 555,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -859,7 +859,7 @@
             "map": "The Field",
             "x": 4665,
             "y": 603,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -888,7 +888,7 @@
             "map": "The Field",
             "x": 4744,
             "y": 603,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],

@@ -29,7 +29,7 @@
             "map": "Lake Hylia",
             "x": 1253,
             "y": 1642,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -56,7 +56,7 @@
             "map": "Lake Hylia",
             "x": 1493,
             "y": 546,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -83,7 +83,7 @@
             "map": "Lake Hylia",
             "x": 2553,
             "y": 57,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -110,7 +110,7 @@
             "map": "Lake Hylia",
             "x": 2569,
             "y": 55,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -137,7 +137,7 @@
             "map": "Lake Hylia",
             "x": 540,
             "y": 1814,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -164,7 +164,7 @@
             "map": "Lake Hylia",
             "x": 668,
             "y": 1814,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -191,7 +191,7 @@
             "map": "Lake Hylia",
             "x": 917,
             "y": 1402,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -218,7 +218,7 @@
             "map": "Lake Hylia",
             "x": 1354,
             "y": 824,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -245,7 +245,7 @@
             "map": "Lake Hylia",
             "x": 1371,
             "y": 823,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -272,7 +272,7 @@
             "map": "Lake Hylia",
             "x": 257,
             "y": 889,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -298,7 +298,7 @@
             "map": "Lake Hylia",
             "x": 2190,
             "y": 929,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -327,7 +327,7 @@
             "map": "Lake Hylia",
             "x": 2286,
             "y": 712,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -356,7 +356,7 @@
             "map": "Lake Hylia",
             "x": 774,
             "y": 1404,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],

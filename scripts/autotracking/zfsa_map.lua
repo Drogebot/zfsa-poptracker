@@ -4,7 +4,7 @@ ScriptHost:LoadScript("scripts/autotracking/location_mapping.lua")
 local ZfsaMap = require("scripts.zfsa_map")
 
 local current_key = nil
-local itemPedestalsEnabled = false
+local itemPedestalsEnabled = true
 local multiPlayerEnabled = false
 
 function item_pedestals()
@@ -26,6 +26,8 @@ function resetItems()
 				local object = Tracker:FindObjectForCode(item_pair[1])
 				if object then
 					object.Active = false
+					object.CurrentStage = 0
+					object.AcquiredCount = 0
 				end
 			end
 		end
@@ -112,7 +114,9 @@ Archipelago:AddClearHandler("zfsa_map_clear",
         end
 		
 		resetItems()
+        print("Reset all Items!")
 		resetLocations()
+        print("Reset all Locations!")
 		
 		itemPedestalsEnabled = slot_data ~= nil and (slot_data.item_pedestals == true or slot_data.item_pedestals == 1)
 		multiPlayerEnabled = slot_data ~= nil and (slot_data.multi_player == true or slot_data.multi_player == 1)
