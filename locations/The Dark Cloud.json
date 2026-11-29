@@ -5,7 +5,7 @@
     "chest_opened_img": "/images/items/open.png",
     "overlay_background": "#000000",
     "access_rules": [
-      "blueroyaljewel,greenroyaljewel,progressivelevel8ticket,progressivemaiden_stage6,progressivemaiden_stage7,purpleroyaljewel,redroyaljewel"
+      "blueroyaljewel,greenroyaljewel,progressivelevel8ticket:2,progressivemaiden_stage6,progressivemaiden_stage7,purpleroyaljewel,redroyaljewel"
     ],
     "children": [
       {
@@ -16,6 +16,7 @@
         "access_rules": [
           ""
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -29,11 +30,10 @@
             "map": "The Dark Cloud",
             "x": 529,
             "y": 2993,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "2D Cannons Chest",
@@ -43,6 +43,7 @@
         "access_rules": [
           "[glitches],progressivebow","progressivebombs,progressivebow","progressivebow,progressivepegasusboots","progressivebow,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -56,11 +57,10 @@
             "map": "The Dark Cloud",
             "x": 1315,
             "y": 2578,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "First Battle Chest",
@@ -70,6 +70,7 @@
         "access_rules": [
           "[glitches],progressivebow","progressivebombs,progressivebow","progressivebow,progressivepegasusboots","progressivebow,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -83,11 +84,10 @@
             "map": "The Dark Cloud",
             "x": 2585,
             "y": 2824,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Mole Maze Right Chest",
@@ -97,6 +97,7 @@
         "access_rules": [
           "[glitches],progressivebow,progressivemagichammer","progressivebombs,progressivebow,progressivemagichammer","progressivebow,progressivemagichammer,progressivepegasusboots","progressivebow,progressivemagichammer,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -110,11 +111,10 @@
             "map": "The Dark Cloud",
             "x": 2387,
             "y": 2474,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Mole Maze Left Chest",
@@ -124,6 +124,7 @@
         "access_rules": [
           "[glitches],progressivebow,progressivemagichammer","progressivebombs,progressivebow,progressivemagichammer","progressivebow,progressivemagichammer,progressivepegasusboots","progressivebow,progressivemagichammer,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -137,11 +138,10 @@
             "map": "The Dark Cloud",
             "x": 2116,
             "y": 2525,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Windy Room Chest",
@@ -151,6 +151,7 @@
         "access_rules": [
           "[glitches],progressivebow,progressivemagichammer","progressivebombs,progressivebow,progressivemagichammer","progressivebow,progressivemagichammer,progressivepegasusboots","progressivebow,progressivemagichammer,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -164,11 +165,10 @@
             "map": "The Dark Cloud",
             "x": 3355,
             "y": 2751,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Treasure Room Right Chest",
@@ -178,6 +178,7 @@
         "access_rules": [
           "[glitches],progressivebow,progressivemagichammer","progressivebombs,progressivebow,progressivemagichammer","progressivebow,progressivemagichammer,progressivepegasusboots","progressivebow,progressivemagichammer,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -191,11 +192,10 @@
             "map": "The Dark Cloud",
             "x": 2427,
             "y": 1626,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Treasure Room Chest 1",
@@ -205,6 +205,7 @@
         "access_rules": [
           "[glitches],progressivebow,progressivemagichammer","progressivebombs,progressivebow,progressivemagichammer","progressivebow,progressivemagichammer,progressivepegasusboots","progressivebow,progressivemagichammer,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -218,11 +219,10 @@
             "map": "The Dark Cloud",
             "x": 2057,
             "y": 1642,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Treasure Room Chest 2",
@@ -232,6 +232,7 @@
         "access_rules": [
           "[glitches],progressivebow,progressivemagichammer","progressivebombs,progressivebow,progressivemagichammer","progressivebow,progressivemagichammer,progressivepegasusboots","progressivebow,progressivemagichammer,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -245,11 +246,10 @@
             "map": "The Dark Cloud",
             "x": 2137,
             "y": 1642,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Treasure Room Chest 3",
@@ -259,6 +259,7 @@
         "access_rules": [
           "[glitches],progressivebow,progressivemagichammer","progressivebombs,progressivebow,progressivemagichammer","progressivebow,progressivemagichammer,progressivepegasusboots","progressivebow,progressivemagichammer,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -272,11 +273,10 @@
             "map": "The Dark Cloud",
             "x": 2217,
             "y": 1641,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Treasure Room Chest 4",
@@ -286,6 +286,7 @@
         "access_rules": [
           "[glitches],progressivebow,progressivemagichammer","progressivebombs,progressivebow,progressivemagichammer","progressivebow,progressivemagichammer,progressivepegasusboots","progressivebow,progressivemagichammer,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -299,11 +300,10 @@
             "map": "The Dark Cloud",
             "x": 2298,
             "y": 1642,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Treasure Room Chest 5",
@@ -313,6 +313,7 @@
         "access_rules": [
           "[glitches],progressivebow,progressivemagichammer","progressivebombs,progressivebow,progressivemagichammer","progressivebow,progressivemagichammer,progressivepegasusboots","progressivebow,progressivemagichammer,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -326,11 +327,10 @@
             "map": "The Dark Cloud",
             "x": 2058,
             "y": 1689,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Treasure Room Chest 6",
@@ -340,6 +340,7 @@
         "access_rules": [
           "[glitches],progressivebow,progressivemagichammer","progressivebombs,progressivebow,progressivemagichammer","progressivebow,progressivemagichammer,progressivepegasusboots","progressivebow,progressivemagichammer,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -353,11 +354,10 @@
             "map": "The Dark Cloud",
             "x": 2137,
             "y": 1689,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Treasure Room Chest 7",
@@ -367,6 +367,7 @@
         "access_rules": [
           "[glitches],progressivebow,progressivemagichammer","progressivebombs,progressivebow,progressivemagichammer","progressivebow,progressivemagichammer,progressivepegasusboots","progressivebow,progressivemagichammer,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -380,11 +381,10 @@
             "map": "The Dark Cloud",
             "x": 2217,
             "y": 1688,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Treasure Room Chest 8",
@@ -394,6 +394,7 @@
         "access_rules": [
           "[glitches],progressivebow,progressivemagichammer","progressivebombs,progressivebow,progressivemagichammer","progressivebow,progressivemagichammer,progressivepegasusboots","progressivebow,progressivemagichammer,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -407,11 +408,10 @@
             "map": "The Dark Cloud",
             "x": 2296,
             "y": 1688,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Treasure Room Chest 9",
@@ -421,6 +421,7 @@
         "access_rules": [
           "[glitches],progressivebow,progressivemagichammer","progressivebombs,progressivebow,progressivemagichammer","progressivebow,progressivemagichammer,progressivepegasusboots","progressivebow,progressivemagichammer,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -434,11 +435,10 @@
             "map": "The Dark Cloud",
             "x": 2058,
             "y": 1738,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Treasure Room Chest 10",
@@ -448,6 +448,7 @@
         "access_rules": [
           "[glitches],progressivebow,progressivemagichammer","progressivebombs,progressivebow,progressivemagichammer","progressivebow,progressivemagichammer,progressivepegasusboots","progressivebow,progressivemagichammer,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -461,11 +462,10 @@
             "map": "The Dark Cloud",
             "x": 2140,
             "y": 1738,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Treasure Room Chest 11",
@@ -475,6 +475,7 @@
         "access_rules": [
           "[glitches],progressivebow,progressivemagichammer","progressivebombs,progressivebow,progressivemagichammer","progressivebow,progressivemagichammer,progressivepegasusboots","progressivebow,progressivemagichammer,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -488,11 +489,10 @@
             "map": "The Dark Cloud",
             "x": 2217,
             "y": 1736,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Treasure Room Chest 12",
@@ -502,6 +502,7 @@
         "access_rules": [
           "[glitches],progressivebow,progressivemagichammer","progressivebombs,progressivebow,progressivemagichammer","progressivebow,progressivemagichammer,progressivepegasusboots","progressivebow,progressivemagichammer,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -515,11 +516,10 @@
             "map": "The Dark Cloud",
             "x": 2299,
             "y": 1735,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Treasure Room Chest 13",
@@ -529,6 +529,7 @@
         "access_rules": [
           "[glitches],progressivebow,progressivemagichammer","progressivebombs,progressivebow,progressivemagichammer","progressivebow,progressivemagichammer,progressivepegasusboots","progressivebow,progressivemagichammer,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -542,11 +543,10 @@
             "map": "The Dark Cloud",
             "x": 2058,
             "y": 1784,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Treasure Room Chest 14",
@@ -556,6 +556,7 @@
         "access_rules": [
           "[glitches],progressivebow,progressivemagichammer","progressivebombs,progressivebow,progressivemagichammer","progressivebow,progressivemagichammer,progressivepegasusboots","progressivebow,progressivemagichammer,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -569,11 +570,10 @@
             "map": "The Dark Cloud",
             "x": 2137,
             "y": 1784,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Treasure Room Chest 15",
@@ -583,6 +583,7 @@
         "access_rules": [
           "[glitches],progressivebow,progressivemagichammer","progressivebombs,progressivebow,progressivemagichammer","progressivebow,progressivemagichammer,progressivepegasusboots","progressivebow,progressivemagichammer,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -596,11 +597,10 @@
             "map": "The Dark Cloud",
             "x": 2217,
             "y": 1785,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Treasure Room Chest 16",
@@ -610,6 +610,7 @@
         "access_rules": [
           "[glitches],progressivebow,progressivemagichammer","progressivebombs,progressivebow,progressivemagichammer","progressivebow,progressivemagichammer,progressivepegasusboots","progressivebow,progressivemagichammer,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -623,11 +624,10 @@
             "map": "The Dark Cloud",
             "x": 2298,
             "y": 1784,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Merge Left Chest",
@@ -637,6 +637,7 @@
         "access_rules": [
           "[glitches],progressivebow,progressivemagichammer","progressivebombs,progressivebow,progressivemagichammer","progressivebow,progressivemagichammer,progressivepegasusboots","progressivebow,progressivemagichammer,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -650,11 +651,10 @@
             "map": "The Dark Cloud",
             "x": 3097,
             "y": 1674,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Spike Maze South East Chest 1",
@@ -664,6 +664,7 @@
         "access_rules": [
           "[glitches],progressivebow,progressivemagichammer","[glitches],progressivebow,progressivepegasusboots_stage2","progressivebombs,progressivebow,progressivemagichammer","progressivebombs,progressivebow,progressivepegasusboots_stage2","progressivebow,progressivemagichammer,progressivepegasusboots","progressivebow,progressivemagichammer,progressiverocsfeather","progressivebow,progressivepegasusboots,progressivepegasusboots_stage2","progressivebow,progressivepegasusboots_stage2,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -677,11 +678,10 @@
             "map": "The Dark Cloud",
             "x": 4409,
             "y": 2410,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Spike Maze South East Chest 2",
@@ -691,6 +691,7 @@
         "access_rules": [
           "[glitches],progressivebow,progressivemagichammer","[glitches],progressivebow,progressivepegasusboots_stage2","progressivebombs,progressivebow,progressivemagichammer","progressivebombs,progressivebow,progressivepegasusboots_stage2","progressivebow,progressivemagichammer,progressivepegasusboots","progressivebow,progressivemagichammer,progressiverocsfeather","progressivebow,progressivepegasusboots,progressivepegasusboots_stage2","progressivebow,progressivepegasusboots_stage2,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -704,11 +705,10 @@
             "map": "The Dark Cloud",
             "x": 4361,
             "y": 2504,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Spike Maze East Chest 1",
@@ -718,6 +718,7 @@
         "access_rules": [
           "[glitches],progressivebow,progressivemagichammer","[glitches],progressivebow,progressivepegasusboots_stage2","progressivebombs,progressivebow,progressivemagichammer","progressivebombs,progressivebow,progressivepegasusboots_stage2","progressivebow,progressivemagichammer,progressivepegasusboots","progressivebow,progressivemagichammer,progressiverocsfeather","progressivebow,progressivepegasusboots,progressivepegasusboots_stage2","progressivebow,progressivepegasusboots_stage2,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -731,11 +732,10 @@
             "map": "The Dark Cloud",
             "x": 4393,
             "y": 2041,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Spike Maze East Chest 2",
@@ -745,6 +745,7 @@
         "access_rules": [
           "[glitches],progressivebow,progressivemagichammer","[glitches],progressivebow,progressivepegasusboots_stage2","progressivebombs,progressivebow,progressivemagichammer","progressivebombs,progressivebow,progressivepegasusboots_stage2","progressivebow,progressivemagichammer,progressivepegasusboots","progressivebow,progressivemagichammer,progressiverocsfeather","progressivebow,progressivepegasusboots,progressivepegasusboots_stage2","progressivebow,progressivepegasusboots_stage2,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -758,11 +759,10 @@
             "map": "The Dark Cloud",
             "x": 4393,
             "y": 2122,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Spike Maze East Chest 3",
@@ -772,6 +772,7 @@
         "access_rules": [
           "[glitches],progressivebow,progressivemagichammer","[glitches],progressivebow,progressivepegasusboots_stage2","progressivebombs,progressivebow,progressivemagichammer","progressivebombs,progressivebow,progressivepegasusboots_stage2","progressivebow,progressivemagichammer,progressivepegasusboots","progressivebow,progressivemagichammer,progressiverocsfeather","progressivebow,progressivepegasusboots,progressivepegasusboots_stage2","progressivebow,progressivepegasusboots_stage2,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -785,11 +786,10 @@
             "map": "The Dark Cloud",
             "x": 4393,
             "y": 2219,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Spike Maze West Chest",
@@ -799,6 +799,7 @@
         "access_rules": [
           "[glitches],progressivebow,progressivemagichammer","[glitches],progressivebow,progressivepegasusboots_stage2","progressivebombs,progressivebow,progressivemagichammer","progressivebombs,progressivebow,progressivepegasusboots_stage2","progressivebow,progressivemagichammer,progressivepegasusboots","progressivebow,progressivemagichammer,progressiverocsfeather","progressivebow,progressivepegasusboots,progressivepegasusboots_stage2","progressivebow,progressivepegasusboots_stage2,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -812,11 +813,10 @@
             "map": "The Dark Cloud",
             "x": 3722,
             "y": 2154,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Spike Maze North East Chest 1",
@@ -826,6 +826,7 @@
         "access_rules": [
           "[glitches],progressivebow,progressivemagichammer","[glitches],progressivebow,progressivepegasusboots_stage2","progressivebombs,progressivebow,progressivemagichammer","progressivebombs,progressivebow,progressivepegasusboots_stage2","progressivebow,progressivemagichammer,progressivepegasusboots","progressivebow,progressivemagichammer,progressiverocsfeather","progressivebow,progressivepegasusboots,progressivepegasusboots_stage2","progressivebow,progressivepegasusboots_stage2,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -839,11 +840,10 @@
             "map": "The Dark Cloud",
             "x": 4443,
             "y": 1608,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Spike Maze North East Chest 2",
@@ -853,6 +853,7 @@
         "access_rules": [
           "[glitches],progressivebow,progressivemagichammer","[glitches],progressivebow,progressivepegasusboots_stage2","progressivebombs,progressivebow,progressivemagichammer","progressivebombs,progressivebow,progressivepegasusboots_stage2","progressivebow,progressivemagichammer,progressivepegasusboots","progressivebow,progressivemagichammer,progressiverocsfeather","progressivebow,progressivepegasusboots,progressivepegasusboots_stage2","progressivebow,progressivepegasusboots_stage2,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -866,11 +867,10 @@
             "map": "The Dark Cloud",
             "x": 4441,
             "y": 1721,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Spike Maze North East Chest 3",
@@ -880,6 +880,7 @@
         "access_rules": [
           "[glitches],progressivebow,progressivemagichammer","[glitches],progressivebow,progressivepegasusboots_stage2","progressivebombs,progressivebow,progressivemagichammer","progressivebombs,progressivebow,progressivepegasusboots_stage2","progressivebow,progressivemagichammer,progressivepegasusboots","progressivebow,progressivemagichammer,progressiverocsfeather","progressivebow,progressivepegasusboots,progressivepegasusboots_stage2","progressivebow,progressivepegasusboots_stage2,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -893,11 +894,10 @@
             "map": "The Dark Cloud",
             "x": 4059,
             "y": 1753,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Spike Maze North West Chest",
@@ -907,6 +907,7 @@
         "access_rules": [
           "[glitches],progressivebow,progressivemagichammer","[glitches],progressivebow,progressivepegasusboots_stage2","progressivebombs,progressivebow,progressivemagichammer","progressivebombs,progressivebow,progressivepegasusboots_stage2","progressivebow,progressivemagichammer,progressivepegasusboots","progressivebow,progressivemagichammer,progressiverocsfeather","progressivebow,progressivepegasusboots,progressivepegasusboots_stage2","progressivebow,progressivepegasusboots_stage2,progressiverocsfeather"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -920,11 +921,10 @@
             "map": "The Dark Cloud",
             "x": 3610,
             "y": 1834,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Candle Room Chest 1",
@@ -934,6 +934,7 @@
         "access_rules": [
           "[glitches],progressivebow,progressivepegasusboots_stage2","progressivebombs,progressivebow,progressivepegasusboots_stage2","progressivebow,progressivemagichammer,progressiverocsfeather","progressivebow,progressivepegasusboots,progressivepegasusboots_stage2","progressivebow,progressivepegasusboots_stage2,progressiverocsfeather","[glitches],progressivebow,progressivefirerod,progressivemagichammer","[glitches],progressivebow,progressivelamp,progressivemagichammer","progressivebombs,progressivebow,progressivefirerod,progressivemagichammer","progressivebombs,progressivebow,progressivelamp,progressivemagichammer","progressivebow,progressivefirerod,progressivemagichammer,progressivepegasusboots","progressivebow,progressivelamp,progressivemagichammer,progressivepegasusboots"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -947,11 +948,10 @@
             "map": "The Dark Cloud",
             "x": 3049,
             "y": 838,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Candle Room Chest 2",
@@ -961,6 +961,7 @@
         "access_rules": [
           "[glitches],progressivebow,progressivepegasusboots_stage2","progressivebombs,progressivebow,progressivepegasusboots_stage2","progressivebow,progressivemagichammer,progressiverocsfeather","progressivebow,progressivepegasusboots,progressivepegasusboots_stage2","progressivebow,progressivepegasusboots_stage2,progressiverocsfeather","[glitches],progressivebow,progressivefirerod,progressivemagichammer","[glitches],progressivebow,progressivelamp,progressivemagichammer","progressivebombs,progressivebow,progressivefirerod,progressivemagichammer","progressivebombs,progressivebow,progressivelamp,progressivemagichammer","progressivebow,progressivefirerod,progressivemagichammer,progressivepegasusboots","progressivebow,progressivelamp,progressivemagichammer,progressivepegasusboots"
         ],
+        "visibility_rules": [],
         "sections": [
           {
             "name": "",
@@ -974,11 +975,10 @@
             "map": "The Dark Cloud",
             "x": 3419,
             "y": 840,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": []
+        ]
       },
       {
         "name": "Dark Mirror",
@@ -986,7 +986,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "blueroyaljewel,greenroyaljewel,progressivebow,progressiverocsfeather,purpleroyaljewel,redroyaljewel","[glitches],blueroyaljewel,greenroyaljewel,progressivebow,progressivefirerod,purpleroyaljewel,redroyaljewel","[glitches],blueroyaljewel,greenroyaljewel,progressivebow,progressivelamp,purpleroyaljewel,redroyaljewel","[glitches],blueroyaljewel,greenroyaljewel,progressivebow,progressivepegasusboots_stage2,purpleroyaljewel,redroyaljewel","blueroyaljewel,greenroyaljewel,progressivebombs,progressivebow,progressivefirerod,purpleroyaljewel,redroyaljewel","blueroyaljewel,greenroyaljewel,progressivebombs,progressivebow,progressivelamp,purpleroyaljewel,redroyaljewel","blueroyaljewel,greenroyaljewel,progressivebombs,progressivebow,progressivepegasusboots_stage2,purpleroyaljewel,redroyaljewel","blueroyaljewel,greenroyaljewel,progressivebow,progressivefirerod,progressivepegasusboots,purpleroyaljewel,redroyaljewel","blueroyaljewel,greenroyaljewel,progressivebow,progressivelamp,progressivepegasusboots,purpleroyaljewel,redroyaljewel","blueroyaljewel,greenroyaljewel,progressivebow,progressivepegasusboots,progressivepegasusboots_stage2,purpleroyaljewel,redroyaljewel"
+          "[glitches],progressivebow,progressivepegasusboots_stage2","progressivebombs,progressivebow,progressivepegasusboots_stage2","progressivebow,progressivemagichammer,progressiverocsfeather","progressivebow,progressivepegasusboots,progressivepegasusboots_stage2","progressivebow,progressivepegasusboots_stage2,progressiverocsfeather","[glitches],progressivebow,progressivefirerod,progressivemagichammer","[glitches],progressivebow,progressivelamp,progressivemagichammer","progressivebombs,progressivebow,progressivefirerod,progressivemagichammer","progressivebombs,progressivebow,progressivelamp,progressivemagichammer","progressivebow,progressivefirerod,progressivemagichammer,progressivepegasusboots","progressivebow,progressivelamp,progressivemagichammer,progressivepegasusboots"
         ],
         "sections": [
           {
@@ -1001,7 +1001,7 @@
             "map": "The Dark Cloud",
             "x": 3235,
             "y": 630,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -1012,7 +1012,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "blueroyaljewel,greenroyaljewel,progressivebow,progressiverocsfeather,purpleroyaljewel,redroyaljewel","[glitches],blueroyaljewel,greenroyaljewel,progressivebow,progressivefirerod,purpleroyaljewel,redroyaljewel","[glitches],blueroyaljewel,greenroyaljewel,progressivebow,progressivelamp,purpleroyaljewel,redroyaljewel","[glitches],blueroyaljewel,greenroyaljewel,progressivebow,progressivepegasusboots_stage2,purpleroyaljewel,redroyaljewel","blueroyaljewel,greenroyaljewel,progressivebombs,progressivebow,progressivefirerod,purpleroyaljewel,redroyaljewel","blueroyaljewel,greenroyaljewel,progressivebombs,progressivebow,progressivelamp,purpleroyaljewel,redroyaljewel","blueroyaljewel,greenroyaljewel,progressivebombs,progressivebow,progressivepegasusboots_stage2,purpleroyaljewel,redroyaljewel","blueroyaljewel,greenroyaljewel,progressivebow,progressivefirerod,progressivepegasusboots,purpleroyaljewel,redroyaljewel","blueroyaljewel,greenroyaljewel,progressivebow,progressivelamp,progressivepegasusboots,purpleroyaljewel,redroyaljewel","blueroyaljewel,greenroyaljewel,progressivebow,progressivepegasusboots,progressivepegasusboots_stage2,purpleroyaljewel,redroyaljewel"
+          "[glitches],blueroyaljewel,greenroyaljewel,progressivebow,progressivepegasusboots_stage2,purpleroyaljewel,redroyaljewel","blueroyaljewel,greenroyaljewel,progressivebombs,progressivebow,progressivepegasusboots_stage2,purpleroyaljewel,redroyaljewel","blueroyaljewel,greenroyaljewel,progressivebow,progressivemagichammer,progressiverocsfeather,purpleroyaljewel,redroyaljewel","blueroyaljewel,greenroyaljewel,progressivebow,progressivepegasusboots,progressivepegasusboots_stage2,purpleroyaljewel,redroyaljewel","blueroyaljewel,greenroyaljewel,progressivebow,progressivepegasusboots_stage2,progressiverocsfeather,purpleroyaljewel,redroyaljewel","[glitches],blueroyaljewel,greenroyaljewel,progressivebow,progressivefirerod,progressivemagichammer,purpleroyaljewel,redroyaljewel","[glitches],blueroyaljewel,greenroyaljewel,progressivebow,progressivelamp,progressivemagichammer,purpleroyaljewel,redroyaljewel","blueroyaljewel,greenroyaljewel,progressivebombs,progressivebow,progressivefirerod,progressivemagichammer,purpleroyaljewel,redroyaljewel","blueroyaljewel,greenroyaljewel,progressivebombs,progressivebow,progressivelamp,progressivemagichammer,purpleroyaljewel,redroyaljewel","blueroyaljewel,greenroyaljewel,progressivebow,progressivefirerod,progressivemagichammer,progressivepegasusboots,purpleroyaljewel,redroyaljewel","blueroyaljewel,greenroyaljewel,progressivebow,progressivelamp,progressivemagichammer,progressivepegasusboots,purpleroyaljewel,redroyaljewel"
         ],
         "sections": [
           {
@@ -1027,7 +1027,7 @@
             "map": "The Dark Cloud",
             "x": 3234,
             "y": 244,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -1039,6 +1039,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           ""
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -1053,12 +1056,9 @@
             "map": "The Dark Cloud",
             "x": 969,
             "y": 3024,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -1068,6 +1068,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "progressivebow"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -1082,12 +1085,9 @@
             "map": "The Dark Cloud",
             "x": 2545,
             "y": 3716,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -1096,7 +1096,10 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "[glitches],progressivebow,thedarkcloud3dmoongate","progressivebombs,progressivebow,thedarkcloud3dmoongate","progressivebow,progressivepegasusboots,thedarkcloud3dmoongate","progressivebow,progressiverocsfeather,thedarkcloud3dmoongate"
+          "[glitches],progressivebow,thedarkcloudmoonpearl","[glitches],progressivebow,thedarkcloudmoonpearl:2","progressivebombs,progressivebow,thedarkcloudmoonpearl:2","progressivebow,progressivepegasusboots,thedarkcloudmoonpearl:2","progressivebow,progressiverocsfeather,thedarkcloudmoonpearl:2"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -1111,12 +1114,9 @@
             "map": "The Dark Cloud",
             "x": 2689,
             "y": 3175,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -1125,7 +1125,10 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "[glitches],progressivebow,thedarkcloud3dmoongate","progressivebombs,progressivebow,thedarkcloud3dmoongate","progressivebow,progressivepegasusboots,thedarkcloud3dmoongate","progressivebow,progressiverocsfeather,thedarkcloud3dmoongate"
+          "[glitches],progressivebow,thedarkcloudmoonpearl","[glitches],progressivebow,thedarkcloudmoonpearl:2","progressivebombs,progressivebow,thedarkcloudmoonpearl:2","progressivebow,progressivepegasusboots,thedarkcloudmoonpearl:2","progressivebow,progressiverocsfeather,thedarkcloudmoonpearl:2"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -1140,12 +1143,9 @@
             "map": "The Dark Cloud",
             "x": 2770,
             "y": 3173,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -1154,7 +1154,10 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "[glitches],progressivebow,thedarkcloud3dmoongate","progressivebombs,progressivebow,thedarkcloud3dmoongate","progressivebow,progressivepegasusboots,thedarkcloud3dmoongate","progressivebow,progressiverocsfeather,thedarkcloud3dmoongate"
+          "[glitches],progressivebow,thedarkcloudmoonpearl","[glitches],progressivebow,thedarkcloudmoonpearl:2","progressivebombs,progressivebow,thedarkcloudmoonpearl:2","progressivebow,progressivepegasusboots,thedarkcloudmoonpearl:2","progressivebow,progressiverocsfeather,thedarkcloudmoonpearl:2"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -1169,12 +1172,9 @@
             "map": "The Dark Cloud",
             "x": 2691,
             "y": 3254,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -1183,7 +1183,10 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "[glitches],progressivebow,thedarkcloud3dmoongate","progressivebombs,progressivebow,thedarkcloud3dmoongate","progressivebow,progressivepegasusboots,thedarkcloud3dmoongate","progressivebow,progressiverocsfeather,thedarkcloud3dmoongate"
+          "[glitches],progressivebow,thedarkcloudmoonpearl","[glitches],progressivebow,thedarkcloudmoonpearl:2","progressivebombs,progressivebow,thedarkcloudmoonpearl:2","progressivebow,progressivepegasusboots,thedarkcloudmoonpearl:2","progressivebow,progressiverocsfeather,thedarkcloudmoonpearl:2"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -1198,12 +1201,9 @@
             "map": "The Dark Cloud",
             "x": 2769,
             "y": 3255,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -1213,6 +1213,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "[glitches],progressivebow,progressivemagichammer","progressivebombs,progressivebow,progressivemagichammer","progressivebow,progressivemagichammer,progressivepegasusboots","progressivebow,progressivemagichammer,progressiverocsfeather"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -1227,12 +1230,9 @@
             "map": "The Dark Cloud",
             "x": 3258,
             "y": 2751,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -1242,6 +1242,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "[glitches],progressivebow,progressivemagichammer","progressivebombs,progressivebow,progressivemagichammer","progressivebow,progressivemagichammer,progressivepegasusboots","progressivebow,progressivemagichammer,progressiverocsfeather"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -1256,12 +1259,9 @@
             "map": "The Dark Cloud",
             "x": 3275,
             "y": 2751,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -1271,6 +1271,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "[glitches],progressivebow,progressivemagichammer","progressivebombs,progressivebow,progressivemagichammer","progressivebow,progressivemagichammer,progressivepegasusboots","progressivebow,progressivemagichammer,progressiverocsfeather"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -1285,12 +1288,9 @@
             "map": "The Dark Cloud",
             "x": 3291,
             "y": 2749,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -1300,6 +1300,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "[glitches],progressivebow,progressivemagichammer","progressivebombs,progressivebow,progressivemagichammer","progressivebow,progressivemagichammer,progressivepegasusboots","progressivebow,progressivemagichammer,progressiverocsfeather"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -1314,12 +1317,9 @@
             "map": "The Dark Cloud",
             "x": 3307,
             "y": 2751,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -1329,6 +1329,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "[glitches],progressivebow,progressivemagichammer","[glitches],progressivebow,progressivepegasusboots_stage2","progressivebombs,progressivebow,progressivemagichammer","progressivebombs,progressivebow,progressivepegasusboots_stage2","progressivebow,progressivemagichammer,progressivepegasusboots","progressivebow,progressivemagichammer,progressiverocsfeather","progressivebow,progressivepegasusboots,progressivepegasusboots_stage2","progressivebow,progressivepegasusboots_stage2,progressiverocsfeather"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -1343,12 +1346,9 @@
             "map": "The Dark Cloud",
             "x": 2771,
             "y": 939,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -1358,6 +1358,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "[glitches],progressivebow,progressivemagichammer","[glitches],progressivebow,progressivepegasusboots_stage2","progressivebombs,progressivebow,progressivemagichammer","progressivebombs,progressivebow,progressivepegasusboots_stage2","progressivebow,progressivemagichammer,progressivepegasusboots","progressivebow,progressivemagichammer,progressiverocsfeather","progressivebow,progressivepegasusboots,progressivepegasusboots_stage2","progressivebow,progressivepegasusboots_stage2,progressiverocsfeather"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -1372,12 +1375,9 @@
             "map": "The Dark Cloud",
             "x": 2916,
             "y": 940,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -1387,6 +1387,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "[glitches],progressivebow,progressivemagichammer","[glitches],progressivebow,progressivepegasusboots_stage2","progressivebombs,progressivebow,progressivemagichammer","progressivebombs,progressivebow,progressivepegasusboots_stage2","progressivebow,progressivemagichammer,progressivepegasusboots","progressivebow,progressivemagichammer,progressiverocsfeather","progressivebow,progressivepegasusboots,progressivepegasusboots_stage2","progressivebow,progressivepegasusboots_stage2,progressiverocsfeather"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -1401,12 +1404,9 @@
             "map": "The Dark Cloud",
             "x": 3552,
             "y": 940,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
         ]
       },
       {
@@ -1416,6 +1416,9 @@
         "overlay_background": "#000000",
         "access_rules": [
           "[glitches],progressivebow,progressivemagichammer","[glitches],progressivebow,progressivepegasusboots_stage2","progressivebombs,progressivebow,progressivemagichammer","progressivebombs,progressivebow,progressivepegasusboots_stage2","progressivebow,progressivemagichammer,progressivepegasusboots","progressivebow,progressivemagichammer,progressiverocsfeather","progressivebow,progressivepegasusboots,progressivepegasusboots_stage2","progressivebow,progressivepegasusboots_stage2,progressiverocsfeather"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
         ],
         "sections": [
           {
@@ -1430,12 +1433,36 @@
             "map": "The Dark Cloud",
             "x": 3696,
             "y": 943,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
+        ]
+      },
+      {
+        "name": "Treasure Room Big Chest",
+        "chest_unopened_img": "/images/items/close.png",
+        "chest_opened_img": "/images/items/open.png",
+        "overlay_background": "#000000",
+        "access_rules": [
+          "[glitches],progressivebow,progressivemagichammer,thedarkcloudbigkey","progressivebombs,progressivebow,progressivemagichammer,thedarkcloudbigkey","progressivebow,progressivemagichammer,progressivepegasusboots,thedarkcloudbigkey","progressivebow,progressivemagichammer,progressiverocsfeather,thedarkcloudbigkey"
         ],
-        "visibility_rules": [
-          "$item_pedestals"
+        "visibility_rules": [],
+        "sections": [
+          {
+            "name": "",
+            "access_rules": [],
+            "visibility_rules": [],
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "The Dark Cloud",
+            "x": 2178,
+            "y": 1594,
+            "size": 50,
+            "shape": "rect"
+          }
         ]
       }
     ]

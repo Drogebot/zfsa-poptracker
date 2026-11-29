@@ -5,7 +5,7 @@
     "chest_opened_img": "/images/items/open.png",
     "overlay_background": "#000000",
     "access_rules": [
-      "progressivelevel2ticket"
+      "progressivelevel2ticket:2"
     ],
     "children": [
       {
@@ -14,7 +14,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "villageofthebluemaidenvillageentrancemoongate"
+          "villageofthebluemaidenmoonpearl"
         ],
         "visibility_rules": [],
         "sections": [
@@ -30,7 +30,7 @@
             "map": "Village of the Blue Maiden",
             "x": 634,
             "y": 1133,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -41,7 +41,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "villageofthebluemaidenvillageentrancemoongate"
+          "villageofthebluemaidenmoonpearl"
         ],
         "visibility_rules": [],
         "sections": [
@@ -57,7 +57,7 @@
             "map": "Village of the Blue Maiden",
             "x": 651,
             "y": 1133,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -68,7 +68,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "progressivebombs,progressiveshovel,villageofthebluemaidenvillageeastmoongate,villageofthebluemaidenvillageentrancemoongate"
+          "progressivebombs,progressiveshovel,villageofthebluemaidenmoonpearl:4","[glitches],progressivebombs,progressiveshovel,villageofthebluemaidenmoonpearl:2"
         ],
         "visibility_rules": [],
         "sections": [
@@ -84,7 +84,7 @@
             "map": "Village of the Blue Maiden",
             "x": 2942,
             "y": 1458,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -95,7 +95,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "villageofthebluemaidenvillageentrancemoongate,villageofthebluemaidenvillagenorthmoongate"
+          "villageofthebluemaidenmoonpearl:4","[glitches],villageofthebluemaidenmoonpearl:2"
         ],
         "visibility_rules": [],
         "sections": [
@@ -111,7 +111,7 @@
             "map": "Village of the Blue Maiden",
             "x": 2746,
             "y": 700,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -122,7 +122,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "villageofthebluemaidenvillageentrancemoongate,villageofthebluemaidenvillagenorthmoongate"
+          "villageofthebluemaidenmoonpearl:4","[glitches],villageofthebluemaidenmoonpearl:2"
         ],
         "visibility_rules": [],
         "sections": [
@@ -138,7 +138,7 @@
             "map": "Village of the Blue Maiden",
             "x": 2746,
             "y": 733,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -149,7 +149,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "villageofthebluemaidenvillageentrancemoongate"
+          "villageofthebluemaidenmoonpearl"
         ],
         "visibility_rules": [],
         "sections": [
@@ -165,7 +165,7 @@
             "map": "Village of the Blue Maiden",
             "x": 367,
             "y": 402,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -176,7 +176,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "villageofthebluemaidenvillageentrancemoongate,villageofthebluemaidenvillagewestmoongate"
+          "villageofthebluemaidenmoonpearl:4","[glitches],villageofthebluemaidenmoonpearl:2"
         ],
         "visibility_rules": [],
         "sections": [
@@ -192,7 +192,7 @@
             "map": "Village of the Blue Maiden",
             "x": 1654,
             "y": 1390,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -203,7 +203,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "progressivebombs,villageofthebluemaidenbook,villageofthebluemaidenvillageentrancemoongate","progressivepegasusboots,villageofthebluemaidenbook,villageofthebluemaidenvillageentrancemoongate","progressiverocsfeather,villageofthebluemaidenbook,villageofthebluemaidenvillageentrancemoongate"
+          "progressivebombs,villageofthebluemaidenbook,villageofthebluemaidenmoonpearl:4","progressivepegasusboots,villageofthebluemaidenbook,villageofthebluemaidenmoonpearl:4","progressiverocsfeather,villageofthebluemaidenbook,villageofthebluemaidenmoonpearl:4","[glitches],progressivebombs,villageofthebluemaidenbook,villageofthebluemaidenmoonpearl:2","[glitches],progressivepegasusboots,villageofthebluemaidenbook,villageofthebluemaidenmoonpearl:2","[glitches],progressiverocsfeather,villageofthebluemaidenbook,villageofthebluemaidenmoonpearl:2"
         ],
         "sections": [
           {
@@ -218,7 +218,7 @@
             "map": "Village of the Blue Maiden",
             "x": 2305,
             "y": 247,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -229,7 +229,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "progressivebombs,villageofthebluemaidenvillageentrancemoongate","progressivefirerod,villageofthebluemaidenvillageentrancemoongate","progressivelamp,villageofthebluemaidenvillageentrancemoongate"
+          "progressivebombs,villageofthebluemaidenmoonpearl","progressivefirerod,villageofthebluemaidenmoonpearl","progressivelamp,villageofthebluemaidenmoonpearl"
         ],
         "visibility_rules": [
           "$item_pedestals"
@@ -247,7 +247,7 @@
             "map": "Village of the Blue Maiden",
             "x": 1619,
             "y": 388,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -258,7 +258,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "progressivebombs,villageofthebluemaidenvillageentrancemoongate","progressivefirerod,villageofthebluemaidenvillageentrancemoongate","progressivelamp,villageofthebluemaidenvillageentrancemoongate"
+          "progressivebombs,villageofthebluemaidenmoonpearl","progressivefirerod,villageofthebluemaidenmoonpearl","progressivelamp,villageofthebluemaidenmoonpearl"
         ],
         "visibility_rules": [
           "$item_pedestals"
@@ -276,7 +276,7 @@
             "map": "Village of the Blue Maiden",
             "x": 1618,
             "y": 467,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -287,7 +287,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "villageofthebluemaidenvillageentrancemoongate"
+          "villageofthebluemaidenmoonpearl"
         ],
         "visibility_rules": [
           "$item_pedestals"
@@ -305,7 +305,7 @@
             "map": "Village of the Blue Maiden",
             "x": 1962,
             "y": 222,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -316,7 +316,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "villageofthebluemaidenvillageentrancemoongate"
+          "villageofthebluemaidenmoonpearl"
         ],
         "visibility_rules": [
           "$item_pedestals"
@@ -334,7 +334,7 @@
             "map": "Village of the Blue Maiden",
             "x": 1978,
             "y": 224,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -345,7 +345,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "villageofthebluemaidenvillageentrancemoongate"
+          "villageofthebluemaidenmoonpearl"
         ],
         "visibility_rules": [
           "$item_pedestals"
@@ -363,7 +363,7 @@
             "map": "Village of the Blue Maiden",
             "x": 1994,
             "y": 222,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -374,7 +374,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "villageofthebluemaidenvillageentrancemoongate"
+          "villageofthebluemaidenmoonpearl"
         ],
         "visibility_rules": [
           "$item_pedestals"
@@ -392,7 +392,7 @@
             "map": "Village of the Blue Maiden",
             "x": 2010,
             "y": 223,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -403,7 +403,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "progressiveshovel,villageofthebluemaidenvillageeastmoongate,villageofthebluemaidenvillageentrancemoongate"
+          "progressiveshovel,villageofthebluemaidenmoonpearl:4","[glitches],progressiveshovel,villageofthebluemaidenmoonpearl:2"
         ],
         "visibility_rules": [
           "$item_pedestals"
@@ -421,7 +421,7 @@
             "map": "Village of the Blue Maiden",
             "x": 2911,
             "y": 762,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -432,7 +432,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "progressiveshovel,villageofthebluemaidenvillageeastmoongate,villageofthebluemaidenvillageentrancemoongate"
+          "progressiveshovel,villageofthebluemaidenmoonpearl:4","[glitches],progressiveshovel,villageofthebluemaidenmoonpearl:2"
         ],
         "visibility_rules": [
           "$item_pedestals"
@@ -450,7 +450,7 @@
             "map": "Village of the Blue Maiden",
             "x": 2974,
             "y": 762,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -461,65 +461,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "progressiveshovel,villageofthebluemaidenvillageeastmoongate,villageofthebluemaidenvillageentrancemoongate"
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
-        ],
-        "sections": [
-          {
-            "name": "",
-            "access_rules": [],
-            "visibility_rules": [],
-            "item_count": 1
-          }
-        ],
-        "map_locations": [
-          {
-            "map": "Village of the Blue Maiden",
-            "x": 2910,
-            "y": 909,
-            "size": 60,
-            "shape": "rect"
-          }
-        ]
-      },
-      {
-        "name": "Village East RNG Pedestal 2-2",
-        "chest_unopened_img": "/images/items/close.png",
-        "chest_opened_img": "/images/items/open.png",
-        "overlay_background": "#000000",
-        "access_rules": [
-          "progressiveshovel,villageofthebluemaidenvillageeastmoongate,villageofthebluemaidenvillageentrancemoongate"
-        ],
-        "visibility_rules": [
-          "$item_pedestals"
-        ],
-        "sections": [
-          {
-            "name": "",
-            "access_rules": [],
-            "visibility_rules": [],
-            "item_count": 1
-          }
-        ],
-        "map_locations": [
-          {
-            "map": "Village of the Blue Maiden",
-            "x": 2974,
-            "y": 910,
-            "size": 60,
-            "shape": "rect"
-          }
-        ]
-      },
-      {
-        "name": "Village East RNG Pedestal 3-1",
-        "chest_unopened_img": "/images/items/close.png",
-        "chest_opened_img": "/images/items/open.png",
-        "overlay_background": "#000000",
-        "access_rules": [
-          "progressiveshovel,villageofthebluemaidenvillageeastmoongate,villageofthebluemaidenvillageentrancemoongate"
+          "progressiveshovel,villageofthebluemaidenmoonpearl:4","[glitches],progressiveshovel,villageofthebluemaidenmoonpearl:2"
         ],
         "visibility_rules": [
           "$item_pedestals"
@@ -537,18 +479,18 @@
             "map": "Village of the Blue Maiden",
             "x": 2910,
             "y": 612,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
       },
       {
-        "name": "Village East RNG Pedestal 3-2",
+        "name": "Village East RNG Pedestal 2-2",
         "chest_unopened_img": "/images/items/close.png",
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "progressiveshovel,villageofthebluemaidenvillageeastmoongate,villageofthebluemaidenvillageentrancemoongate"
+          "progressiveshovel,villageofthebluemaidenmoonpearl:4","[glitches],progressiveshovel,villageofthebluemaidenmoonpearl:2"
         ],
         "visibility_rules": [
           "$item_pedestals"
@@ -566,7 +508,65 @@
             "map": "Village of the Blue Maiden",
             "x": 2974,
             "y": 613,
-            "size": 60,
+            "size": 50,
+            "shape": "rect"
+          }
+        ]
+      },
+      {
+        "name": "Village East RNG Pedestal 3-1",
+        "chest_unopened_img": "/images/items/close.png",
+        "chest_opened_img": "/images/items/open.png",
+        "overlay_background": "#000000",
+        "access_rules": [
+          "progressiveshovel,villageofthebluemaidenmoonpearl:4","[glitches],progressiveshovel,villageofthebluemaidenmoonpearl:2"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
+        ],
+        "sections": [
+          {
+            "name": "",
+            "access_rules": [],
+            "visibility_rules": [],
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Village of the Blue Maiden",
+            "x": 2910,
+            "y": 909,
+            "size": 50,
+            "shape": "rect"
+          }
+        ]
+      },
+      {
+        "name": "Village East RNG Pedestal 3-2",
+        "chest_unopened_img": "/images/items/close.png",
+        "chest_opened_img": "/images/items/open.png",
+        "overlay_background": "#000000",
+        "access_rules": [
+          "progressiveshovel,villageofthebluemaidenmoonpearl:4","[glitches],progressiveshovel,villageofthebluemaidenmoonpearl:2"
+        ],
+        "visibility_rules": [
+          "$item_pedestals"
+        ],
+        "sections": [
+          {
+            "name": "",
+            "access_rules": [],
+            "visibility_rules": [],
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "Village of the Blue Maiden",
+            "x": 2974,
+            "y": 910,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -577,7 +577,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "progressiveshovel,villageofthebluemaidenvillageeastmoongate,villageofthebluemaidenvillageentrancemoongate"
+          "progressiveshovel,villageofthebluemaidenmoonpearl:4","[glitches],progressiveshovel,villageofthebluemaidenmoonpearl:2"
         ],
         "visibility_rules": [
           "$item_pedestals"
@@ -595,7 +595,7 @@
             "map": "Village of the Blue Maiden",
             "x": 2910,
             "y": 1058,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -606,7 +606,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "progressiveshovel,villageofthebluemaidenvillageeastmoongate,villageofthebluemaidenvillageentrancemoongate"
+          "progressiveshovel,villageofthebluemaidenmoonpearl:4","[glitches],progressiveshovel,villageofthebluemaidenmoonpearl:2"
         ],
         "visibility_rules": [
           "$item_pedestals"
@@ -624,7 +624,7 @@
             "map": "Village of the Blue Maiden",
             "x": 2974,
             "y": 1057,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -635,7 +635,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "villageofthebluemaidenvillageentrancemoongate,villageofthebluemaidenvillagewestmoongate"
+          "villageofthebluemaidenmoonpearl:4","[glitches],villageofthebluemaidenmoonpearl:2"
         ],
         "visibility_rules": [
           "$item_pedestals"
@@ -653,7 +653,7 @@
             "map": "Village of the Blue Maiden",
             "x": 1927,
             "y": 1389,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -664,7 +664,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "villageofthebluemaidenvillageentrancemoongate,villageofthebluemaidenvillagewestmoongate"
+          "villageofthebluemaidenmoonpearl:4","[glitches],villageofthebluemaidenmoonpearl:2"
         ],
         "visibility_rules": [
           "$item_pedestals"
@@ -682,7 +682,7 @@
             "map": "Village of the Blue Maiden",
             "x": 1939,
             "y": 1389,
-            "size": 10,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -693,7 +693,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "villageofthebluemaidenvillageentrancemoongate,villageofthebluemaidenvillagewestmoongate"
+          "villageofthebluemaidenmoonpearl:4","[glitches],villageofthebluemaidenmoonpearl:2"
         ],
         "visibility_rules": [
           "$item_pedestals"
@@ -711,7 +711,7 @@
             "map": "Village of the Blue Maiden",
             "x": 1956,
             "y": 1393,
-            "size": 10,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -722,7 +722,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "[glitches],villageofthebluemaidenvillageentrancemoongate","progressivepegasusboots_stage2,villageofthebluemaidenvillageentrancemoongate","progressiverocsfeather,villageofthebluemaidenvillageentrancemoongate"
+          "[glitches],villageofthebluemaidenmoonpearl","progressivepegasusboots_stage2,villageofthebluemaidenmoonpearl","progressiverocsfeather,villageofthebluemaidenmoonpearl"
         ],
         "visibility_rules": [
           "$item_pedestals"
@@ -740,7 +740,7 @@
             "map": "Village of the Blue Maiden",
             "x": 730,
             "y": 34,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]

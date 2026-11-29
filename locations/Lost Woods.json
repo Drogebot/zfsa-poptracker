@@ -30,7 +30,7 @@
             "map": "Lost Woods",
             "x": 1619,
             "y": 300,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -57,7 +57,7 @@
             "map": "Lost Woods",
             "x": 2928,
             "y": 494,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -84,7 +84,7 @@
             "map": "Lost Woods",
             "x": 2250,
             "y": 1387,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -111,7 +111,7 @@
             "map": "Lost Woods",
             "x": 2410,
             "y": 1673,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -138,7 +138,7 @@
             "map": "Lost Woods",
             "x": 2410,
             "y": 1803,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -165,7 +165,7 @@
             "map": "Lost Woods",
             "x": 1542,
             "y": 353,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -192,7 +192,7 @@
             "map": "Lost Woods",
             "x": 948,
             "y": 283,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -219,7 +219,7 @@
             "map": "Lost Woods",
             "x": 948,
             "y": 316,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -246,7 +246,7 @@
             "map": "Lost Woods",
             "x": 980,
             "y": 315,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -273,7 +273,7 @@
             "map": "Lost Woods",
             "x": 225,
             "y": 1959,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -300,7 +300,7 @@
             "map": "Lost Woods",
             "x": 1338,
             "y": 1034,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -327,7 +327,7 @@
             "map": "Lost Woods",
             "x": 938,
             "y": 1338,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -354,7 +354,7 @@
             "map": "Lost Woods",
             "x": 650,
             "y": 1338,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -381,7 +381,7 @@
             "map": "Lost Woods",
             "x": 601,
             "y": 953,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -408,7 +408,7 @@
             "map": "Lost Woods",
             "x": 1386,
             "y": 2010,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -435,7 +435,7 @@
             "map": "Lost Woods",
             "x": 1290,
             "y": 2106,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -462,7 +462,7 @@
             "map": "Lost Woods",
             "x": 1338,
             "y": 2154,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -488,7 +488,7 @@
             "map": "Lost Woods",
             "x": 2306,
             "y": 95,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -517,7 +517,7 @@
             "map": "Lost Woods",
             "x": 2600,
             "y": 476,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -528,7 +528,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "lostwoodsnorthwoodsstoragekey,progressivebombs","lostwoodsnorthwoodsstoragekey,progressivefirerod","lostwoodsnorthwoodsstoragekey,progressivelamp"
+          "lostwoodskey:2,progressivebombs","lostwoodskey:2,progressivefirerod","lostwoodskey:2,progressivelamp","[glitches],lostwoodskey,progressivebombs","[glitches],lostwoodskey,progressivefirerod","[glitches],lostwoodskey,progressivelamp"
         ],
         "visibility_rules": [
           "$item_pedestals"
@@ -546,7 +546,7 @@
             "map": "Lost Woods",
             "x": 1111,
             "y": 121,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -557,7 +557,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "lostwoodsnorthwoodsstoragekey,progressivebombs","lostwoodsnorthwoodsstoragekey,progressivefirerod","lostwoodsnorthwoodsstoragekey,progressivelamp"
+          "lostwoodskey:2,progressivebombs","lostwoodskey:2,progressivefirerod","lostwoodskey:2,progressivelamp","[glitches],lostwoodskey,progressivebombs","[glitches],lostwoodskey,progressivefirerod","[glitches],lostwoodskey,progressivelamp"
         ],
         "visibility_rules": [
           "$item_pedestals"
@@ -575,7 +575,7 @@
             "map": "Lost Woods",
             "x": 1160,
             "y": 121,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -586,7 +586,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "lostwoodsnorthwoodsstoragekey,progressivebombs","lostwoodsnorthwoodsstoragekey,progressivefirerod","lostwoodsnorthwoodsstoragekey,progressivelamp"
+          "lostwoodskey:2,progressivebombs","lostwoodskey:2,progressivefirerod","lostwoodskey:2,progressivelamp","[glitches],lostwoodskey,progressivebombs","[glitches],lostwoodskey,progressivefirerod","[glitches],lostwoodskey,progressivelamp"
         ],
         "visibility_rules": [
           "$item_pedestals"
@@ -604,7 +604,7 @@
             "map": "Lost Woods",
             "x": 1112,
             "y": 152,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -615,7 +615,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "lostwoodsnorthwoodsstoragekey,progressivebombs","lostwoodsnorthwoodsstoragekey,progressivefirerod","lostwoodsnorthwoodsstoragekey,progressivelamp"
+          "lostwoodskey:2,progressivebombs","lostwoodskey:2,progressivefirerod","lostwoodskey:2,progressivelamp","[glitches],lostwoodskey,progressivebombs","[glitches],lostwoodskey,progressivefirerod","[glitches],lostwoodskey,progressivelamp"
         ],
         "visibility_rules": [
           "$item_pedestals"
@@ -633,7 +633,7 @@
             "map": "Lost Woods",
             "x": 1161,
             "y": 152,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -644,7 +644,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "lostwoodseastwoodsmoongate"
+          "lostwoodsmoonpearl"
         ],
         "visibility_rules": [
           "$item_pedestals"
@@ -662,7 +662,7 @@
             "map": "Lost Woods",
             "x": 2642,
             "y": 1372,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -673,7 +673,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "lostwoodseastwoodsmoongate"
+          "lostwoodsmoonpearl"
         ],
         "visibility_rules": [
           "$item_pedestals"
@@ -691,7 +691,7 @@
             "map": "Lost Woods",
             "x": 2674,
             "y": 1374,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -720,7 +720,7 @@
             "map": "Lost Woods",
             "x": 338,
             "y": 2021,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -749,7 +749,7 @@
             "map": "Lost Woods",
             "x": 370,
             "y": 2024,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -778,7 +778,7 @@
             "map": "Lost Woods",
             "x": 403,
             "y": 2021,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -807,7 +807,7 @@
             "map": "Lost Woods",
             "x": 435,
             "y": 2023,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -818,7 +818,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "lostwoodssouthwoodsstoragekey"
+          "lostwoodskey:2","[glitches],lostwoodskey"
         ],
         "visibility_rules": [
           "$item_pedestals"
@@ -836,7 +836,7 @@
             "map": "Lost Woods",
             "x": 2119,
             "y": 1959,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -847,7 +847,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "lostwoodssouthwoodsstoragekey"
+          "lostwoodskey:2","[glitches],lostwoodskey"
         ],
         "visibility_rules": [
           "$item_pedestals"
@@ -865,7 +865,7 @@
             "map": "Lost Woods",
             "x": 2168,
             "y": 1959,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -876,7 +876,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "lostwoodssouthwoodsstoragekey"
+          "lostwoodskey:2","[glitches],lostwoodskey"
         ],
         "visibility_rules": [
           "$item_pedestals"
@@ -894,7 +894,7 @@
             "map": "Lost Woods",
             "x": 2120,
             "y": 1991,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -905,7 +905,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "lostwoodssouthwoodsstoragekey"
+          "lostwoodskey:2","[glitches],lostwoodskey"
         ],
         "visibility_rules": [
           "$item_pedestals"
@@ -923,7 +923,7 @@
             "map": "Lost Woods",
             "x": 2168,
             "y": 1992,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -952,7 +952,7 @@
             "map": "Lost Woods",
             "x": 1339,
             "y": 938,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -981,7 +981,7 @@
             "map": "Lost Woods",
             "x": 1227,
             "y": 1034,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -1010,7 +1010,7 @@
             "map": "Lost Woods",
             "x": 1371,
             "y": 2153,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -1039,7 +1039,7 @@
             "map": "Lost Woods",
             "x": 1307,
             "y": 2155,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]

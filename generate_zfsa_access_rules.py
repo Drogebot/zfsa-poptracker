@@ -74,7 +74,7 @@ ITEM_ALIASES = {
     "Red Royal Jewel": "redroyaljewel",
     "Purple Royal Jewel": "purpleroyaljewel",
     "Progressive Maiden": "progressivemaiden",
-    "The Swamp Moon Gate": "theswampmoongate",
+    "The Swamp Moon Pearl": "theswampmoonpearl",
     "Victory": "victory",
 }
 
@@ -89,6 +89,10 @@ def code_for_item(name: str) -> str:
 
 def atom(code: str, count: int = 1) -> str:
     return code if count == 1 else f"{code}_stage{count}"
+
+
+def atom_count(code: str, count: int = 1) -> str:
+    return code if count == 1 else f"{code}:{count}"
 
 
 def and_dnf(left: list[frozenset[str]], right: list[frozenset[str]]) -> list[frozenset[str]]:
@@ -145,7 +149,7 @@ class RuleCompiler:
         # AP world's item_mask_rule returns None for an empty mask.
         return normalize_dnf(rules)
 
-    def requirements(self, req) -> list[frozenset[str]]:
+    def requirements(self, region, req) -> list[frozenset[str]]:
         rules = dnf_true()
 
         # Requirements.items: outer OR, inner AND, each bitmask is an OR.
@@ -169,8 +173,27 @@ class RuleCompiler:
         if req.jewels:
             for jewel in ("Blue Royal Jewel", "Green Royal Jewel", "Red Royal Jewel", "Purple Royal Jewel"):
                 rules = and_dnf(rules, dnf_atom(code_for_item(jewel)))
-        for key in req.keys:
-            rules = and_dnf(rules, dnf_atom(atom(code_for_item(key.name), key.amount)))
+        
+        region_name = code_for_item(region.name)
+        if req.keys > 0:
+            rules = and_dnf(rules, or_dnf(
+                dnf_atom(atom_count(f"{region_name}key", req.keys)),
+                and_dnf(
+                    dnf_atom(atom_count(f"{region_name}key", req.min_keys if req.min_keys != 0 else req.keys)),
+                    dnf_atom(self.config.glitches_code),
+                ),
+            ))
+        if req.pearls > 0:
+            rules = and_dnf(rules, or_dnf(
+                dnf_atom(atom_count(f"{region_name}moonpearl", req.pearls)),
+                and_dnf(
+                    dnf_atom(atom_count(f"{region_name}moonpearl", req.min_pearls if req.min_pearls != 0 else req.pearls)),
+                    dnf_atom(self.config.glitches_code),
+                ),
+            ))
+        if req.big_keys > 0: rules = and_dnf(rules, dnf_atom(atom_count(f"{region_name}bigkey", req.big_keys)))
+        if req.letter: rules = and_dnf(rules, dnf_atom(f"{region_name}letter"))
+        if req.book: rules = and_dnf(rules, dnf_atom(f"{region_name}book"))
 
         if req.special_the_mountain_path:
             rules = and_dnf(rules, or_dnf(
@@ -181,18 +204,24 @@ class RuleCompiler:
             ))
         if req.special_the_swamp:
             rules = and_dnf(rules, or_dnf(
-                dnf_atom("theswampmoongate"),
+                dnf_atom("theswampmoonpearl"),
                 dnf_atom(atom("progressiverocsfeather", 2)),
                 dnf_atom(atom("progressivepegasusboots", 2)),
             ))
         if req.special_temple_of_darkness:
             rules = and_dnf(rules, or_dnf(
-                dnf_atom("templeofdarknessprogressivekey"),
+                dnf_atom("templeofdarknesskey"),
                 dnf_atom("progressiverocsfeather"),
             ))
         if req.special_palace_of_winds:
             rules = and_dnf(rules, or_dnf(
-                dnf_atom(atom("palaceofwindsprogressive2fnorthkey", 2)),
+                or_dnf(
+                    dnf_atom(atom_count("palaceofwindskey", 3)),
+                    and_dnf(
+                        dnf_atom(atom_count("palaceofwindskey", 2)),
+                        dnf_atom(self.config.glitches_code),
+                    ),
+                ),
                 and_dnf(
                     or_dnf(
                         dnf_atom("progressiverocsfeather"),
@@ -271,7 +300,12 @@ class RuleCompiler:
                 trick_exprs.append(or_dnf(
                     dnf_atom("progressivebow"),
                     dnf_atom(atom("progressivepegasusboots", 2)),
-                    dnf_atom(atom("progressiverocsfeather", 2))
+                    dnf_atom(atom("progressiverocsfeather", 2)),
+                ))
+            if req.pegasus_temple_of_darkness:
+                trick_exprs.append(or_dnf(
+                    dnf_atom(atom_count("templeofdarknesskey", 3)),
+                    dnf_atom("templeofdarknessmoonpearl"),
                 ))
             if trick_exprs:
                 tricks_together = dnf_true()
@@ -296,9 +330,9 @@ class RuleCompiler:
             if region.stageId % 10 > 0:
                 level = int(region.stageId / 10)
                 amount = 2 if region.stageId % 10 == 3 else 1
-                ticket = (f"progressivelevel{level}ticket", amount)
+                ticket = (f"progressivelevel{level}ticket", amount+1)
             if ticket:
-                rules = and_dnf(rules, dnf_atom(atom(*ticket)))
+                rules = and_dnf(rules, dnf_atom(atom_count(*ticket)))
         elif parent_region is not None:
             # CanReachRegion(parent) means the whole entrance chain to the
             # parent is satisfied. Flatten that chain into native rules so the
@@ -306,7 +340,7 @@ class RuleCompiler:
             ancestor = parent_region
             while ancestor is not None:
                 ancestor_req = ancestor.requirements
-                rules = and_dnf(rules, self.requirements(ancestor_req))
+                rules = and_dnf(rules, self.requirements(ancestor, ancestor_req))
                 if ancestor_req.jewels:
                     for jewel in ("Blue Royal Jewel", "Green Royal Jewel", "Red Royal Jewel", "Purple Royal Jewel"):
                         rules = and_dnf(rules, dnf_atom(code_for_item(jewel)))
@@ -448,7 +482,7 @@ def main() -> int:
         if stage_node is None:
             errors.append(f"{path.name}: couldn't find stage-clear child; tried {stage_clear_names!r}")
         else:
-            set_rules(stage_node, compiler.serialize(compiler.requirements(region.requirements)))
+            set_rules(stage_node, compiler.serialize(compiler.requirements(region, region.requirements)))
 
         # Chest rules are the local requirements only (same as zfsa_chest_rule).
         for chest in region.chests:
@@ -456,9 +490,9 @@ def main() -> int:
             if node is None:
                 errors.append(f"{path.name}: couldn't find chest child {chest.name!r}")
                 node = create_child(container, chest.name)
-                set_rules(node, compiler.serialize(compiler.requirements(chest.requirements)))
+                set_rules(node, compiler.serialize(compiler.requirements(region, chest.requirements)))
             else:
-                set_rules(node, compiler.serialize(compiler.requirements(chest.requirements)))
+                set_rules(node, compiler.serialize(compiler.requirements(region, chest.requirements)))
             node["visibility_rules"] = []
             if chest.requirements.player_mode == PLAYERMODE_CODES_BY_FLAG["single"]:
                 node["visibility_rules"].append("$single_player")
@@ -471,9 +505,9 @@ def main() -> int:
             if node is None:
                 errors.append(f"{path.name}: couldn't find pedestal child {pedestal.name!r}")
                 node = create_child(container, pedestal.name)
-                set_rules(node, compiler.serialize(compiler.requirements(pedestal.requirements)))
+                set_rules(node, compiler.serialize(compiler.requirements(region, pedestal.requirements)))
             else:
-                set_rules(node, compiler.serialize(compiler.requirements(pedestal.requirements)))
+                set_rules(node, compiler.serialize(compiler.requirements(region, pedestal.requirements)))
             node["visibility_rules"] = ["$item_pedestals"]
             if pedestal.requirements.player_mode == PLAYERMODE_CODES_BY_FLAG["single"]:
                 node["visibility_rules"][0] += ",$single_player"
@@ -486,7 +520,7 @@ def main() -> int:
             if node is None:
                 errors.append(f"{path.name}: couldn't find jewel child {region.jewel.name!r}")
             else:
-                set_rules(node, compiler.serialize(compiler.requirements(region.jewel.requirements)))
+                set_rules(node, compiler.serialize(compiler.requirements(region, region.jewel.requirements)))
 
         # Key checks are currently commented out in regions.py; don't modify any
         # JSON nodes for keys/pearls unless that AP world enables them as checks.

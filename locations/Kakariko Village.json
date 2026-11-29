@@ -5,7 +5,7 @@
     "chest_opened_img": "/images/items/open.png",
     "overlay_background": "#000000",
     "access_rules": [
-      "progressivelevel5ticket"
+      "progressivelevel5ticket:2"
     ],
     "children": [
       {
@@ -14,7 +14,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "kakarikovillagesoutheasthousekey"
+          "kakarikovillagekey"
         ],
         "sections": [
           {
@@ -29,7 +29,7 @@
             "map": "Kakariko Village",
             "x": 551,
             "y": 1754,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -41,7 +41,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "kakarikovillagesoutheasthousekey"
+          "kakarikovillagekey"
         ],
         "sections": [
           {
@@ -56,7 +56,7 @@
             "map": "Kakariko Village",
             "x": 509,
             "y": 1591,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -68,7 +68,7 @@
         "chest_opened_img": "/images/items/open.png",
         "overlay_background": "#000000",
         "access_rules": [
-          "kakarikovillagesoutheasthousekey"
+          "kakarikovillagekey"
         ],
         "sections": [
           {
@@ -83,7 +83,7 @@
             "map": "Kakariko Village",
             "x": 541,
             "y": 1591,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -110,7 +110,7 @@
             "map": "Kakariko Village",
             "x": 174,
             "y": 1576,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -137,7 +137,7 @@
             "map": "Kakariko Village",
             "x": 379,
             "y": 1738,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -164,7 +164,7 @@
             "map": "Kakariko Village",
             "x": 379,
             "y": 1772,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -191,7 +191,7 @@
             "map": "Kakariko Village",
             "x": 221,
             "y": 2016,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -218,7 +218,7 @@
             "map": "Kakariko Village",
             "x": 429,
             "y": 875,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -245,7 +245,7 @@
             "map": "Kakariko Village",
             "x": 1102,
             "y": 1034,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -272,7 +272,7 @@
             "map": "Kakariko Village",
             "x": 1134,
             "y": 1034,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -299,7 +299,7 @@
             "map": "Kakariko Village",
             "x": 1102,
             "y": 1067,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -326,7 +326,7 @@
             "map": "Kakariko Village",
             "x": 1134,
             "y": 1065,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -353,7 +353,7 @@
             "map": "Kakariko Village",
             "x": 1293,
             "y": 696,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -380,7 +380,7 @@
             "map": "Kakariko Village",
             "x": 1260,
             "y": 727,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -407,7 +407,7 @@
             "map": "Kakariko Village",
             "x": 1134,
             "y": 457,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -434,7 +434,7 @@
             "map": "Kakariko Village",
             "x": 574,
             "y": 569,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -461,7 +461,7 @@
             "map": "Kakariko Village",
             "x": 3464,
             "y": 3275,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -487,7 +487,7 @@
             "map": "Kakariko Village",
             "x": 3526,
             "y": 2872,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ]
@@ -513,7 +513,7 @@
             "map": "Kakariko Village",
             "x": 864,
             "y": 1976,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -542,7 +542,7 @@
             "map": "Kakariko Village",
             "x": 95,
             "y": 1456,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -571,7 +571,7 @@
             "map": "Kakariko Village",
             "x": 129,
             "y": 1455,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -600,7 +600,7 @@
             "map": "Kakariko Village",
             "x": 1447,
             "y": 1593,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
@@ -629,7 +629,7 @@
             "map": "Kakariko Village",
             "x": 1558,
             "y": 535,
-            "size": 60,
+            "size": 50,
             "shape": "rect"
           }
         ],
